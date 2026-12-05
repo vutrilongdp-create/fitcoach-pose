@@ -3,7 +3,9 @@
 A lightweight human pose estimation model, applied to recognizing exercises and counting repetitions
 from video (squat, push-up, lunge, jumping jack). Course project for Image Processing.
 
-![Four-stage pipeline (labels in Vietnamese)](assets/so_do_truc_quan.png)
+![Pipeline: person detection → keypoints → exercise recognition → rep counting → web app](assets/pipeline.png)
+
+The figure is built from the real outputs of the models on one self-recorded push-up clip (10 reps counted correctly).
 
 | Stage | Task | Model |
 |---|---|---|
