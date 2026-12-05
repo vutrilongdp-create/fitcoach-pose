@@ -1,0 +1,319 @@
+{
+  "ckpt": "E:\\fitcoach_data\\models\\detector\\run2c\\best.pth",
+  "moi_n_khung": 5,
+  "A": {
+    "A1_h256_pt": {
+      "coco_train": {
+        "<16": 27.5,
+        "16-32": 20.86,
+        "32-64": 20.17,
+        "64-128": 19.14,
+        ">=128": 12.33
+      },
+      "coco_val": {
+        "<16": 26.57,
+        "16-32": 21.04,
+        "32-64": 21.38,
+        "64-128": 18.13,
+        ">=128": 12.89
+      }
+    },
+    "A2_wh_pt": {
+      "coco_train_moi_nguoi": {
+        "<0.5": 44.57,
+        "0.5-0.8": 32.11,
+        "0.8-1.3": 18.51,
+        "1.3-2": 3.65,
+        ">=2": 1.17
+      },
+      "coco_train_h256>=32": {
+        "<0.5": 47.66,
+        "0.5-0.8": 32.1,
+        "0.8-1.3": 16.12,
+        "1.3-2": 3.25,
+        ">=2": 0.86
+      },
+      "penn_jumpingjack": {
+        "<0.5": 42.62,
+        "0.5-0.8": 43.17,
+        "0.8-1.3": 14.21,
+        "1.3-2": 0.0,
+        ">=2": 0.0
+      },
+      "penn_pushup": {
+        "<0.5": 0.0,
+        "0.5-0.8": 1.1,
+        "0.8-1.3": 4.58,
+        "1.3-2": 17.05,
+        ">=2": 77.27
+      },
+      "penn_squat": {
+        "<0.5": 70.33,
+        "0.5-0.8": 27.54,
+        "0.8-1.3": 2.12,
+        "1.3-2": 0.0,
+        ">=2": 0.0
+      }
+    },
+    "A2_so_nguoi_coco_train_wh>=1.3_h256>=32": 5464,
+    "A3_trung_o_coco_val": {
+      "so_nguoi": 10008,
+      "pt_trung_o": 14.34,
+      "pt_mat_dich_size": 7.73
+    }
+  },
+  "B": {
+    "B1_ap50": {
+      "tu_viet": 0.3994,
+      "pycocotools": {
+        "all": 0.3621,
+        "small": 0.0783,
+        "medium": 0.536,
+        "large": 0.9093,
+        "stats_1": 0.3621
+      }
+    },
+    "B2_recall_theo_h256": {
+      "<16": {
+        "so_nguoi": 183,
+        "recall_iou0.5_diem0.05": 0.044,
+        "recall_iou0.3_diem0.05": 0.148,
+        "recall_iou0.5_diem0.3": 0.033,
+        "recall_iou0.3_diem0.3": 0.115
+      },
+      "16-32": {
+        "so_nguoi": 323,
+        "recall_iou0.5_diem0.05": 0.164,
+        "recall_iou0.3_diem0.05": 0.3,
+        "recall_iou0.5_diem0.3": 0.158,
+        "recall_iou0.3_diem0.3": 0.279
+      },
+      "32-64": {
+        "so_nguoi": 353,
+        "recall_iou0.5_diem0.05": 0.419,
+        "recall_iou0.3_diem0.05": 0.623,
+        "recall_iou0.5_diem0.3": 0.402,
+        "recall_iou0.3_diem0.3": 0.598
+      },
+      "64-128": {
+        "so_nguoi": 318,
+        "recall_iou0.5_diem0.05": 0.748,
+        "recall_iou0.3_diem0.05": 0.896,
+        "recall_iou0.5_diem0.3": 0.733,
+        "recall_iou0.3_diem0.3": 0.881
+      },
+      ">=128": {
+        "so_nguoi": 234,
+        "recall_iou0.5_diem0.05": 0.927,
+        "recall_iou0.3_diem0.05": 0.983,
+        "recall_iou0.5_diem0.3": 0.91,
+        "recall_iou0.3_diem0.3": 0.962
+      },
+      "nguoi_lon_nhat_moi_anh": {
+        "so_nguoi": 425,
+        "recall_iou0.5_diem0.05": 0.807,
+        "recall_iou0.3_diem0.05": 0.88,
+        "recall_iou0.5_diem0.3": 0.779,
+        "recall_iou0.3_diem0.3": 0.842
+      },
+      "tat_ca": {
+        "so_nguoi": 1411,
+        "recall_iou0.5_diem0.05": 0.471,
+        "recall_iou0.3_diem0.05": 0.609,
+        "recall_iou0.5_diem0.3": 0.457,
+        "recall_iou0.3_diem0.3": 0.586
+      }
+    },
+    "B3_train_vs_val": {
+      "ap50_train": 0.376,
+      "ap50_val": 0.3994,
+      "recall_largest_train": 0.6071,
+      "recall_largest_val": 0.6047,
+      "so_anh": {
+        "train": 500,
+        "val": 500
+      }
+    }
+  },
+  "C": {
+    "so_khung": 3766,
+    "C1_theo_wh_gop": {
+      "<0.5": {
+        "so_khung": 1780,
+        "pt_dung": 81.0
+      },
+      "0.5-0.8": {
+        "so_khung": 806,
+        "pt_dung": 91.1
+      },
+      "0.8-1.3": {
+        "so_khung": 151,
+        "pt_dung": 65.6
+      },
+      "1.3-2": {
+        "so_khung": 186,
+        "pt_dung": 81.7
+      },
+      ">=2": {
+        "so_khung": 843,
+        "pt_dung": 78.2
+      }
+    },
+    "C1_theo_wh_tung_lop": {
+      "jumpingjack": {
+        "<0.5": {
+          "so_khung": 156,
+          "pt_dung": 88.5
+        },
+        "0.5-0.8": {
+          "so_khung": 158,
+          "pt_dung": 95.6
+        },
+        "0.8-1.3": {
+          "so_khung": 52,
+          "pt_dung": 86.5
+        }
+      },
+      "pushup": {
+        "0.5-0.8": {
+          "so_khung": 12,
+          "pt_dung": 25.0
+        },
+        "0.8-1.3": {
+          "so_khung": 50,
+          "pt_dung": 70.0
+        },
+        "1.3-2": {
+          "so_khung": 186,
+          "pt_dung": 81.7
+        },
+        ">=2": {
+          "so_khung": 843,
+          "pt_dung": 78.2
+        }
+      },
+      "squat": {
+        "<0.5": {
+          "so_khung": 1624,
+          "pt_dung": 80.3
+        },
+        "0.5-0.8": {
+          "so_khung": 636,
+          "pt_dung": 91.2
+        },
+        "0.8-1.3": {
+          "so_khung": 49,
+          "pt_dung": 38.8
+        }
+      }
+    },
+    "C1_theo_h256_gop": {
+      "<16": {
+        "so_khung": 35,
+        "pt_dung": 0.0
+      },
+      "16-32": {
+        "so_khung": 243,
+        "pt_dung": 52.7
+      },
+      "32-64": {
+        "so_khung": 678,
+        "pt_dung": 77.3
+      },
+      "64-128": {
+        "so_khung": 2146,
+        "pt_dung": 87.1
+      },
+      ">=128": {
+        "so_khung": 664,
+        "pt_dung": 84.9
+      }
+    },
+    "C2_xoay_90": {
+      "jumpingjack": {
+        "so_khung": 366,
+        "pt_dung_goc": 91.3,
+        "pt_dung_xoay_thuan": 87.2,
+        "pt_dung_xoay_nguoc": 86.1,
+        "pt_dung_mot_trong_hai": 90.7,
+        "pt_khong_thay_goc": 0.3,
+        "pt_khong_thay_xoay_thuan": 0.8,
+        "pt_khong_thay_xoay_nguoc": 0.0
+      },
+      "pushup": {
+        "so_khung": 1091,
+        "pt_dung_goc": 77.8,
+        "pt_dung_xoay_thuan": 75.8,
+        "pt_dung_xoay_nguoc": 72.6,
+        "pt_dung_mot_trong_hai": 79.5,
+        "pt_khong_thay_goc": 2.7,
+        "pt_khong_thay_xoay_thuan": 1.8,
+        "pt_khong_thay_xoay_nguoc": 2.0
+      },
+      "squat": {
+        "so_khung": 2309,
+        "pt_dung_goc": 82.4,
+        "pt_dung_xoay_thuan": 78.1,
+        "pt_dung_xoay_nguoc": 78.9,
+        "pt_dung_mot_trong_hai": 84.0,
+        "pt_khong_thay_goc": 1.7,
+        "pt_khong_thay_xoay_thuan": 1.3,
+        "pt_khong_thay_xoay_nguoc": 2.1
+      }
+    },
+    "C3_phan_ra_loi_pt": {
+      "jumpingjack": {
+        "a_dung": 91.26,
+        "b_khong_thay": 0.27,
+        "c_chon_nham": 0.55,
+        "d_lech_khung": 7.1,
+        "e_cho_khac": 0.82
+      },
+      "pushup": {
+        "a_dung": 77.82,
+        "b_khong_thay": 2.66,
+        "c_chon_nham": 4.22,
+        "d_lech_khung": 9.17,
+        "e_cho_khac": 6.14
+      },
+      "squat": {
+        "a_dung": 82.42,
+        "b_khong_thay": 1.69,
+        "c_chon_nham": 1.17,
+        "d_lech_khung": 12.56,
+        "e_cho_khac": 2.17
+      },
+      "tong": {
+        "a_dung": 81.94,
+        "b_khong_thay": 1.83,
+        "c_chon_nham": 1.99,
+        "d_lech_khung": 11.05,
+        "e_cho_khac": 3.19
+      }
+    },
+    "C4_trong_loai_d": {
+      "jumpingjack": {
+        "so_khung": 26,
+        "pt_hop_to_bao_trum": 50.0,
+        "pt_hop_nho_ben_trong": 50.0
+      },
+      "pushup": {
+        "so_khung": 100,
+        "pt_hop_to_bao_trum": 34.0,
+        "pt_hop_nho_ben_trong": 1.0
+      },
+      "squat": {
+        "so_khung": 290,
+        "pt_hop_to_bao_trum": 76.6,
+        "pt_hop_nho_ben_trong": 1.4
+      }
+    },
+    "C5_trong_loai_b": {
+      "so_khung": 69,
+      "pt_co_hop_diem>=0.1_iou>=0.5": 53.6,
+      "pt_co_hop_bat_ky_iou>=0.3": 81.2,
+      "diem_gan_gt_p50": 0.20553169399499893,
+      "diem_gan_gt_p90": 0.280053049325943
+    }
+  }
+}

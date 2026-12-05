@@ -1,0 +1,3754 @@
+{
+  "ckpt": "E:\\fitcoach_data\\models\\pose\\e1_h2\\best.pth",
+  "ckpt_sha256": "6717631699b4a7e23f88fb5df27ce15a7e390888166380318690bbb4a4f8bd7c",
+  "manifest": "E:\\fitcoach_data\\manifests\\penn_action.csv",
+  "max_seq_moi_lop": null,
+  "seq_ids_theo_lop": {
+    "jumpingjack": [
+      "1039",
+      "1042",
+      "1043",
+      "1044",
+      "1045",
+      "1046",
+      "1048",
+      "1054",
+      "1055",
+      "1056",
+      "1057",
+      "1059",
+      "1061",
+      "1063",
+      "1065",
+      "1067",
+      "1068",
+      "1070",
+      "1071",
+      "1075",
+      "1076",
+      "1078",
+      "1079",
+      "1081",
+      "1086",
+      "1088",
+      "1090",
+      "1093",
+      "1097",
+      "1098",
+      "1099",
+      "1104",
+      "1105",
+      "1107",
+      "1110",
+      "1113",
+      "1117",
+      "1118",
+      "1120",
+      "1121",
+      "1122",
+      "1123",
+      "1124",
+      "1125",
+      "1126",
+      "1127",
+      "1128",
+      "1129",
+      "1135",
+      "1137",
+      "1138",
+      "1141",
+      "1142",
+      "1145",
+      "1147",
+      "1148"
+    ],
+    "pushup": [
+      "1348",
+      "1349",
+      "1350",
+      "1351",
+      "1352",
+      "1353",
+      "1358",
+      "1359",
+      "1360",
+      "1361",
+      "1362",
+      "1363",
+      "1364",
+      "1366",
+      "1368",
+      "1369",
+      "1370",
+      "1372",
+      "1379",
+      "1380",
+      "1381",
+      "1383",
+      "1384",
+      "1385",
+      "1391",
+      "1392",
+      "1393",
+      "1394",
+      "1396",
+      "1398",
+      "1399",
+      "1402",
+      "1405",
+      "1406",
+      "1407",
+      "1408",
+      "1410",
+      "1412",
+      "1413",
+      "1414",
+      "1416",
+      "1417",
+      "1420",
+      "1423",
+      "1429",
+      "1430",
+      "1431",
+      "1436",
+      "1437",
+      "1438",
+      "1439",
+      "1443",
+      "1444",
+      "1445",
+      "1450",
+      "1451",
+      "1452",
+      "1453",
+      "1454",
+      "1455",
+      "1459",
+      "1462",
+      "1464",
+      "1465",
+      "1468",
+      "1469",
+      "1471",
+      "1473",
+      "1479",
+      "1480",
+      "1481",
+      "1482",
+      "1486",
+      "1487",
+      "1491",
+      "1492",
+      "1495",
+      "1496",
+      "1497",
+      "1503",
+      "1504",
+      "1505",
+      "1506",
+      "1507",
+      "1508",
+      "1511",
+      "1512",
+      "1514",
+      "1515",
+      "1517",
+      "1518",
+      "1519",
+      "1522",
+      "1531",
+      "1532",
+      "1533",
+      "1537",
+      "1538",
+      "1540",
+      "1548",
+      "1549",
+      "1550",
+      "1551",
+      "1552",
+      "1554",
+      "1555",
+      "1556"
+    ],
+    "squat": [
+      "1659",
+      "1660",
+      "1663",
+      "1664",
+      "1668",
+      "1669",
+      "1671",
+      "1672",
+      "1674",
+      "1676",
+      "1679",
+      "1680",
+      "1681",
+      "1684",
+      "1687",
+      "1688",
+      "1689",
+      "1690",
+      "1692",
+      "1697",
+      "1698",
+      "1699",
+      "1700",
+      "1701",
+      "1703",
+      "1704",
+      "1705",
+      "1706",
+      "1712",
+      "1713",
+      "1714",
+      "1715",
+      "1719",
+      "1723",
+      "1724",
+      "1725",
+      "1726",
+      "1728",
+      "1729",
+      "1731",
+      "1732",
+      "1733",
+      "1734",
+      "1736",
+      "1740",
+      "1745",
+      "1754",
+      "1755",
+      "1756",
+      "1775",
+      "1781",
+      "1783",
+      "1785",
+      "1786",
+      "1790",
+      "1791",
+      "1792",
+      "1793",
+      "1794",
+      "1798",
+      "1799",
+      "1800",
+      "1806",
+      "1808",
+      "1809",
+      "1812",
+      "1815",
+      "1816",
+      "1820",
+      "1825",
+      "1826",
+      "1827",
+      "1833",
+      "1834",
+      "1835",
+      "1836",
+      "1838",
+      "1839",
+      "1841",
+      "1842",
+      "1843",
+      "1844",
+      "1845",
+      "1848",
+      "1849",
+      "1850",
+      "1851",
+      "1855",
+      "1856",
+      "1857",
+      "1858",
+      "1859",
+      "1860",
+      "1861",
+      "1862",
+      "1864",
+      "1866",
+      "1867",
+      "1868",
+      "1869",
+      "1870",
+      "1871",
+      "1872",
+      "1873",
+      "1874",
+      "1875",
+      "1876",
+      "1877",
+      "1878",
+      "1880",
+      "1882",
+      "1884",
+      "1885",
+      "1886",
+      "1887",
+      "1888",
+      "1889"
+    ]
+  },
+  "thiet_bi": "cuda",
+  "thiet_bi_suy_luan_e1": null,
+  "ten_gpu": null,
+  "so_luong_cpu_torch": 6,
+  "so_luong_cpu_opencv": 12,
+  "thoi_gian_chay_s": 10.066456300000027,
+  "cache": {
+    "E1_chuoi_cache": 280,
+    "E1_chuoi_suy_luan": 0,
+    "E0_chuoi_cache": 107,
+    "E0_chuoi_suy_luan": 0
+  },
+  "mo_ta_bien_the": {
+    "goc": "Hộp GT, padding 1,25, không xoay.",
+    "pad_1.1": "Padding 1,1, người lớn hơn trong ảnh cắt.",
+    "pad_1.6": "Padding 1,6, người nhỏ hơn trong ảnh cắt.",
+    "xoay_vua_+90": "Xoay +90°, cắt vừa theo hộp đổi chiều rộng và cao, padding 1,25.",
+    "xoay_vua_-90": "Xoay -90°, cắt vừa theo hộp đổi chiều rộng và cao, padding 1,25.",
+    "xoay_giu_+90": "Xoay +90°, giữ số pixel/người khi vừa hộp xoay × 1,1.",
+    "xoay_giu_-90": "Xoay -90°, giữ số pixel/người khi vừa hộp xoay × 1,1.",
+    "xoay_vua_dung": "Oracle dùng GT chọn chiều để vai ở trên chân, với cách cắt vừa.",
+    "xoay_giu_dung": "Oracle dùng GT chọn cùng chiều, với cách cắt giữ tỉ lệ."
+  },
+  "mo_ta_phep_do": {
+    "G1 hướng người": "G1a chia theo góc thân GT so với phương đứng. Cắt xoay giữ tỉ lệ khi hộp cho phép.",
+    "G2 độ phân giải": "Đổi padding ở cùng hướng. Cặp xoay vừa và xoay giữ cùng góc quay giúp so tỉ lệ cắt.",
+    "G3 nhầm trái/phải từng phần": "Chọn riêng tay và chân theo khoảng cách trên tập khớp nhìn thấy ở cả hai cách ghép. Tỉ lệ đổi tính trên khung có phát hiện. Ghép dùng nhãn, chỉ để chẩn đoán.",
+    "G4 bị che": "Khung đủ có 12 khớp thân vis = 1. MAE ở cả hai nhóm chỉ tính bộ ba GT nhìn thấy được.",
+    "G5 làm mượt thời gian": "Lọc x,y trước khi chọn ghép trái/phải. One Euro nhân quả, reset ở đầu mỗi đoạn phát hiện. Trung vị 5 dùng cả khung tương lai, chỉ là trần tham chiếu. Cửa sổ thu ngắn tại biên và khung mất người.",
+    "G6 chi co ngắn": "Leader thêm: chia mọi cặp (khung, góc) theo đoạn chi ngắn hơn của góc đó trên nhãn đã ghép trái/phải, chia cạnh dài hộp nhãn. Đoạn ngắn = chi chĩa về camera, vài pixel lệch đổi góc 2D rất nhiều.",
+    "G1/G2 biến thể theo nghiêng GT": "Leader thêm: mỗi biến thể G1/G2 chia theo góc thân GT (trung điểm vai/hông nhìn thấy). Phép thử xoay chỉ có nghĩa ở push-up [60,90] (thân nằm ngang trong ảnh) và JJ [0,30).",
+    "lệch có hướng sau xoay oracle": "Leader thêm: bias có dấu của push-up ở hai biến thể oracle, để tách bias do hướng người với bias do quy ước nhãn.",
+    "lệch có hướng": "Sai số có dấu là góc dự đoán trừ góc GT trên đúng cặp hợp lệ của MAE hình học. Độ lệch chuẩn tính trên toàn bộ các cặp được đo (ddof=0)."
+  },
+  "oracle_chi_chan_doan": true,
+  "so_khung_oracle_mac_dinh": 446,
+  "so_khung_phai_phong_to_xoay_giu": {
+    "jumpingjack": {
+      "xoay_giu_+90": 1634,
+      "xoay_giu_-90": 1634
+    },
+    "pushup": {
+      "xoay_giu_+90": 76,
+      "xoay_giu_-90": 76,
+      "xoay_giu_dung": 76
+    }
+  },
+  "E1": {
+    "theo_lop": {
+      "jumpingjack": {
+        "goc": {
+          "so_khung": 1699,
+          "mae_goc_hinh_hoc_mean": 11.923700087975288,
+          "mae_goc_hinh_hoc_per_angle": {
+            "l_knee": 6.114193421664985,
+            "r_knee": 5.520990700304762,
+            "l_hip": 6.03454607135552,
+            "r_hip": 5.587108392798838,
+            "l_elbow": 26.52967335761507,
+            "r_elbow": 24.69488097282162,
+            "l_shoulder": 11.05284835539145,
+            "r_shoulder": 9.855359431850061
+          },
+          "pck_lr_bat_bien": 0.9891803613351026,
+          "pck_mean": 0.5318975196488721,
+          "mae_goc_hinh_hoc_nhom": {
+            "knee": 5.8175920609848735,
+            "hip": 5.8108272320771786,
+            "elbow": 25.612277165218345,
+            "shoulder": 10.454103893620756
+          },
+          "so_khung_mat_nguoi": 0
+        },
+        "pad_1.1": {
+          "so_khung": 1699,
+          "mae_goc_hinh_hoc_mean": 11.75747299224226,
+          "mae_goc_hinh_hoc_per_angle": {
+            "l_knee": 6.061305782281327,
+            "r_knee": 5.243074720542567,
+            "l_hip": 5.663076168062506,
+            "r_hip": 5.2830088103069395,
+            "l_elbow": 26.427649344068293,
+            "r_elbow": 25.03598876510288,
+            "l_shoulder": 10.553022348712215,
+            "r_shoulder": 9.792657998861355
+          },
+          "pck_lr_bat_bien": 0.9884148208635296,
+          "pck_mean": 0.5298560783913443,
+          "mae_goc_hinh_hoc_nhom": {
+            "knee": 5.652190251411946,
+            "hip": 5.4730424891847225,
+            "elbow": 25.731819054585586,
+            "shoulder": 10.172840173786785
+          },
+          "so_khung_mat_nguoi": 0
+        },
+        "pad_1.6": {
+          "so_khung": 1699,
+          "mae_goc_hinh_hoc_mean": 13.271760929363914,
+          "mae_goc_hinh_hoc_per_angle": {
+            "l_knee": 7.629522110720987,
+            "r_knee": 6.736211782487728,
+            "l_hip": 6.175129702715243,
+            "r_hip": 6.087712576153411,
+            "l_elbow": 26.807477046940967,
+            "r_elbow": 27.765241323975175,
+            "l_shoulder": 12.492227596682966,
+            "r_shoulder": 12.480565295234838
+          },
+          "pck_lr_bat_bien": 0.9853526589772379,
+          "pck_mean": 0.5388894559559049,
+          "mae_goc_hinh_hoc_nhom": {
+            "knee": 7.182866946604357,
+            "hip": 6.131421139434327,
+            "elbow": 27.28635918545807,
+            "shoulder": 12.486396445958903
+          },
+          "so_khung_mat_nguoi": 0
+        },
+        "xoay_vua_+90": {
+          "so_khung": 1699,
+          "mae_goc_hinh_hoc_mean": 51.609525091081466,
+          "mae_goc_hinh_hoc_per_angle": {
+            "l_knee": 57.71250570735956,
+            "r_knee": 61.2482327883084,
+            "l_hip": 31.30100881217232,
+            "r_hip": 34.87439724102847,
+            "l_elbow": 76.50870339227437,
+            "r_elbow": 71.12462284510268,
+            "l_shoulder": 39.1838084001084,
+            "r_shoulder": 40.92292154229756
+          },
+          "pck_lr_bat_bien": 0.6550984995406757,
+          "pck_mean": 0.5417474737164438,
+          "mae_goc_hinh_hoc_nhom": {
+            "knee": 59.48036924783398,
+            "hip": 33.087703026600394,
+            "elbow": 73.81666311868852,
+            "shoulder": 40.05336497120298
+          },
+          "so_khung_mat_nguoi": 0
+        },
+        "xoay_vua_-90": {
+          "so_khung": 1699,
+          "mae_goc_hinh_hoc_mean": 52.0397734702152,
+          "mae_goc_hinh_hoc_per_angle": {
+            "l_knee": 57.86322850584133,
+            "r_knee": 50.96144272846275,
+            "l_hip": 47.93655911106316,
+            "r_hip": 40.78448159680377,
+            "l_elbow": 70.41214467911892,
+            "r_elbow": 72.92640692630317,
+            "l_shoulder": 39.69613696683496,
+            "r_shoulder": 35.737787247293554
+          },
+          "pck_lr_bat_bien": 0.6437685005613963,
+          "pck_mean": 0.522200673675615,
+          "mae_goc_hinh_hoc_nhom": {
+            "knee": 54.41233561715204,
+            "hip": 44.36052035393347,
+            "elbow": 71.66927580271104,
+            "shoulder": 37.71696210706426
+          },
+          "so_khung_mat_nguoi": 0
+        },
+        "xoay_giu_+90": {
+          "so_khung": 1699,
+          "mae_goc_hinh_hoc_mean": 50.18487073788805,
+          "mae_goc_hinh_hoc_per_angle": {
+            "l_knee": 59.65843091200718,
+            "r_knee": 62.51186102399757,
+            "l_hip": 34.542494125972794,
+            "r_hip": 36.54549016560975,
+            "l_elbow": 70.88298756914178,
+            "r_elbow": 65.50591612380872,
+            "l_shoulder": 34.82104837850345,
+            "r_shoulder": 37.01073760406319
+          },
+          "pck_lr_bat_bien": 0.6683678677146065,
+          "pck_mean": 0.5441972032254772,
+          "mae_goc_hinh_hoc_nhom": {
+            "knee": 61.08514596800237,
+            "hip": 35.54399214579127,
+            "elbow": 68.19445184647525,
+            "shoulder": 35.915892991283314
+          },
+          "so_khung_mat_nguoi": 0
+        },
+        "xoay_giu_-90": {
+          "so_khung": 1699,
+          "mae_goc_hinh_hoc_mean": 51.0697442206742,
+          "mae_goc_hinh_hoc_per_angle": {
+            "l_knee": 60.23302041091711,
+            "r_knee": 54.081885179952806,
+            "l_hip": 48.52506923422115,
+            "r_hip": 42.28116790816893,
+            "l_elbow": 64.11918126570107,
+            "r_elbow": 67.88994275182512,
+            "l_shoulder": 37.01396258852095,
+            "r_shoulder": 34.4137244260865
+          },
+          "pck_lr_bat_bien": 0.663264264570787,
+          "pck_mean": 0.5230682862100643,
+          "mae_goc_hinh_hoc_nhom": {
+            "knee": 57.15745279543496,
+            "hip": 45.40311857119504,
+            "elbow": 66.00456200876309,
+            "shoulder": 35.71384350730372
+          },
+          "so_khung_mat_nguoi": 0
+        }
+      },
+      "pushup": {
+        "goc": {
+          "so_khung": 5259,
+          "mae_goc_hinh_hoc_mean": 32.793042215080355,
+          "mae_goc_hinh_hoc_per_angle": {
+            "l_knee": 27.024343715341825,
+            "r_knee": 26.754634568742492,
+            "l_hip": 25.07712165571524,
+            "r_hip": 27.060756923151363,
+            "l_elbow": 39.4534230971956,
+            "r_elbow": 37.89442821511107,
+            "l_shoulder": 37.41663704634712,
+            "r_shoulder": 41.662992499038154
+          },
+          "pck_lr_bat_bien": 0.8804291655387947,
+          "pck_mean": 0.7241676304845338,
+          "mae_goc_hinh_hoc_nhom": {
+            "knee": 26.88948914204216,
+            "hip": 26.068939289433303,
+            "elbow": 38.67392565615334,
+            "shoulder": 39.53981477269264
+          },
+          "so_khung_mat_nguoi": 0
+        },
+        "pad_1.1": {
+          "so_khung": 5259,
+          "mae_goc_hinh_hoc_mean": 31.253612813104525,
+          "mae_goc_hinh_hoc_per_angle": {
+            "l_knee": 28.42611847712558,
+            "r_knee": 26.06346570580362,
+            "l_hip": 25.146299932385215,
+            "r_hip": 24.502927434318266,
+            "l_elbow": 36.09502294934373,
+            "r_elbow": 40.13434110595367,
+            "l_shoulder": 33.55178323512807,
+            "r_shoulder": 36.108943664778025
+          },
+          "pck_lr_bat_bien": 0.8897064251790241,
+          "pck_mean": 0.7401875138420652,
+          "mae_goc_hinh_hoc_nhom": {
+            "knee": 27.2447920914646,
+            "hip": 24.824613683351743,
+            "elbow": 38.1146820276487,
+            "shoulder": 34.83036344995305
+          },
+          "so_khung_mat_nguoi": 0
+        },
+        "pad_1.6": {
+          "so_khung": 5259,
+          "mae_goc_hinh_hoc_mean": 37.29949781441964,
+          "mae_goc_hinh_hoc_per_angle": {
+            "l_knee": 26.083549640521415,
+            "r_knee": 26.190620787439716,
+            "l_hip": 28.4279344254936,
+            "r_hip": 28.22996325389054,
+            "l_elbow": 45.53152772666915,
+            "r_elbow": 42.708279596361955,
+            "l_shoulder": 53.5982687495558,
+            "r_shoulder": 47.6258383354249
+          },
+          "pck_lr_bat_bien": 0.8167187538450181,
+          "pck_mean": 0.6603587863277309,
+          "mae_goc_hinh_hoc_nhom": {
+            "knee": 26.137085213980566,
+            "hip": 28.328948839692067,
+            "elbow": 44.11990366151555,
+            "shoulder": 50.61205354249035
+          },
+          "so_khung_mat_nguoi": 0
+        },
+        "xoay_vua_+90": {
+          "so_khung": 5259,
+          "mae_goc_hinh_hoc_mean": 41.46434793874457,
+          "mae_goc_hinh_hoc_per_angle": {
+            "l_knee": 33.77931749534371,
+            "r_knee": 46.69009937056769,
+            "l_hip": 35.11848307803462,
+            "r_hip": 57.28538326244547,
+            "l_elbow": 48.06356928881109,
+            "r_elbow": 49.53584949543896,
+            "l_shoulder": 23.663633053475337,
+            "r_shoulder": 37.5784484658397
+          },
+          "pck_lr_bat_bien": 0.696901838226247,
+          "pck_mean": 0.6247262347122081,
+          "mae_goc_hinh_hoc_nhom": {
+            "knee": 40.2347084329557,
+            "hip": 46.201933170240046,
+            "elbow": 48.799709392125024,
+            "shoulder": 30.621040759657518
+          },
+          "so_khung_mat_nguoi": 0
+        },
+        "xoay_vua_-90": {
+          "so_khung": 5259,
+          "mae_goc_hinh_hoc_mean": 40.78211367647306,
+          "mae_goc_hinh_hoc_per_angle": {
+            "l_knee": 60.10630605121981,
+            "r_knee": 26.77097355038,
+            "l_hip": 57.07812496258258,
+            "r_hip": 22.75439119808731,
+            "l_elbow": 53.87521853699897,
+            "r_elbow": 47.3050816063936,
+            "l_shoulder": 36.21927358338976,
+            "r_shoulder": 22.147539922732488
+          },
+          "pck_lr_bat_bien": 0.665871004257204,
+          "pck_mean": 0.6067130939783941,
+          "mae_goc_hinh_hoc_nhom": {
+            "knee": 43.438639800799905,
+            "hip": 39.91625808033494,
+            "elbow": 50.590150071696286,
+            "shoulder": 29.18340675306112
+          },
+          "so_khung_mat_nguoi": 0
+        },
+        "xoay_giu_+90": {
+          "so_khung": 5259,
+          "mae_goc_hinh_hoc_mean": 41.35516542508768,
+          "mae_goc_hinh_hoc_per_angle": {
+            "l_knee": 36.23321039078353,
+            "r_knee": 48.80929114907516,
+            "l_hip": 35.39107353521743,
+            "r_hip": 50.36386950847859,
+            "l_elbow": 48.78111787004689,
+            "r_elbow": 50.04432583831851,
+            "l_shoulder": 26.630563090666264,
+            "r_shoulder": 34.58787201811508
+          },
+          "pck_lr_bat_bien": 0.6234958289243793,
+          "pck_mean": 0.5455373182075448,
+          "mae_goc_hinh_hoc_nhom": {
+            "knee": 42.521250769929345,
+            "hip": 42.87747152184801,
+            "elbow": 49.4127218541827,
+            "shoulder": 30.60921755439067
+          },
+          "so_khung_mat_nguoi": 0
+        },
+        "xoay_giu_-90": {
+          "so_khung": 5259,
+          "mae_goc_hinh_hoc_mean": 40.20885786400541,
+          "mae_goc_hinh_hoc_per_angle": {
+            "l_knee": 56.80374083264403,
+            "r_knee": 30.275681231057977,
+            "l_hip": 47.83870469843158,
+            "r_hip": 29.23252228144655,
+            "l_elbow": 48.58926374297322,
+            "r_elbow": 48.17946189583749,
+            "l_shoulder": 34.21981763955053,
+            "r_shoulder": 26.53167059010193
+          },
+          "pck_lr_bat_bien": 0.6383099146098383,
+          "pck_mean": 0.569357974259911,
+          "mae_goc_hinh_hoc_nhom": {
+            "knee": 43.539711031851006,
+            "hip": 38.53561348993907,
+            "elbow": 48.384362819405354,
+            "shoulder": 30.375744114826226
+          },
+          "so_khung_mat_nguoi": 0
+        },
+        "xoay_vua_dung": {
+          "so_khung": 5259,
+          "mae_goc_hinh_hoc_mean": 24.431001209587304,
+          "mae_goc_hinh_hoc_per_angle": {
+            "l_knee": 17.781033807470035,
+            "r_knee": 18.947463825722764,
+            "l_hip": 16.634391363603058,
+            "r_hip": 17.724019200148767,
+            "l_elbow": 42.5935388290641,
+            "r_elbow": 43.76551721723282,
+            "l_shoulder": 18.88056242852061,
+            "r_shoulder": 19.121483004936273
+          },
+          "pck_lr_bat_bien": 0.8806260304648473,
+          "pck_mean": 0.8148239289317617,
+          "mae_goc_hinh_hoc_nhom": {
+            "knee": 18.3642488165964,
+            "hip": 17.179205281875912,
+            "elbow": 43.179528023148464,
+            "shoulder": 19.001022716728443
+          },
+          "so_khung_mat_nguoi": 0
+        },
+        "xoay_giu_dung": {
+          "so_khung": 5259,
+          "mae_goc_hinh_hoc_mean": 27.9511577682023,
+          "mae_goc_hinh_hoc_per_angle": {
+            "l_knee": 21.65662700964745,
+            "r_knee": 21.22970012750859,
+            "l_hip": 20.989208856563025,
+            "r_hip": 21.817589133062796,
+            "l_elbow": 43.76127901905677,
+            "r_elbow": 45.15516053163117,
+            "l_shoulder": 24.46611314588447,
+            "r_shoulder": 24.533584322264126
+          },
+          "pck_lr_bat_bien": 0.8484632231710018,
+          "pck_mean": 0.7770012550139036,
+          "mae_goc_hinh_hoc_nhom": {
+            "knee": 21.443163568578022,
+            "hip": 21.40339899481291,
+            "elbow": 44.45821977534397,
+            "shoulder": 24.4998487340743
+          },
+          "so_khung_mat_nguoi": 0
+        }
+      },
+      "squat": {
+        "goc": {
+          "so_khung": 11313,
+          "mae_goc_hinh_hoc_mean": 19.930089498021122,
+          "mae_goc_hinh_hoc_per_angle": {
+            "l_knee": 18.787714087633045,
+            "r_knee": 19.115761407378713,
+            "l_hip": 16.679534108016668,
+            "r_hip": 17.986534359119638,
+            "l_elbow": 24.870141160215542,
+            "r_elbow": 19.936541642520613,
+            "l_shoulder": 19.005763292188455,
+            "r_shoulder": 23.058725927096308
+          },
+          "pck_lr_bat_bien": 0.956108917444594,
+          "pck_mean": 0.6043069408623012,
+          "mae_goc_hinh_hoc_nhom": {
+            "knee": 18.95173774750588,
+            "hip": 17.333034233568153,
+            "elbow": 22.403341401368078,
+            "shoulder": 21.032244609642383
+          },
+          "so_khung_mat_nguoi": 10
+        },
+        "pad_1.1": {
+          "so_khung": 11313,
+          "mae_goc_hinh_hoc_mean": 19.994490642894924,
+          "mae_goc_hinh_hoc_per_angle": {
+            "l_knee": 19.091252833871177,
+            "r_knee": 19.917813965951858,
+            "l_hip": 16.065503764186907,
+            "r_hip": 17.92750948852818,
+            "l_elbow": 24.91794305989618,
+            "r_elbow": 20.364920422970457,
+            "l_shoulder": 18.302561722195513,
+            "r_shoulder": 23.368419885559096
+          },
+          "pck_lr_bat_bien": 0.9535411864058613,
+          "pck_mean": 0.5987720539565883,
+          "mae_goc_hinh_hoc_nhom": {
+            "knee": 19.504533399911516,
+            "hip": 16.996506626357544,
+            "elbow": 22.64143174143332,
+            "shoulder": 20.835490803877306
+          },
+          "so_khung_mat_nguoi": 10
+        },
+        "pad_1.6": {
+          "so_khung": 11313,
+          "mae_goc_hinh_hoc_mean": 23.55173388450359,
+          "mae_goc_hinh_hoc_per_angle": {
+            "l_knee": 23.430790445954475,
+            "r_knee": 23.689603159532243,
+            "l_hip": 19.054165717709,
+            "r_hip": 21.381804696952162,
+            "l_elbow": 27.177083413213936,
+            "r_elbow": 27.247721166103855,
+            "l_shoulder": 20.77014773153151,
+            "r_shoulder": 25.662554745031553
+          },
+          "pck_lr_bat_bien": 0.9461803574281606,
+          "pck_mean": 0.6038048067925045,
+          "mae_goc_hinh_hoc_nhom": {
+            "knee": 23.56019680274336,
+            "hip": 20.21798520733058,
+            "elbow": 27.212402289658897,
+            "shoulder": 23.216351238281533
+          },
+          "so_khung_mat_nguoi": 10
+        }
+      }
+    },
+    "G1 hướng người": {
+      "jumpingjack": {
+        "[0,30)": {
+          "so_khung": 1699,
+          "mae_goc_hinh_hoc_mean": 11.923700087975288,
+          "mae_goc_hinh_hoc_per_angle": {
+            "l_knee": 6.114193421664985,
+            "r_knee": 5.520990700304762,
+            "l_hip": 6.03454607135552,
+            "r_hip": 5.587108392798838,
+            "l_elbow": 26.52967335761507,
+            "r_elbow": 24.69488097282162,
+            "l_shoulder": 11.05284835539145,
+            "r_shoulder": 9.855359431850061
+          },
+          "pck_lr_bat_bien": 0.9891803613351026,
+          "pck_mean": 0.5318975196488721,
+          "mae_goc_hinh_hoc_nhom": {
+            "knee": 5.8175920609848735,
+            "hip": 5.8108272320771786,
+            "elbow": 25.612277165218345,
+            "shoulder": 10.454103893620756
+          },
+          "so_khung_mat_nguoi": 0
+        },
+        "[30,60)": {
+          "so_khung": 0,
+          "mae_goc_hinh_hoc_mean": null
+        },
+        "[60,90]": {
+          "so_khung": 0,
+          "mae_goc_hinh_hoc_mean": null
+        }
+      },
+      "pushup": {
+        "[0,30)": {
+          "so_khung": 299,
+          "mae_goc_hinh_hoc_mean": 39.157650929258196,
+          "mae_goc_hinh_hoc_per_angle": {
+            "l_knee": 29.741549437928516,
+            "r_knee": 42.01455642567692,
+            "l_hip": 52.94909263481382,
+            "r_hip": 74.5870711740062,
+            "l_elbow": 26.497423903659083,
+            "r_elbow": 20.168031128836912,
+            "l_shoulder": 34.696428447435714,
+            "r_shoulder": 32.60705428170843
+          },
+          "pck_lr_bat_bien": 0.6859351988217968,
+          "pck_mean": 0.2036082474226804,
+          "mae_goc_hinh_hoc_nhom": {
+            "knee": 35.87805293180272,
+            "hip": 63.76808190441001,
+            "elbow": 23.332727516248,
+            "shoulder": 33.651741364572075
+          },
+          "so_khung_mat_nguoi": 0
+        },
+        "[30,60)": {
+          "so_khung": 240,
+          "mae_goc_hinh_hoc_mean": 35.20297317101364,
+          "mae_goc_hinh_hoc_per_angle": {
+            "l_knee": 37.26201975198972,
+            "r_knee": 25.307590397365868,
+            "l_hip": 28.258272906121434,
+            "r_hip": 30.221338528087625,
+            "l_elbow": 52.21906283667185,
+            "r_elbow": 44.82841589171761,
+            "l_shoulder": 29.39613950888132,
+            "r_shoulder": 34.13094554727372
+          },
+          "pck_lr_bat_bien": 0.7966101694915254,
+          "pck_mean": 0.6069915254237288,
+          "mae_goc_hinh_hoc_nhom": {
+            "knee": 31.28480507467779,
+            "hip": 29.23980571710453,
+            "elbow": 48.52373936419473,
+            "shoulder": 31.76354252807752
+          },
+          "so_khung_mat_nguoi": 0
+        },
+        "[60,90]": {
+          "so_khung": 4066,
+          "mae_goc_hinh_hoc_mean": 33.75581856634345,
+          "mae_goc_hinh_hoc_per_angle": {
+            "l_knee": 26.482361563989134,
+            "r_knee": 26.411693449614308,
+            "l_hip": 23.901219364076027,
+            "r_hip": 25.407132367368387,
+            "l_elbow": 44.47217986385542,
+            "r_elbow": 41.951379574211664,
+            "l_shoulder": 38.41807860664212,
+            "r_shoulder": 43.00250374099054
+          },
+          "pck_lr_bat_bien": 0.9120057557557557,
+          "pck_mean": 0.8418418418418419,
+          "mae_goc_hinh_hoc_nhom": {
+            "knee": 26.44702750680172,
+            "hip": 24.65417586572221,
+            "elbow": 43.211779719033544,
+            "shoulder": 40.71029117381633
+          },
+          "so_khung_mat_nguoi": 0
+        }
+      },
+      "squat": {
+        "[0,30)": {
+          "so_khung": 6197,
+          "mae_goc_hinh_hoc_mean": 19.01408298106347,
+          "mae_goc_hinh_hoc_per_angle": {
+            "l_knee": 16.341755991013713,
+            "r_knee": 15.921645528105904,
+            "l_hip": 16.38631500793204,
+            "r_hip": 17.68421470327392,
+            "l_elbow": 24.80821824179824,
+            "r_elbow": 19.89713560416864,
+            "l_shoulder": 18.563242690882678,
+            "r_shoulder": 22.510136081332607
+          },
+          "pck_lr_bat_bien": 0.9768383457981931,
+          "pck_mean": 0.5451475450414611,
+          "mae_goc_hinh_hoc_nhom": {
+            "knee": 16.13170075955981,
+            "hip": 17.035264855602982,
+            "elbow": 22.35267692298344,
+            "shoulder": 20.536689386107643
+          },
+          "so_khung_mat_nguoi": 0
+        },
+        "[30,60)": {
+          "so_khung": 507,
+          "mae_goc_hinh_hoc_mean": 25.14931198720724,
+          "mae_goc_hinh_hoc_per_angle": {
+            "l_knee": 27.046376456342205,
+            "r_knee": 25.818908129024706,
+            "l_hip": 22.67559320558057,
+            "r_hip": 22.908298356287983,
+            "l_elbow": 23.58355688435655,
+            "r_elbow": 19.937374124104366,
+            "l_shoulder": 27.150600803999847,
+            "r_shoulder": 32.07378793796172
+          },
+          "pck_lr_bat_bien": 0.9595982652362475,
+          "pck_mean": 0.4916685688199041,
+          "mae_goc_hinh_hoc_nhom": {
+            "knee": 26.432642292683454,
+            "hip": 22.791945780934277,
+            "elbow": 21.76046550423046,
+            "shoulder": 29.61219437098078
+          },
+          "so_khung_mat_nguoi": 0
+        },
+        "[60,90]": {
+          "so_khung": 3,
+          "mae_goc_hinh_hoc_mean": 45.730806649047146,
+          "mae_goc_hinh_hoc_per_angle": {
+            "l_knee": null,
+            "r_knee": 82.61625494646276,
+            "l_hip": null,
+            "r_hip": null,
+            "l_elbow": 8.845358351631535,
+            "r_elbow": null,
+            "l_shoulder": null,
+            "r_shoulder": null
+          },
+          "pck_lr_bat_bien": 1.0,
+          "pck_mean": 0.03333333333333333,
+          "mae_goc_hinh_hoc_nhom": {
+            "knee": 82.61625494646276,
+            "hip": null,
+            "elbow": 8.845358351631535,
+            "shoulder": null
+          },
+          "so_khung_mat_nguoi": 0
+        }
+      },
+      "gộp": {
+        "[0,30)": {
+          "so_khung": 8195,
+          "mae_goc_hinh_hoc_mean": 17.469884033773127,
+          "mae_goc_hinh_hoc_per_angle": {
+            "l_knee": 13.785951659222075,
+            "r_knee": 13.717780975194957,
+            "l_hip": 13.962570928228615,
+            "r_hip": 15.254598177377547,
+            "l_elbow": 25.517171784983187,
+            "r_elbow": 21.616060816950498,
+            "l_shoulder": 17.034862299978595,
+            "r_shoulder": 18.870075628249523
+          },
+          "pck_lr_bat_bien": 0.9698867742712599,
+          "pck_mean": 0.5300942068493324,
+          "mae_goc_hinh_hoc_nhom": {
+            "knee": 13.751866317208517,
+            "hip": 14.60858455280308,
+            "elbow": 23.566616300966842,
+            "shoulder": 17.95246896411406
+          },
+          "so_khung_mat_nguoi": 0
+        },
+        "[30,60)": {
+          "so_khung": 747,
+          "mae_goc_hinh_hoc_mean": 28.80858772505278,
+          "mae_goc_hinh_hoc_per_angle": {
+            "l_knee": 30.966665340106097,
+            "r_knee": 25.722289704146494,
+            "l_hip": 24.851892071893108,
+            "r_hip": 24.800621419610803,
+            "l_elbow": 33.49284641008964,
+            "r_elbow": 29.607880216251402,
+            "l_shoulder": 28.148618006169386,
+            "r_shoulder": 32.87788863215533
+          },
+          "pck_lr_bat_bien": 0.9105120433881002,
+          "pck_mean": 0.5263997447758814,
+          "mae_goc_hinh_hoc_nhom": {
+            "knee": 28.344477522126297,
+            "hip": 24.826256745751955,
+            "elbow": 31.55036331317052,
+            "shoulder": 30.51325331916236
+          },
+          "so_khung_mat_nguoi": 0
+        },
+        "[60,90]": {
+          "so_khung": 4069,
+          "mae_goc_hinh_hoc_mean": 33.756696928796934,
+          "mae_goc_hinh_hoc_per_angle": {
+            "l_knee": 26.482361563989134,
+            "r_knee": 26.477868365034453,
+            "l_hip": 23.901219364076027,
+            "r_hip": 25.407132367368387,
+            "l_elbow": 44.413031848063135,
+            "r_elbow": 41.951379574211664,
+            "l_shoulder": 38.41807860664212,
+            "r_shoulder": 43.00250374099054
+          },
+          "pck_lr_bat_bien": 0.9120882555159697,
+          "pck_mean": 0.8410838177386086,
+          "mae_goc_hinh_hoc_nhom": {
+            "knee": 26.48011496451179,
+            "hip": 24.65417586572221,
+            "elbow": 43.1822057111374,
+            "shoulder": 40.71029117381633
+          },
+          "so_khung_mat_nguoi": 0
+        }
+      }
+    },
+    "G3 nhầm trái/phải từng phần": {
+      "jumpingjack": {
+        "mae_ghep_ca_khung": 11.923700087975288,
+        "mae_goc_hinh_hoc_mean": 11.93395001008594,
+        "mae_goc_hinh_hoc_per_angle": {
+          "l_knee": 6.091653076541689,
+          "r_knee": 5.548727397638211,
+          "l_hip": 6.0330852361163085,
+          "r_hip": 5.583475633921511,
+          "l_elbow": 26.820207180379935,
+          "r_elbow": 24.430798866514138,
+          "l_shoulder": 11.102460348231451,
+          "r_shoulder": 9.861192341344276
+        },
+        "so_khung_tinh_ti_le": 1699,
+        "phan_tram_tay_doi": 95.87992937021778,
+        "phan_tram_chan_doi": 95.87992937021778,
+        "phan_tram_tay_chan_khac": 0.35314891112419067
+      },
+      "pushup": {
+        "mae_ghep_ca_khung": 32.793042215080355,
+        "mae_goc_hinh_hoc_mean": 33.96262769593034,
+        "mae_goc_hinh_hoc_per_angle": {
+          "l_knee": 29.1242546584642,
+          "r_knee": 29.437848286681884,
+          "l_hip": 22.818542774712792,
+          "r_hip": 27.070866538590792,
+          "l_elbow": 39.46776036797953,
+          "r_elbow": 39.221651858232235,
+          "l_shoulder": 43.369558876593054,
+          "r_shoulder": 41.190538206188165
+        },
+        "so_khung_tinh_ti_le": 5259,
+        "phan_tram_tay_doi": 47.59459973378969,
+        "phan_tram_chan_doi": 20.669328769728086,
+        "phan_tram_tay_chan_khac": 44.22894086328199
+      },
+      "squat": {
+        "mae_ghep_ca_khung": 19.930089498021122,
+        "mae_goc_hinh_hoc_mean": 20.066916637851378,
+        "mae_goc_hinh_hoc_per_angle": {
+          "l_knee": 18.531723344955996,
+          "r_knee": 19.14613454671626,
+          "l_hip": 16.563416135058475,
+          "r_hip": 18.17669375066866,
+          "l_elbow": 24.94747388805773,
+          "r_elbow": 21.145745100959264,
+          "l_shoulder": 18.509323655721616,
+          "r_shoulder": 23.51482268067304
+        },
+        "so_khung_tinh_ti_le": 11303,
+        "phan_tram_tay_doi": 58.205786074493496,
+        "phan_tram_chan_doi": 69.9283376094842,
+        "phan_tram_tay_chan_khac": 20.587454658055385
+      }
+    },
+    "G4 bị che": {
+      "jumpingjack": {
+        "thiếu": {
+          "so_khung": 237,
+          "mae_goc_hinh_hoc_mean": 11.53865456501221,
+          "mae_goc_hinh_hoc_per_angle": {
+            "l_knee": 13.849716728133226,
+            "r_knee": 5.904828544582554,
+            "l_hip": 5.350628446791886,
+            "r_hip": 4.25125390658458,
+            "l_elbow": 19.392477337504264,
+            "r_elbow": 17.101957256592556,
+            "l_shoulder": 18.528459400611602,
+            "r_shoulder": 7.9299148992970165
+          },
+          "pck_lr_bat_bien": 0.9882926829268293,
+          "pck_mean": 0.5385365853658537,
+          "mae_goc_hinh_hoc_nhom": {
+            "knee": 9.87727263635789,
+            "hip": 4.800941176688233,
+            "elbow": 18.247217297048408,
+            "shoulder": 13.22918714995431
+          },
+          "so_khung_mat_nguoi": 0
+        },
+        "đủ": {
+          "so_khung": 1462,
+          "mae_goc_hinh_hoc_mean": 12.017824836228868,
+          "mae_goc_hinh_hoc_per_angle": {
+            "l_knee": 5.664453694544738,
+            "r_knee": 5.516002383587062,
+            "l_hip": 6.131847621225038,
+            "r_hip": 5.722338532306163,
+            "l_elbow": 27.52556117437472,
+            "r_elbow": 25.572585561086125,
+            "l_shoulder": 9.92792740467433,
+            "r_shoulder": 10.081882318032774
+          },
+          "pck_lr_bat_bien": 0.9892840857273142,
+          "pck_mean": 0.5311217510259918,
+          "mae_goc_hinh_hoc_nhom": {
+            "knee": 5.5902280390659005,
+            "hip": 5.927093076765601,
+            "elbow": 26.549073367730422,
+            "shoulder": 10.004904861353552
+          },
+          "so_khung_mat_nguoi": 0
+        }
+      },
+      "pushup": {
+        "thiếu": {
+          "so_khung": 5154,
+          "mae_goc_hinh_hoc_mean": 32.68019918876091,
+          "mae_goc_hinh_hoc_per_angle": {
+            "l_knee": 26.252413741756985,
+            "r_knee": 26.516847762423215,
+            "l_hip": 24.110608120062416,
+            "r_hip": 26.483154775817216,
+            "l_elbow": 39.94091470794006,
+            "r_elbow": 38.30482338878247,
+            "l_shoulder": 37.47921791745562,
+            "r_shoulder": 42.3536130958493
+          },
+          "pck_lr_bat_bien": 0.8802092592122305,
+          "pck_mean": 0.7237219696777306,
+          "mae_goc_hinh_hoc_nhom": {
+            "knee": 26.3846307520901,
+            "hip": 25.296881447939818,
+            "elbow": 39.12286904836127,
+            "shoulder": 39.916415506652456
+          },
+          "so_khung_mat_nguoi": 0
+        },
+        "đủ": {
+          "so_khung": 105,
+          "mae_goc_hinh_hoc_mean": 34.04683029415463,
+          "mae_goc_hinh_hoc_per_angle": {
+            "l_knee": 42.42618461686783,
+            "r_knee": 32.63589491170603,
+            "l_hip": 43.597361976986505,
+            "r_hip": 40.9452123504978,
+            "l_elbow": 26.275915494259603,
+            "r_elbow": 26.45808270880132,
+            "l_shoulder": 36.079194429513976,
+            "r_shoulder": 23.95679586460401
+          },
+          "pck_lr_bat_bien": 0.8873015873015873,
+          "pck_mean": 0.7380952380952381,
+          "mae_goc_hinh_hoc_nhom": {
+            "knee": 37.53103976428693,
+            "hip": 42.27128716374215,
+            "elbow": 26.36699910153046,
+            "shoulder": 30.017995147058993
+          },
+          "so_khung_mat_nguoi": 0
+        }
+      },
+      "squat": {
+        "thiếu": {
+          "so_khung": 9558,
+          "mae_goc_hinh_hoc_mean": 20.5463039500033,
+          "mae_goc_hinh_hoc_per_angle": {
+            "l_knee": 20.790731177847803,
+            "r_knee": 20.151728070924882,
+            "l_hip": 16.765734781871913,
+            "r_hip": 16.65404664648932,
+            "l_elbow": 25.83329780266171,
+            "r_elbow": 19.779007269437383,
+            "l_shoulder": 21.422472313951847,
+            "r_shoulder": 22.973413536841555
+          },
+          "pck_lr_bat_bien": 0.9474806958507346,
+          "pck_mean": 0.6975332752456209,
+          "mae_goc_hinh_hoc_nhom": {
+            "knee": 20.471229624386343,
+            "hip": 16.709890714180617,
+            "elbow": 22.806152536049545,
+            "shoulder": 22.197942925396703
+          },
+          "so_khung_mat_nguoi": 10
+        },
+        "đủ": {
+          "so_khung": 1755,
+          "mae_goc_hinh_hoc_mean": 18.689675425058528,
+          "mae_goc_hinh_hoc_per_angle": {
+            "l_knee": 13.076547409892513,
+            "r_knee": 15.722158929471634,
+            "l_hip": 16.53817482633268,
+            "r_hip": 20.262013376072957,
+            "l_elbow": 24.12705620644226,
+            "r_elbow": 20.04710310960468,
+            "l_shoulder": 16.612463987444997,
+            "r_shoulder": 23.131885555206505
+          },
+          "pck_lr_bat_bien": 0.98338081671415,
+          "pck_mean": 0.309639126305793,
+          "mae_goc_hinh_hoc_nhom": {
+            "knee": 14.399353169682072,
+            "hip": 18.400094101202818,
+            "elbow": 22.08707965802347,
+            "shoulder": 19.872174771325753
+          },
+          "so_khung_mat_nguoi": 0
+        }
+      }
+    },
+    "G5 làm mượt thời gian": {
+      "jumpingjack": {
+        "goc": {
+          "so_khung": 1699,
+          "mae_goc_hinh_hoc_mean": 11.923700087975288,
+          "mae_goc_hinh_hoc_per_angle": {
+            "l_knee": 6.114193421664985,
+            "r_knee": 5.520990700304762,
+            "l_hip": 6.03454607135552,
+            "r_hip": 5.587108392798838,
+            "l_elbow": 26.52967335761507,
+            "r_elbow": 24.69488097282162,
+            "l_shoulder": 11.05284835539145,
+            "r_shoulder": 9.855359431850061
+          },
+          "pck_lr_bat_bien": 0.9891803613351026,
+          "pck_mean": 0.5318975196488721,
+          "mae_goc_hinh_hoc_nhom": {
+            "knee": 5.8175920609848735,
+            "hip": 5.8108272320771786,
+            "elbow": 25.612277165218345,
+            "shoulder": 10.454103893620756
+          },
+          "so_khung_mat_nguoi": 0
+        },
+        "one_euro": {
+          "so_khung": 1699,
+          "mae_goc_hinh_hoc_mean": 12.602377455085874,
+          "mae_goc_hinh_hoc_per_angle": {
+            "l_knee": 5.560057359460188,
+            "r_knee": 4.842931600663504,
+            "l_hip": 5.828998157953397,
+            "r_hip": 5.488248305696941,
+            "l_elbow": 24.78884504874078,
+            "r_elbow": 22.69955441041924,
+            "l_shoulder": 16.467740271632167,
+            "r_shoulder": 15.142644486120775
+          },
+          "pck_lr_bat_bien": 0.9913749106869449,
+          "pck_mean": 0.5343982851893436,
+          "mae_goc_hinh_hoc_nhom": {
+            "knee": 5.201494480061847,
+            "hip": 5.658623231825169,
+            "elbow": 23.74419972958001,
+            "shoulder": 15.80519237887647
+          },
+          "so_khung_mat_nguoi": 0
+        },
+        "trung_vi_5_khong_nhan_qua": {
+          "so_khung": 1699,
+          "mae_goc_hinh_hoc_mean": 11.475792572589436,
+          "mae_goc_hinh_hoc_per_angle": {
+            "l_knee": 5.624840602351617,
+            "r_knee": 5.335973534558738,
+            "l_hip": 5.603537226147576,
+            "r_hip": 5.27750732389415,
+            "l_elbow": 26.086924701452237,
+            "r_elbow": 23.664910751788007,
+            "l_shoulder": 10.828152086581962,
+            "r_shoulder": 9.384494353941198
+          },
+          "pck_lr_bat_bien": 0.9925487394100235,
+          "pck_mean": 0.5305705828314791,
+          "mae_goc_hinh_hoc_nhom": {
+            "knee": 5.480407068455177,
+            "hip": 5.440522275020863,
+            "elbow": 24.875917726620123,
+            "shoulder": 10.10632322026158
+          },
+          "so_khung_mat_nguoi": 0
+        }
+      },
+      "pushup": {
+        "goc": {
+          "so_khung": 5259,
+          "mae_goc_hinh_hoc_mean": 32.793042215080355,
+          "mae_goc_hinh_hoc_per_angle": {
+            "l_knee": 27.024343715341825,
+            "r_knee": 26.754634568742492,
+            "l_hip": 25.07712165571524,
+            "r_hip": 27.060756923151363,
+            "l_elbow": 39.4534230971956,
+            "r_elbow": 37.89442821511107,
+            "l_shoulder": 37.41663704634712,
+            "r_shoulder": 41.662992499038154
+          },
+          "pck_lr_bat_bien": 0.8804291655387947,
+          "pck_mean": 0.7241676304845338,
+          "mae_goc_hinh_hoc_nhom": {
+            "knee": 26.88948914204216,
+            "hip": 26.068939289433303,
+            "elbow": 38.67392565615334,
+            "shoulder": 39.53981477269264
+          },
+          "so_khung_mat_nguoi": 0
+        },
+        "one_euro": {
+          "so_khung": 5259,
+          "mae_goc_hinh_hoc_mean": 32.35463319981967,
+          "mae_goc_hinh_hoc_per_angle": {
+            "l_knee": 25.498134033969873,
+            "r_knee": 26.621160590001498,
+            "l_hip": 25.103878790464165,
+            "r_hip": 26.973509165030407,
+            "l_elbow": 38.59709502314366,
+            "r_elbow": 38.984889077674474,
+            "l_shoulder": 36.17050634012378,
+            "r_shoulder": 40.88789257814953
+          },
+          "pck_lr_bat_bien": 0.8786819893200778,
+          "pck_mean": 0.723577035706376,
+          "mae_goc_hinh_hoc_nhom": {
+            "knee": 26.059647311985685,
+            "hip": 26.038693977747286,
+            "elbow": 38.790992050409066,
+            "shoulder": 38.529199459136656
+          },
+          "so_khung_mat_nguoi": 0
+        },
+        "trung_vi_5_khong_nhan_qua": {
+          "so_khung": 5259,
+          "mae_goc_hinh_hoc_mean": 32.07114100802812,
+          "mae_goc_hinh_hoc_per_angle": {
+            "l_knee": 24.500212616154386,
+            "r_knee": 27.063055089234386,
+            "l_hip": 23.070720405436273,
+            "r_hip": 26.399701196988392,
+            "l_elbow": 40.12747124477195,
+            "r_elbow": 37.75391196406802,
+            "l_shoulder": 36.739115020684814,
+            "r_shoulder": 40.91494052688676
+          },
+          "pck_lr_bat_bien": 0.8871963973718532,
+          "pck_mean": 0.7300735782661122,
+          "mae_goc_hinh_hoc_nhom": {
+            "knee": 25.781633852694384,
+            "hip": 24.735210801212332,
+            "elbow": 38.94069160441998,
+            "shoulder": 38.82702777378579
+          },
+          "so_khung_mat_nguoi": 0
+        }
+      },
+      "squat": {
+        "goc": {
+          "so_khung": 11313,
+          "mae_goc_hinh_hoc_mean": 19.930089498021122,
+          "mae_goc_hinh_hoc_per_angle": {
+            "l_knee": 18.787714087633045,
+            "r_knee": 19.115761407378713,
+            "l_hip": 16.679534108016668,
+            "r_hip": 17.986534359119638,
+            "l_elbow": 24.870141160215542,
+            "r_elbow": 19.936541642520613,
+            "l_shoulder": 19.005763292188455,
+            "r_shoulder": 23.058725927096308
+          },
+          "pck_lr_bat_bien": 0.956108917444594,
+          "pck_mean": 0.6043069408623012,
+          "mae_goc_hinh_hoc_nhom": {
+            "knee": 18.95173774750588,
+            "hip": 17.333034233568153,
+            "elbow": 22.403341401368078,
+            "shoulder": 21.032244609642383
+          },
+          "so_khung_mat_nguoi": 10
+        },
+        "one_euro": {
+          "so_khung": 11313,
+          "mae_goc_hinh_hoc_mean": 19.54463605259568,
+          "mae_goc_hinh_hoc_per_angle": {
+            "l_knee": 19.232101785918356,
+            "r_knee": 19.725102831075393,
+            "l_hip": 16.60626744327004,
+            "r_hip": 17.67201839999184,
+            "l_elbow": 23.658780797365935,
+            "r_elbow": 18.013949146792648,
+            "l_shoulder": 18.647377178532228,
+            "r_shoulder": 22.80149083781902
+          },
+          "pck_lr_bat_bien": 0.9615981557985073,
+          "pck_mean": 0.6085864925935225,
+          "mae_goc_hinh_hoc_nhom": {
+            "knee": 19.478602308496875,
+            "hip": 17.13914292163094,
+            "elbow": 20.83636497207929,
+            "shoulder": 20.724434008175624
+          },
+          "so_khung_mat_nguoi": 10
+        },
+        "trung_vi_5_khong_nhan_qua": {
+          "so_khung": 11313,
+          "mae_goc_hinh_hoc_mean": 19.344363045103528,
+          "mae_goc_hinh_hoc_per_angle": {
+            "l_knee": 18.17032536152651,
+            "r_knee": 18.848640199561533,
+            "l_hip": 16.365901300597915,
+            "r_hip": 17.56409498615399,
+            "l_elbow": 23.681820321237694,
+            "r_elbow": 18.731957707978662,
+            "l_shoulder": 18.671494829082416,
+            "r_shoulder": 22.720669654689523
+          },
+          "pck_lr_bat_bien": 0.9601944628306667,
+          "pck_mean": 0.606874671901034,
+          "mae_goc_hinh_hoc_nhom": {
+            "knee": 18.50948278054402,
+            "hip": 16.96499814337595,
+            "elbow": 21.20688901460818,
+            "shoulder": 20.696082241885968
+          },
+          "so_khung_mat_nguoi": 10
+        }
+      }
+    },
+    "G6 chi co ngắn": {
+      "jumpingjack": {
+        "<0,05": {
+          "so_cap": 12,
+          "mae": 50.7809083771641
+        },
+        "0,05–0,10": {
+          "so_cap": 942,
+          "mae": 29.600599024193365
+        },
+        "0,10–0,20": {
+          "so_cap": 8437,
+          "mae": 12.67045574857065
+        },
+        "≥0,20": {
+          "so_cap": 3530,
+          "mae": 5.803044049830149
+        }
+      },
+      "pushup": {
+        "<0,05": {
+          "so_cap": 50,
+          "mae": 64.81022385075768
+        },
+        "0,05–0,10": {
+          "so_cap": 1820,
+          "mae": 51.05620753670092
+        },
+        "0,10–0,20": {
+          "so_cap": 10361,
+          "mae": 36.536742570774614
+        },
+        "≥0,20": {
+          "so_cap": 8285,
+          "mae": 24.949405009742076
+        }
+      },
+      "squat": {
+        "<0,05": {
+          "so_cap": 69,
+          "mae": 57.793016398883985
+        },
+        "0,05–0,10": {
+          "so_cap": 1949,
+          "mae": 24.623401942870025
+        },
+        "0,10–0,20": {
+          "so_cap": 16177,
+          "mae": 19.800700559855557
+        },
+        "≥0,20": {
+          "so_cap": 18300,
+          "mae": 18.539611355917035
+        }
+      }
+    },
+    "lệch có hướng": {
+      "jumpingjack": {
+        "l_knee": {
+          "so_cap": 1547,
+          "trung_binh": 0.5954616686324268,
+          "do_lech_chuan": 9.641519181740577
+        },
+        "r_knee": {
+          "so_cap": 1481,
+          "trung_binh": -0.0834372780845629,
+          "do_lech_chuan": 8.416753824814963
+        },
+        "l_hip": {
+          "so_cap": 1670,
+          "trung_binh": -2.7086001106696327,
+          "do_lech_chuan": 8.458815709297486
+        },
+        "r_hip": {
+          "so_cap": 1610,
+          "trung_binh": -1.6669063582416201,
+          "do_lech_chuan": 7.441188319640764
+        },
+        "l_elbow": {
+          "so_cap": 1666,
+          "trung_binh": -15.718033810867386,
+          "do_lech_chuan": 42.937129545374354
+        },
+        "r_elbow": {
+          "so_cap": 1631,
+          "trung_binh": -11.820827262524945,
+          "do_lech_chuan": 41.10425060512869
+        },
+        "l_shoulder": {
+          "so_cap": 1682,
+          "trung_binh": -0.5534870028702293,
+          "do_lech_chuan": 19.66260532677696
+        },
+        "r_shoulder": {
+          "so_cap": 1634,
+          "trung_binh": 1.2537203204914313,
+          "do_lech_chuan": 15.024424491105762
+        }
+      },
+      "pushup": {
+        "l_knee": {
+          "so_cap": 2200,
+          "trung_binh": -18.006757789423588,
+          "do_lech_chuan": 39.53340211647214
+        },
+        "r_knee": {
+          "so_cap": 2702,
+          "trung_binh": -17.202883653530062,
+          "do_lech_chuan": 41.209010671863325
+        },
+        "l_hip": {
+          "so_cap": 2117,
+          "trung_binh": -20.185038607511924,
+          "do_lech_chuan": 38.84798802404312
+        },
+        "r_hip": {
+          "so_cap": 2629,
+          "trung_binh": -22.324664958863043,
+          "do_lech_chuan": 41.3186838293329
+        },
+        "l_elbow": {
+          "so_cap": 2691,
+          "trung_binh": -6.459960446817872,
+          "do_lech_chuan": 52.15540024636258
+        },
+        "r_elbow": {
+          "so_cap": 3031,
+          "trung_binh": -2.4644172080413362,
+          "do_lech_chuan": 50.302560935610174
+        },
+        "l_shoulder": {
+          "so_cap": 2349,
+          "trung_binh": 25.88492133071301,
+          "do_lech_chuan": 44.096991737830635
+        },
+        "r_shoulder": {
+          "so_cap": 2797,
+          "trung_binh": 30.2335229118103,
+          "do_lech_chuan": 50.77849335138011
+        }
+      },
+      "squat": {
+        "l_knee": {
+          "so_cap": 6759,
+          "trung_binh": 7.393563159015309,
+          "do_lech_chuan": 26.70327353794678
+        },
+        "r_knee": {
+          "so_cap": 7504,
+          "trung_binh": 9.666015302551475,
+          "do_lech_chuan": 25.722457226262783
+        },
+        "l_hip": {
+          "so_cap": 4633,
+          "trung_binh": -1.7215540318059361,
+          "do_lech_chuan": 23.055132714353988
+        },
+        "r_hip": {
+          "so_cap": 4752,
+          "trung_binh": -0.5873827861483893,
+          "do_lech_chuan": 24.747368646974166
+        },
+        "l_elbow": {
+          "so_cap": 3109,
+          "trung_binh": 4.820418912174258,
+          "do_lech_chuan": 35.07049712665335
+        },
+        "r_elbow": {
+          "so_cap": 2985,
+          "trung_binh": 2.1960546993256562,
+          "do_lech_chuan": 29.121088996527494
+        },
+        "l_shoulder": {
+          "so_cap": 3493,
+          "trung_binh": -6.908835988483322,
+          "do_lech_chuan": 25.262192158540664
+        },
+        "r_shoulder": {
+          "so_cap": 3260,
+          "trung_binh": -7.16387240216954,
+          "do_lech_chuan": 30.237769322731314
+        }
+      }
+    },
+    "G2 độ phân giải": {
+      "jumpingjack": {
+        "goc": {
+          "so_khung": 1699,
+          "mae_goc_hinh_hoc_mean": 11.923700087975288,
+          "mae_goc_hinh_hoc_per_angle": {
+            "l_knee": 6.114193421664985,
+            "r_knee": 5.520990700304762,
+            "l_hip": 6.03454607135552,
+            "r_hip": 5.587108392798838,
+            "l_elbow": 26.52967335761507,
+            "r_elbow": 24.69488097282162,
+            "l_shoulder": 11.05284835539145,
+            "r_shoulder": 9.855359431850061
+          },
+          "pck_lr_bat_bien": 0.9891803613351026,
+          "pck_mean": 0.5318975196488721,
+          "mae_goc_hinh_hoc_nhom": {
+            "knee": 5.8175920609848735,
+            "hip": 5.8108272320771786,
+            "elbow": 25.612277165218345,
+            "shoulder": 10.454103893620756
+          },
+          "so_khung_mat_nguoi": 0
+        },
+        "pad_1.1": {
+          "so_khung": 1699,
+          "mae_goc_hinh_hoc_mean": 11.75747299224226,
+          "mae_goc_hinh_hoc_per_angle": {
+            "l_knee": 6.061305782281327,
+            "r_knee": 5.243074720542567,
+            "l_hip": 5.663076168062506,
+            "r_hip": 5.2830088103069395,
+            "l_elbow": 26.427649344068293,
+            "r_elbow": 25.03598876510288,
+            "l_shoulder": 10.553022348712215,
+            "r_shoulder": 9.792657998861355
+          },
+          "pck_lr_bat_bien": 0.9884148208635296,
+          "pck_mean": 0.5298560783913443,
+          "mae_goc_hinh_hoc_nhom": {
+            "knee": 5.652190251411946,
+            "hip": 5.4730424891847225,
+            "elbow": 25.731819054585586,
+            "shoulder": 10.172840173786785
+          },
+          "so_khung_mat_nguoi": 0
+        },
+        "pad_1.6": {
+          "so_khung": 1699,
+          "mae_goc_hinh_hoc_mean": 13.271760929363914,
+          "mae_goc_hinh_hoc_per_angle": {
+            "l_knee": 7.629522110720987,
+            "r_knee": 6.736211782487728,
+            "l_hip": 6.175129702715243,
+            "r_hip": 6.087712576153411,
+            "l_elbow": 26.807477046940967,
+            "r_elbow": 27.765241323975175,
+            "l_shoulder": 12.492227596682966,
+            "r_shoulder": 12.480565295234838
+          },
+          "pck_lr_bat_bien": 0.9853526589772379,
+          "pck_mean": 0.5388894559559049,
+          "mae_goc_hinh_hoc_nhom": {
+            "knee": 7.182866946604357,
+            "hip": 6.131421139434327,
+            "elbow": 27.28635918545807,
+            "shoulder": 12.486396445958903
+          },
+          "so_khung_mat_nguoi": 0
+        },
+        "xoay_vua_+90": {
+          "so_khung": 1699,
+          "mae_goc_hinh_hoc_mean": 51.609525091081466,
+          "mae_goc_hinh_hoc_per_angle": {
+            "l_knee": 57.71250570735956,
+            "r_knee": 61.2482327883084,
+            "l_hip": 31.30100881217232,
+            "r_hip": 34.87439724102847,
+            "l_elbow": 76.50870339227437,
+            "r_elbow": 71.12462284510268,
+            "l_shoulder": 39.1838084001084,
+            "r_shoulder": 40.92292154229756
+          },
+          "pck_lr_bat_bien": 0.6550984995406757,
+          "pck_mean": 0.5417474737164438,
+          "mae_goc_hinh_hoc_nhom": {
+            "knee": 59.48036924783398,
+            "hip": 33.087703026600394,
+            "elbow": 73.81666311868852,
+            "shoulder": 40.05336497120298
+          },
+          "so_khung_mat_nguoi": 0
+        },
+        "xoay_vua_-90": {
+          "so_khung": 1699,
+          "mae_goc_hinh_hoc_mean": 52.0397734702152,
+          "mae_goc_hinh_hoc_per_angle": {
+            "l_knee": 57.86322850584133,
+            "r_knee": 50.96144272846275,
+            "l_hip": 47.93655911106316,
+            "r_hip": 40.78448159680377,
+            "l_elbow": 70.41214467911892,
+            "r_elbow": 72.92640692630317,
+            "l_shoulder": 39.69613696683496,
+            "r_shoulder": 35.737787247293554
+          },
+          "pck_lr_bat_bien": 0.6437685005613963,
+          "pck_mean": 0.522200673675615,
+          "mae_goc_hinh_hoc_nhom": {
+            "knee": 54.41233561715204,
+            "hip": 44.36052035393347,
+            "elbow": 71.66927580271104,
+            "shoulder": 37.71696210706426
+          },
+          "so_khung_mat_nguoi": 0
+        },
+        "xoay_giu_+90": {
+          "so_khung": 1699,
+          "mae_goc_hinh_hoc_mean": 50.18487073788805,
+          "mae_goc_hinh_hoc_per_angle": {
+            "l_knee": 59.65843091200718,
+            "r_knee": 62.51186102399757,
+            "l_hip": 34.542494125972794,
+            "r_hip": 36.54549016560975,
+            "l_elbow": 70.88298756914178,
+            "r_elbow": 65.50591612380872,
+            "l_shoulder": 34.82104837850345,
+            "r_shoulder": 37.01073760406319
+          },
+          "pck_lr_bat_bien": 0.6683678677146065,
+          "pck_mean": 0.5441972032254772,
+          "mae_goc_hinh_hoc_nhom": {
+            "knee": 61.08514596800237,
+            "hip": 35.54399214579127,
+            "elbow": 68.19445184647525,
+            "shoulder": 35.915892991283314
+          },
+          "so_khung_mat_nguoi": 0
+        },
+        "xoay_giu_-90": {
+          "so_khung": 1699,
+          "mae_goc_hinh_hoc_mean": 51.0697442206742,
+          "mae_goc_hinh_hoc_per_angle": {
+            "l_knee": 60.23302041091711,
+            "r_knee": 54.081885179952806,
+            "l_hip": 48.52506923422115,
+            "r_hip": 42.28116790816893,
+            "l_elbow": 64.11918126570107,
+            "r_elbow": 67.88994275182512,
+            "l_shoulder": 37.01396258852095,
+            "r_shoulder": 34.4137244260865
+          },
+          "pck_lr_bat_bien": 0.663264264570787,
+          "pck_mean": 0.5230682862100643,
+          "mae_goc_hinh_hoc_nhom": {
+            "knee": 57.15745279543496,
+            "hip": 45.40311857119504,
+            "elbow": 66.00456200876309,
+            "shoulder": 35.71384350730372
+          },
+          "so_khung_mat_nguoi": 0
+        }
+      },
+      "pushup": {
+        "goc": {
+          "so_khung": 5259,
+          "mae_goc_hinh_hoc_mean": 32.793042215080355,
+          "mae_goc_hinh_hoc_per_angle": {
+            "l_knee": 27.024343715341825,
+            "r_knee": 26.754634568742492,
+            "l_hip": 25.07712165571524,
+            "r_hip": 27.060756923151363,
+            "l_elbow": 39.4534230971956,
+            "r_elbow": 37.89442821511107,
+            "l_shoulder": 37.41663704634712,
+            "r_shoulder": 41.662992499038154
+          },
+          "pck_lr_bat_bien": 0.8804291655387947,
+          "pck_mean": 0.7241676304845338,
+          "mae_goc_hinh_hoc_nhom": {
+            "knee": 26.88948914204216,
+            "hip": 26.068939289433303,
+            "elbow": 38.67392565615334,
+            "shoulder": 39.53981477269264
+          },
+          "so_khung_mat_nguoi": 0
+        },
+        "pad_1.1": {
+          "so_khung": 5259,
+          "mae_goc_hinh_hoc_mean": 31.253612813104525,
+          "mae_goc_hinh_hoc_per_angle": {
+            "l_knee": 28.42611847712558,
+            "r_knee": 26.06346570580362,
+            "l_hip": 25.146299932385215,
+            "r_hip": 24.502927434318266,
+            "l_elbow": 36.09502294934373,
+            "r_elbow": 40.13434110595367,
+            "l_shoulder": 33.55178323512807,
+            "r_shoulder": 36.108943664778025
+          },
+          "pck_lr_bat_bien": 0.8897064251790241,
+          "pck_mean": 0.7401875138420652,
+          "mae_goc_hinh_hoc_nhom": {
+            "knee": 27.2447920914646,
+            "hip": 24.824613683351743,
+            "elbow": 38.1146820276487,
+            "shoulder": 34.83036344995305
+          },
+          "so_khung_mat_nguoi": 0
+        },
+        "pad_1.6": {
+          "so_khung": 5259,
+          "mae_goc_hinh_hoc_mean": 37.29949781441964,
+          "mae_goc_hinh_hoc_per_angle": {
+            "l_knee": 26.083549640521415,
+            "r_knee": 26.190620787439716,
+            "l_hip": 28.4279344254936,
+            "r_hip": 28.22996325389054,
+            "l_elbow": 45.53152772666915,
+            "r_elbow": 42.708279596361955,
+            "l_shoulder": 53.5982687495558,
+            "r_shoulder": 47.6258383354249
+          },
+          "pck_lr_bat_bien": 0.8167187538450181,
+          "pck_mean": 0.6603587863277309,
+          "mae_goc_hinh_hoc_nhom": {
+            "knee": 26.137085213980566,
+            "hip": 28.328948839692067,
+            "elbow": 44.11990366151555,
+            "shoulder": 50.61205354249035
+          },
+          "so_khung_mat_nguoi": 0
+        },
+        "xoay_vua_+90": {
+          "so_khung": 5259,
+          "mae_goc_hinh_hoc_mean": 41.46434793874457,
+          "mae_goc_hinh_hoc_per_angle": {
+            "l_knee": 33.77931749534371,
+            "r_knee": 46.69009937056769,
+            "l_hip": 35.11848307803462,
+            "r_hip": 57.28538326244547,
+            "l_elbow": 48.06356928881109,
+            "r_elbow": 49.53584949543896,
+            "l_shoulder": 23.663633053475337,
+            "r_shoulder": 37.5784484658397
+          },
+          "pck_lr_bat_bien": 0.696901838226247,
+          "pck_mean": 0.6247262347122081,
+          "mae_goc_hinh_hoc_nhom": {
+            "knee": 40.2347084329557,
+            "hip": 46.201933170240046,
+            "elbow": 48.799709392125024,
+            "shoulder": 30.621040759657518
+          },
+          "so_khung_mat_nguoi": 0
+        },
+        "xoay_vua_-90": {
+          "so_khung": 5259,
+          "mae_goc_hinh_hoc_mean": 40.78211367647306,
+          "mae_goc_hinh_hoc_per_angle": {
+            "l_knee": 60.10630605121981,
+            "r_knee": 26.77097355038,
+            "l_hip": 57.07812496258258,
+            "r_hip": 22.75439119808731,
+            "l_elbow": 53.87521853699897,
+            "r_elbow": 47.3050816063936,
+            "l_shoulder": 36.21927358338976,
+            "r_shoulder": 22.147539922732488
+          },
+          "pck_lr_bat_bien": 0.665871004257204,
+          "pck_mean": 0.6067130939783941,
+          "mae_goc_hinh_hoc_nhom": {
+            "knee": 43.438639800799905,
+            "hip": 39.91625808033494,
+            "elbow": 50.590150071696286,
+            "shoulder": 29.18340675306112
+          },
+          "so_khung_mat_nguoi": 0
+        },
+        "xoay_giu_+90": {
+          "so_khung": 5259,
+          "mae_goc_hinh_hoc_mean": 41.35516542508768,
+          "mae_goc_hinh_hoc_per_angle": {
+            "l_knee": 36.23321039078353,
+            "r_knee": 48.80929114907516,
+            "l_hip": 35.39107353521743,
+            "r_hip": 50.36386950847859,
+            "l_elbow": 48.78111787004689,
+            "r_elbow": 50.04432583831851,
+            "l_shoulder": 26.630563090666264,
+            "r_shoulder": 34.58787201811508
+          },
+          "pck_lr_bat_bien": 0.6234958289243793,
+          "pck_mean": 0.5455373182075448,
+          "mae_goc_hinh_hoc_nhom": {
+            "knee": 42.521250769929345,
+            "hip": 42.87747152184801,
+            "elbow": 49.4127218541827,
+            "shoulder": 30.60921755439067
+          },
+          "so_khung_mat_nguoi": 0
+        },
+        "xoay_giu_-90": {
+          "so_khung": 5259,
+          "mae_goc_hinh_hoc_mean": 40.20885786400541,
+          "mae_goc_hinh_hoc_per_angle": {
+            "l_knee": 56.80374083264403,
+            "r_knee": 30.275681231057977,
+            "l_hip": 47.83870469843158,
+            "r_hip": 29.23252228144655,
+            "l_elbow": 48.58926374297322,
+            "r_elbow": 48.17946189583749,
+            "l_shoulder": 34.21981763955053,
+            "r_shoulder": 26.53167059010193
+          },
+          "pck_lr_bat_bien": 0.6383099146098383,
+          "pck_mean": 0.569357974259911,
+          "mae_goc_hinh_hoc_nhom": {
+            "knee": 43.539711031851006,
+            "hip": 38.53561348993907,
+            "elbow": 48.384362819405354,
+            "shoulder": 30.375744114826226
+          },
+          "so_khung_mat_nguoi": 0
+        },
+        "xoay_vua_dung": {
+          "so_khung": 5259,
+          "mae_goc_hinh_hoc_mean": 24.431001209587304,
+          "mae_goc_hinh_hoc_per_angle": {
+            "l_knee": 17.781033807470035,
+            "r_knee": 18.947463825722764,
+            "l_hip": 16.634391363603058,
+            "r_hip": 17.724019200148767,
+            "l_elbow": 42.5935388290641,
+            "r_elbow": 43.76551721723282,
+            "l_shoulder": 18.88056242852061,
+            "r_shoulder": 19.121483004936273
+          },
+          "pck_lr_bat_bien": 0.8806260304648473,
+          "pck_mean": 0.8148239289317617,
+          "mae_goc_hinh_hoc_nhom": {
+            "knee": 18.3642488165964,
+            "hip": 17.179205281875912,
+            "elbow": 43.179528023148464,
+            "shoulder": 19.001022716728443
+          },
+          "so_khung_mat_nguoi": 0
+        },
+        "xoay_giu_dung": {
+          "so_khung": 5259,
+          "mae_goc_hinh_hoc_mean": 27.9511577682023,
+          "mae_goc_hinh_hoc_per_angle": {
+            "l_knee": 21.65662700964745,
+            "r_knee": 21.22970012750859,
+            "l_hip": 20.989208856563025,
+            "r_hip": 21.817589133062796,
+            "l_elbow": 43.76127901905677,
+            "r_elbow": 45.15516053163117,
+            "l_shoulder": 24.46611314588447,
+            "r_shoulder": 24.533584322264126
+          },
+          "pck_lr_bat_bien": 0.8484632231710018,
+          "pck_mean": 0.7770012550139036,
+          "mae_goc_hinh_hoc_nhom": {
+            "knee": 21.443163568578022,
+            "hip": 21.40339899481291,
+            "elbow": 44.45821977534397,
+            "shoulder": 24.4998487340743
+          },
+          "so_khung_mat_nguoi": 0
+        }
+      },
+      "squat": {
+        "goc": {
+          "so_khung": 11313,
+          "mae_goc_hinh_hoc_mean": 19.930089498021122,
+          "mae_goc_hinh_hoc_per_angle": {
+            "l_knee": 18.787714087633045,
+            "r_knee": 19.115761407378713,
+            "l_hip": 16.679534108016668,
+            "r_hip": 17.986534359119638,
+            "l_elbow": 24.870141160215542,
+            "r_elbow": 19.936541642520613,
+            "l_shoulder": 19.005763292188455,
+            "r_shoulder": 23.058725927096308
+          },
+          "pck_lr_bat_bien": 0.956108917444594,
+          "pck_mean": 0.6043069408623012,
+          "mae_goc_hinh_hoc_nhom": {
+            "knee": 18.95173774750588,
+            "hip": 17.333034233568153,
+            "elbow": 22.403341401368078,
+            "shoulder": 21.032244609642383
+          },
+          "so_khung_mat_nguoi": 10
+        },
+        "pad_1.1": {
+          "so_khung": 11313,
+          "mae_goc_hinh_hoc_mean": 19.994490642894924,
+          "mae_goc_hinh_hoc_per_angle": {
+            "l_knee": 19.091252833871177,
+            "r_knee": 19.917813965951858,
+            "l_hip": 16.065503764186907,
+            "r_hip": 17.92750948852818,
+            "l_elbow": 24.91794305989618,
+            "r_elbow": 20.364920422970457,
+            "l_shoulder": 18.302561722195513,
+            "r_shoulder": 23.368419885559096
+          },
+          "pck_lr_bat_bien": 0.9535411864058613,
+          "pck_mean": 0.5987720539565883,
+          "mae_goc_hinh_hoc_nhom": {
+            "knee": 19.504533399911516,
+            "hip": 16.996506626357544,
+            "elbow": 22.64143174143332,
+            "shoulder": 20.835490803877306
+          },
+          "so_khung_mat_nguoi": 10
+        },
+        "pad_1.6": {
+          "so_khung": 11313,
+          "mae_goc_hinh_hoc_mean": 23.55173388450359,
+          "mae_goc_hinh_hoc_per_angle": {
+            "l_knee": 23.430790445954475,
+            "r_knee": 23.689603159532243,
+            "l_hip": 19.054165717709,
+            "r_hip": 21.381804696952162,
+            "l_elbow": 27.177083413213936,
+            "r_elbow": 27.247721166103855,
+            "l_shoulder": 20.77014773153151,
+            "r_shoulder": 25.662554745031553
+          },
+          "pck_lr_bat_bien": 0.9461803574281606,
+          "pck_mean": 0.6038048067925045,
+          "mae_goc_hinh_hoc_nhom": {
+            "knee": 23.56019680274336,
+            "hip": 20.21798520733058,
+            "elbow": 27.212402289658897,
+            "shoulder": 23.216351238281533
+          },
+          "so_khung_mat_nguoi": 10
+        }
+      }
+    },
+    "G1/G2 biến thể theo nghiêng GT": {
+      "jumpingjack": {
+        "goc": {
+          "[0,30)": {
+            "so_khung": 1699,
+            "mae_goc_hinh_hoc_mean": 11.923700087975288,
+            "mae_goc_hinh_hoc_per_angle": {
+              "l_knee": 6.114193421664985,
+              "r_knee": 5.520990700304762,
+              "l_hip": 6.03454607135552,
+              "r_hip": 5.587108392798838,
+              "l_elbow": 26.52967335761507,
+              "r_elbow": 24.69488097282162,
+              "l_shoulder": 11.05284835539145,
+              "r_shoulder": 9.855359431850061
+            },
+            "pck_lr_bat_bien": 0.9891803613351026,
+            "pck_mean": 0.5318975196488721,
+            "mae_goc_hinh_hoc_nhom": {
+              "knee": 5.8175920609848735,
+              "hip": 5.8108272320771786,
+              "elbow": 25.612277165218345,
+              "shoulder": 10.454103893620756
+            },
+            "so_khung_mat_nguoi": 0
+          },
+          "[30,60)": {
+            "so_khung": 0,
+            "mae_goc_hinh_hoc_mean": null
+          },
+          "[60,90]": {
+            "so_khung": 0,
+            "mae_goc_hinh_hoc_mean": null
+          }
+        },
+        "pad_1.1": {
+          "[0,30)": {
+            "so_khung": 1699,
+            "mae_goc_hinh_hoc_mean": 11.75747299224226,
+            "mae_goc_hinh_hoc_per_angle": {
+              "l_knee": 6.061305782281327,
+              "r_knee": 5.243074720542567,
+              "l_hip": 5.663076168062506,
+              "r_hip": 5.2830088103069395,
+              "l_elbow": 26.427649344068293,
+              "r_elbow": 25.03598876510288,
+              "l_shoulder": 10.553022348712215,
+              "r_shoulder": 9.792657998861355
+            },
+            "pck_lr_bat_bien": 0.9884148208635296,
+            "pck_mean": 0.5298560783913443,
+            "mae_goc_hinh_hoc_nhom": {
+              "knee": 5.652190251411946,
+              "hip": 5.4730424891847225,
+              "elbow": 25.731819054585586,
+              "shoulder": 10.172840173786785
+            },
+            "so_khung_mat_nguoi": 0
+          },
+          "[30,60)": {
+            "so_khung": 0,
+            "mae_goc_hinh_hoc_mean": null
+          },
+          "[60,90]": {
+            "so_khung": 0,
+            "mae_goc_hinh_hoc_mean": null
+          }
+        },
+        "pad_1.6": {
+          "[0,30)": {
+            "so_khung": 1699,
+            "mae_goc_hinh_hoc_mean": 13.271760929363914,
+            "mae_goc_hinh_hoc_per_angle": {
+              "l_knee": 7.629522110720987,
+              "r_knee": 6.736211782487728,
+              "l_hip": 6.175129702715243,
+              "r_hip": 6.087712576153411,
+              "l_elbow": 26.807477046940967,
+              "r_elbow": 27.765241323975175,
+              "l_shoulder": 12.492227596682966,
+              "r_shoulder": 12.480565295234838
+            },
+            "pck_lr_bat_bien": 0.9853526589772379,
+            "pck_mean": 0.5388894559559049,
+            "mae_goc_hinh_hoc_nhom": {
+              "knee": 7.182866946604357,
+              "hip": 6.131421139434327,
+              "elbow": 27.28635918545807,
+              "shoulder": 12.486396445958903
+            },
+            "so_khung_mat_nguoi": 0
+          },
+          "[30,60)": {
+            "so_khung": 0,
+            "mae_goc_hinh_hoc_mean": null
+          },
+          "[60,90]": {
+            "so_khung": 0,
+            "mae_goc_hinh_hoc_mean": null
+          }
+        },
+        "xoay_vua_+90": {
+          "[0,30)": {
+            "so_khung": 1699,
+            "mae_goc_hinh_hoc_mean": 51.609525091081466,
+            "mae_goc_hinh_hoc_per_angle": {
+              "l_knee": 57.71250570735956,
+              "r_knee": 61.2482327883084,
+              "l_hip": 31.30100881217232,
+              "r_hip": 34.87439724102847,
+              "l_elbow": 76.50870339227437,
+              "r_elbow": 71.12462284510268,
+              "l_shoulder": 39.1838084001084,
+              "r_shoulder": 40.92292154229756
+            },
+            "pck_lr_bat_bien": 0.6550984995406757,
+            "pck_mean": 0.5417474737164438,
+            "mae_goc_hinh_hoc_nhom": {
+              "knee": 59.48036924783398,
+              "hip": 33.087703026600394,
+              "elbow": 73.81666311868852,
+              "shoulder": 40.05336497120298
+            },
+            "so_khung_mat_nguoi": 0
+          },
+          "[30,60)": {
+            "so_khung": 0,
+            "mae_goc_hinh_hoc_mean": null
+          },
+          "[60,90]": {
+            "so_khung": 0,
+            "mae_goc_hinh_hoc_mean": null
+          }
+        },
+        "xoay_vua_-90": {
+          "[0,30)": {
+            "so_khung": 1699,
+            "mae_goc_hinh_hoc_mean": 52.0397734702152,
+            "mae_goc_hinh_hoc_per_angle": {
+              "l_knee": 57.86322850584133,
+              "r_knee": 50.96144272846275,
+              "l_hip": 47.93655911106316,
+              "r_hip": 40.78448159680377,
+              "l_elbow": 70.41214467911892,
+              "r_elbow": 72.92640692630317,
+              "l_shoulder": 39.69613696683496,
+              "r_shoulder": 35.737787247293554
+            },
+            "pck_lr_bat_bien": 0.6437685005613963,
+            "pck_mean": 0.522200673675615,
+            "mae_goc_hinh_hoc_nhom": {
+              "knee": 54.41233561715204,
+              "hip": 44.36052035393347,
+              "elbow": 71.66927580271104,
+              "shoulder": 37.71696210706426
+            },
+            "so_khung_mat_nguoi": 0
+          },
+          "[30,60)": {
+            "so_khung": 0,
+            "mae_goc_hinh_hoc_mean": null
+          },
+          "[60,90]": {
+            "so_khung": 0,
+            "mae_goc_hinh_hoc_mean": null
+          }
+        },
+        "xoay_giu_+90": {
+          "[0,30)": {
+            "so_khung": 1699,
+            "mae_goc_hinh_hoc_mean": 50.18487073788805,
+            "mae_goc_hinh_hoc_per_angle": {
+              "l_knee": 59.65843091200718,
+              "r_knee": 62.51186102399757,
+              "l_hip": 34.542494125972794,
+              "r_hip": 36.54549016560975,
+              "l_elbow": 70.88298756914178,
+              "r_elbow": 65.50591612380872,
+              "l_shoulder": 34.82104837850345,
+              "r_shoulder": 37.01073760406319
+            },
+            "pck_lr_bat_bien": 0.6683678677146065,
+            "pck_mean": 0.5441972032254772,
+            "mae_goc_hinh_hoc_nhom": {
+              "knee": 61.08514596800237,
+              "hip": 35.54399214579127,
+              "elbow": 68.19445184647525,
+              "shoulder": 35.915892991283314
+            },
+            "so_khung_mat_nguoi": 0
+          },
+          "[30,60)": {
+            "so_khung": 0,
+            "mae_goc_hinh_hoc_mean": null
+          },
+          "[60,90]": {
+            "so_khung": 0,
+            "mae_goc_hinh_hoc_mean": null
+          }
+        },
+        "xoay_giu_-90": {
+          "[0,30)": {
+            "so_khung": 1699,
+            "mae_goc_hinh_hoc_mean": 51.0697442206742,
+            "mae_goc_hinh_hoc_per_angle": {
+              "l_knee": 60.23302041091711,
+              "r_knee": 54.081885179952806,
+              "l_hip": 48.52506923422115,
+              "r_hip": 42.28116790816893,
+              "l_elbow": 64.11918126570107,
+              "r_elbow": 67.88994275182512,
+              "l_shoulder": 37.01396258852095,
+              "r_shoulder": 34.4137244260865
+            },
+            "pck_lr_bat_bien": 0.663264264570787,
+            "pck_mean": 0.5230682862100643,
+            "mae_goc_hinh_hoc_nhom": {
+              "knee": 57.15745279543496,
+              "hip": 45.40311857119504,
+              "elbow": 66.00456200876309,
+              "shoulder": 35.71384350730372
+            },
+            "so_khung_mat_nguoi": 0
+          },
+          "[30,60)": {
+            "so_khung": 0,
+            "mae_goc_hinh_hoc_mean": null
+          },
+          "[60,90]": {
+            "so_khung": 0,
+            "mae_goc_hinh_hoc_mean": null
+          }
+        }
+      },
+      "pushup": {
+        "goc": {
+          "[0,30)": {
+            "so_khung": 299,
+            "mae_goc_hinh_hoc_mean": 39.157650929258196,
+            "mae_goc_hinh_hoc_per_angle": {
+              "l_knee": 29.741549437928516,
+              "r_knee": 42.01455642567692,
+              "l_hip": 52.94909263481382,
+              "r_hip": 74.5870711740062,
+              "l_elbow": 26.497423903659083,
+              "r_elbow": 20.168031128836912,
+              "l_shoulder": 34.696428447435714,
+              "r_shoulder": 32.60705428170843
+            },
+            "pck_lr_bat_bien": 0.6859351988217968,
+            "pck_mean": 0.2036082474226804,
+            "mae_goc_hinh_hoc_nhom": {
+              "knee": 35.87805293180272,
+              "hip": 63.76808190441001,
+              "elbow": 23.332727516248,
+              "shoulder": 33.651741364572075
+            },
+            "so_khung_mat_nguoi": 0
+          },
+          "[30,60)": {
+            "so_khung": 240,
+            "mae_goc_hinh_hoc_mean": 35.20297317101364,
+            "mae_goc_hinh_hoc_per_angle": {
+              "l_knee": 37.26201975198972,
+              "r_knee": 25.307590397365868,
+              "l_hip": 28.258272906121434,
+              "r_hip": 30.221338528087625,
+              "l_elbow": 52.21906283667185,
+              "r_elbow": 44.82841589171761,
+              "l_shoulder": 29.39613950888132,
+              "r_shoulder": 34.13094554727372
+            },
+            "pck_lr_bat_bien": 0.7966101694915254,
+            "pck_mean": 0.6069915254237288,
+            "mae_goc_hinh_hoc_nhom": {
+              "knee": 31.28480507467779,
+              "hip": 29.23980571710453,
+              "elbow": 48.52373936419473,
+              "shoulder": 31.76354252807752
+            },
+            "so_khung_mat_nguoi": 0
+          },
+          "[60,90]": {
+            "so_khung": 4066,
+            "mae_goc_hinh_hoc_mean": 33.75581856634345,
+            "mae_goc_hinh_hoc_per_angle": {
+              "l_knee": 26.482361563989134,
+              "r_knee": 26.411693449614308,
+              "l_hip": 23.901219364076027,
+              "r_hip": 25.407132367368387,
+              "l_elbow": 44.47217986385542,
+              "r_elbow": 41.951379574211664,
+              "l_shoulder": 38.41807860664212,
+              "r_shoulder": 43.00250374099054
+            },
+            "pck_lr_bat_bien": 0.9120057557557557,
+            "pck_mean": 0.8418418418418419,
+            "mae_goc_hinh_hoc_nhom": {
+              "knee": 26.44702750680172,
+              "hip": 24.65417586572221,
+              "elbow": 43.211779719033544,
+              "shoulder": 40.71029117381633
+            },
+            "so_khung_mat_nguoi": 0
+          }
+        },
+        "pad_1.1": {
+          "[0,30)": {
+            "so_khung": 299,
+            "mae_goc_hinh_hoc_mean": 44.46164251962543,
+            "mae_goc_hinh_hoc_per_angle": {
+              "l_knee": 45.129032934455935,
+              "r_knee": 55.68030133286659,
+              "l_hip": 55.37596972096139,
+              "r_hip": 81.72819053646076,
+              "l_elbow": 27.9464146972283,
+              "r_elbow": 23.004841629718225,
+              "l_shoulder": 33.313523703838655,
+              "r_shoulder": 33.514865601473566
+            },
+            "pck_lr_bat_bien": 0.6605301914580265,
+            "pck_mean": 0.19182621502209132,
+            "mae_goc_hinh_hoc_nhom": {
+              "knee": 50.40466713366126,
+              "hip": 68.55208012871108,
+              "elbow": 25.47562816347326,
+              "shoulder": 33.41419465265611
+            },
+            "so_khung_mat_nguoi": 0
+          },
+          "[30,60)": {
+            "so_khung": 240,
+            "mae_goc_hinh_hoc_mean": 34.343427190784325,
+            "mae_goc_hinh_hoc_per_angle": {
+              "l_knee": 35.58767491669828,
+              "r_knee": 26.515736788942128,
+              "l_hip": 34.993664872026606,
+              "r_hip": 35.70446409397361,
+              "l_elbow": 41.796804520017815,
+              "r_elbow": 46.32481184452794,
+              "l_shoulder": 22.159425114984902,
+              "r_shoulder": 31.664835375103284
+            },
+            "pck_lr_bat_bien": 0.7971398305084746,
+            "pck_mean": 0.596927966101695,
+            "mae_goc_hinh_hoc_nhom": {
+              "knee": 31.051705852820206,
+              "hip": 35.349064483000106,
+              "elbow": 44.06080818227288,
+              "shoulder": 26.912130245044093
+            },
+            "so_khung_mat_nguoi": 0
+          },
+          "[60,90]": {
+            "so_khung": 4066,
+            "mae_goc_hinh_hoc_mean": 31.83572031177834,
+            "mae_goc_hinh_hoc_per_angle": {
+              "l_knee": 27.791951578658484,
+              "r_knee": 25.29203216600323,
+              "l_hip": 23.395941597614648,
+              "r_hip": 22.252724289028972,
+              "l_elbow": 40.05491756907215,
+              "r_elbow": 44.85395536007465,
+              "l_shoulder": 34.42838629835587,
+              "r_shoulder": 36.615853635418695
+            },
+            "pck_lr_bat_bien": 0.9271146146146146,
+            "pck_mean": 0.8639264264264265,
+            "mae_goc_hinh_hoc_nhom": {
+              "knee": 26.541991872330858,
+              "hip": 22.82433294332181,
+              "elbow": 42.454436464573405,
+              "shoulder": 35.52211996688728
+            },
+            "so_khung_mat_nguoi": 0
+          }
+        },
+        "pad_1.6": {
+          "[0,30)": {
+            "so_khung": 299,
+            "mae_goc_hinh_hoc_mean": 51.67838360576433,
+            "mae_goc_hinh_hoc_per_angle": {
+              "l_knee": 58.22510157898496,
+              "r_knee": 51.40849860008917,
+              "l_hip": 69.48073162581508,
+              "r_hip": 89.29030649852184,
+              "l_elbow": 35.024829272455136,
+              "r_elbow": 30.44765571709109,
+              "l_shoulder": 39.52538744560029,
+              "r_shoulder": 40.02455810755706
+            },
+            "pck_lr_bat_bien": 0.6837260677466863,
+            "pck_mean": 0.2916053019145803,
+            "mae_goc_hinh_hoc_nhom": {
+              "knee": 54.81680008953707,
+              "hip": 79.38551906216847,
+              "elbow": 32.736242494773116,
+              "shoulder": 39.77497277657868
+            },
+            "so_khung_mat_nguoi": 0
+          },
+          "[30,60)": {
+            "so_khung": 240,
+            "mae_goc_hinh_hoc_mean": 37.46319437056658,
+            "mae_goc_hinh_hoc_per_angle": {
+              "l_knee": 33.24906788367157,
+              "r_knee": 36.73456162254936,
+              "l_hip": 29.275151283701945,
+              "r_hip": 35.33562448305928,
+              "l_elbow": 47.91861834836115,
+              "r_elbow": 35.57660378009831,
+              "l_shoulder": 40.053199104673475,
+              "r_shoulder": 41.56272845841758
+            },
+            "pck_lr_bat_bien": 0.7748940677966102,
+            "pck_mean": 0.5625,
+            "mae_goc_hinh_hoc_nhom": {
+              "knee": 34.99181475311046,
+              "hip": 32.30538788338061,
+              "elbow": 41.74761106422973,
+              "shoulder": 40.807963781545524
+            },
+            "so_khung_mat_nguoi": 0
+          },
+          "[60,90]": {
+            "so_khung": 4066,
+            "mae_goc_hinh_hoc_mean": 38.526826716591295,
+            "mae_goc_hinh_hoc_per_angle": {
+              "l_knee": 25.077446795734794,
+              "r_knee": 25.110845758058034,
+              "l_hip": 26.979182850261843,
+              "r_hip": 25.976072716051107,
+              "l_elbow": 51.788927275666545,
+              "r_elbow": 47.780855697296204,
+              "l_shoulder": 56.77352932297884,
+              "r_shoulder": 48.72775331668299
+            },
+            "pck_lr_bat_bien": 0.829735985985986,
+            "pck_mean": 0.7531906906906907,
+            "mae_goc_hinh_hoc_nhom": {
+              "knee": 25.094146276896414,
+              "hip": 26.477627783156475,
+              "elbow": 49.78489148648137,
+              "shoulder": 52.75064131983092
+            },
+            "so_khung_mat_nguoi": 0
+          }
+        },
+        "xoay_vua_+90": {
+          "[0,30)": {
+            "so_khung": 299,
+            "mae_goc_hinh_hoc_mean": 56.78673716592345,
+            "mae_goc_hinh_hoc_per_angle": {
+              "l_knee": 62.48910279618298,
+              "r_knee": 59.671092725206236,
+              "l_hip": 75.44535298884298,
+              "r_hip": 73.76421999953061,
+              "l_elbow": 50.67962373193116,
+              "r_elbow": 42.34622398506288,
+              "l_shoulder": 49.97456654908732,
+              "r_shoulder": 39.92371455154342
+            },
+            "pck_lr_bat_bien": 0.41899852724594994,
+            "pck_mean": 0.29381443298969073,
+            "mae_goc_hinh_hoc_nhom": {
+              "knee": 61.08009776069461,
+              "hip": 74.6047864941868,
+              "elbow": 46.51292385849702,
+              "shoulder": 44.94914055031537
+            },
+            "so_khung_mat_nguoi": 0
+          },
+          "[30,60)": {
+            "so_khung": 240,
+            "mae_goc_hinh_hoc_mean": 48.63507597832584,
+            "mae_goc_hinh_hoc_per_angle": {
+              "l_knee": 33.43776208255113,
+              "r_knee": 52.70494787792953,
+              "l_hip": 39.0070481518441,
+              "r_hip": 77.13857687349766,
+              "l_elbow": 70.60476581725723,
+              "r_elbow": 48.29569318722073,
+              "l_shoulder": 28.607044131924617,
+              "r_shoulder": 39.28476970438169
+            },
+            "pck_lr_bat_bien": 0.6435381355932204,
+            "pck_mean": 0.5768008474576272,
+            "mae_goc_hinh_hoc_nhom": {
+              "knee": 43.07135498024033,
+              "hip": 58.07281251267088,
+              "elbow": 59.45022950223898,
+              "shoulder": 33.945906918153156
+            },
+            "so_khung_mat_nguoi": 0
+          },
+          "[60,90]": {
+            "so_khung": 4066,
+            "mae_goc_hinh_hoc_mean": 41.09671808638639,
+            "mae_goc_hinh_hoc_per_angle": {
+              "l_knee": 33.6091521201588,
+              "r_knee": 45.988352300239335,
+              "l_hip": 33.79711742540181,
+              "r_hip": 55.561601168474176,
+              "l_elbow": 48.095398624119504,
+              "r_elbow": 54.158214306671674,
+              "l_shoulder": 20.428228087216173,
+              "r_shoulder": 37.13568065880963
+            },
+            "pck_lr_bat_bien": 0.7354229229229229,
+            "pck_mean": 0.689720970970971,
+            "mae_goc_hinh_hoc_nhom": {
+              "knee": 39.79875221019907,
+              "hip": 44.67935929693799,
+              "elbow": 51.12680646539559,
+              "shoulder": 28.7819543730129
+            },
+            "so_khung_mat_nguoi": 0
+          }
+        },
+        "xoay_vua_-90": {
+          "[0,30)": {
+            "so_khung": 299,
+            "mae_goc_hinh_hoc_mean": 47.95089004331331,
+            "mae_goc_hinh_hoc_per_angle": {
+              "l_knee": 25.23439468422933,
+              "r_knee": 58.08502890161932,
+              "l_hip": 52.77481276642623,
+              "r_hip": 72.70559200048213,
+              "l_elbow": 45.74253894879631,
+              "r_elbow": 42.21847691243463,
+              "l_shoulder": 45.485210885804655,
+              "r_shoulder": 41.361065246713856
+            },
+            "pck_lr_bat_bien": 0.4786450662739323,
+            "pck_mean": 0.27319587628865977,
+            "mae_goc_hinh_hoc_nhom": {
+              "knee": 41.65971179292433,
+              "hip": 62.740202383454175,
+              "elbow": 43.980507930615474,
+              "shoulder": 43.423138066259256
+            },
+            "so_khung_mat_nguoi": 0
+          },
+          "[30,60)": {
+            "so_khung": 240,
+            "mae_goc_hinh_hoc_mean": 53.19515401137262,
+            "mae_goc_hinh_hoc_per_angle": {
+              "l_knee": 59.620907302684174,
+              "r_knee": 44.187247476430294,
+              "l_hip": 80.45797319040362,
+              "r_hip": 53.33056243459314,
+              "l_elbow": 70.17727515993062,
+              "r_elbow": 43.92157258501235,
+              "l_shoulder": 40.36104366759144,
+              "r_shoulder": 33.5046502743354
+            },
+            "pck_lr_bat_bien": 0.4915254237288136,
+            "pck_mean": 0.4242584745762712,
+            "mae_goc_hinh_hoc_nhom": {
+              "knee": 51.90407738955723,
+              "hip": 66.89426781249838,
+              "elbow": 57.04942387247148,
+              "shoulder": 36.93284697096342
+            },
+            "so_khung_mat_nguoi": 0
+          },
+          "[60,90]": {
+            "so_khung": 4066,
+            "mae_goc_hinh_hoc_mean": 39.83098038650448,
+            "mae_goc_hinh_hoc_per_angle": {
+              "l_knee": 59.71377515972196,
+              "r_knee": 25.244864163165214,
+              "l_hip": 55.57843968642664,
+              "r_hip": 19.818952408254646,
+              "l_elbow": 56.09155383624387,
+              "r_elbow": 48.170739450085485,
+              "l_shoulder": 34.62510037141835,
+              "r_shoulder": 19.404418016719646
+            },
+            "pck_lr_bat_bien": 0.7200638138138138,
+            "pck_mean": 0.6962587587587588,
+            "mae_goc_hinh_hoc_nhom": {
+              "knee": 42.47931966144359,
+              "hip": 37.69869604734065,
+              "elbow": 52.131146643164676,
+              "shoulder": 27.014759194068997
+            },
+            "so_khung_mat_nguoi": 0
+          }
+        },
+        "xoay_giu_+90": {
+          "[0,30)": {
+            "so_khung": 299,
+            "mae_goc_hinh_hoc_mean": 55.790264671240855,
+            "mae_goc_hinh_hoc_per_angle": {
+              "l_knee": 74.26042880334114,
+              "r_knee": 56.44162622142097,
+              "l_hip": 58.96880371407112,
+              "r_hip": 68.9225831363437,
+              "l_elbow": 46.047784954112615,
+              "r_elbow": 48.83008858950134,
+              "l_shoulder": 51.928795030135106,
+              "r_shoulder": 40.922006921000836
+            },
+            "pck_lr_bat_bien": 0.41273932253313694,
+            "pck_mean": 0.2816642120765832,
+            "mae_goc_hinh_hoc_nhom": {
+              "knee": 65.35102751238105,
+              "hip": 63.94569342520741,
+              "elbow": 47.43893677180698,
+              "shoulder": 46.42540097556797
+            },
+            "so_khung_mat_nguoi": 0
+          },
+          "[30,60)": {
+            "so_khung": 240,
+            "mae_goc_hinh_hoc_mean": 40.90911565028006,
+            "mae_goc_hinh_hoc_per_angle": {
+              "l_knee": 37.02045424753422,
+              "r_knee": 45.57218536324403,
+              "l_hip": 34.781170846471525,
+              "r_hip": 49.92927946164909,
+              "l_elbow": 53.26157298242634,
+              "r_elbow": 56.18896202845018,
+              "l_shoulder": 23.368259550552867,
+              "r_shoulder": 27.151040721912196
+            },
+            "pck_lr_bat_bien": 0.6271186440677966,
+            "pck_mean": 0.5545550847457628,
+            "mae_goc_hinh_hoc_nhom": {
+              "knee": 41.296319805389125,
+              "hip": 42.35522515406031,
+              "elbow": 54.725267505438254,
+              "shoulder": 25.25965013623253
+            },
+            "so_khung_mat_nguoi": 0
+          },
+          "[60,90]": {
+            "so_khung": 4066,
+            "mae_goc_hinh_hoc_mean": 41.74918297880531,
+            "mae_goc_hinh_hoc_per_angle": {
+              "l_knee": 35.793897724614496,
+              "r_knee": 48.75015366122076,
+              "l_hip": 34.72502765401904,
+              "r_hip": 49.69986200568047,
+              "l_elbow": 52.296884749138584,
+              "r_elbow": 54.58997428670599,
+              "l_shoulder": 23.848336924804507,
+              "r_shoulder": 34.2893268242586
+            },
+            "pck_lr_bat_bien": 0.6443943943943944,
+            "pck_mean": 0.5956268768768769,
+            "mae_goc_hinh_hoc_nhom": {
+              "knee": 42.27202569291762,
+              "hip": 42.21244482984976,
+              "elbow": 53.44342951792228,
+              "shoulder": 29.068831874531554
+            },
+            "so_khung_mat_nguoi": 0
+          }
+        },
+        "xoay_giu_-90": {
+          "[0,30)": {
+            "so_khung": 299,
+            "mae_goc_hinh_hoc_mean": 46.235445500974336,
+            "mae_goc_hinh_hoc_per_angle": {
+              "l_knee": 33.38433191185579,
+              "r_knee": 45.55868515787801,
+              "l_hip": 56.7856444738965,
+              "r_hip": 69.83426600663594,
+              "l_elbow": 36.45410820393287,
+              "r_elbow": 41.83809484292297,
+              "l_shoulder": 43.04981992938519,
+              "r_shoulder": 42.978613481287454
+            },
+            "pck_lr_bat_bien": 0.4963181148748159,
+            "pck_mean": 0.28865979381443296,
+            "mae_goc_hinh_hoc_nhom": {
+              "knee": 39.4715085348669,
+              "hip": 63.30995524026622,
+              "elbow": 39.146101523427916,
+              "shoulder": 43.014216705336324
+            },
+            "so_khung_mat_nguoi": 0
+          },
+          "[30,60)": {
+            "so_khung": 240,
+            "mae_goc_hinh_hoc_mean": 52.68631703074969,
+            "mae_goc_hinh_hoc_per_angle": {
+              "l_knee": 68.76576048013887,
+              "r_knee": 49.1243323694479,
+              "l_hip": 59.00227450540535,
+              "r_hip": 50.17600242067933,
+              "l_elbow": 70.81272918059757,
+              "r_elbow": 51.39971804882293,
+              "l_shoulder": 35.641589554794436,
+              "r_shoulder": 36.56812968611112
+            },
+            "pck_lr_bat_bien": 0.5121822033898306,
+            "pck_mean": 0.4480932203389831,
+            "mae_goc_hinh_hoc_nhom": {
+              "knee": 58.94504642479338,
+              "hip": 54.589138463042346,
+              "elbow": 61.10622361471025,
+              "shoulder": 36.10485962045278
+            },
+            "so_khung_mat_nguoi": 0
+          },
+          "[60,90]": {
+            "so_khung": 4066,
+            "mae_goc_hinh_hoc_mean": 39.74706513253495,
+            "mae_goc_hinh_hoc_per_angle": {
+              "l_knee": 55.83723456546388,
+              "r_knee": 28.61614775995681,
+              "l_hip": 46.72301701946593,
+              "r_hip": 27.077729000486574,
+              "l_elbow": 52.13061599186839,
+              "r_elbow": 50.50157642328546,
+              "l_shoulder": 32.87414247899089,
+              "r_shoulder": 24.21605782076166
+            },
+            "pck_lr_bat_bien": 0.6788663663663663,
+            "pck_mean": 0.6467404904904905,
+            "mae_goc_hinh_hoc_nhom": {
+              "knee": 42.226691162710345,
+              "hip": 36.90037300997625,
+              "elbow": 51.31609620757692,
+              "shoulder": 28.545100149876276
+            },
+            "so_khung_mat_nguoi": 0
+          }
+        },
+        "xoay_vua_dung": {
+          "[0,30)": {
+            "so_khung": 299,
+            "mae_goc_hinh_hoc_mean": 50.36683419087836,
+            "mae_goc_hinh_hoc_per_angle": {
+              "l_knee": 39.76372719128192,
+              "r_knee": 58.007054623752104,
+              "l_hip": 60.85235531679889,
+              "r_hip": 75.39479271331024,
+              "l_elbow": 43.78089458077078,
+              "r_elbow": 41.201400367720666,
+              "l_shoulder": 42.01954824239421,
+              "r_shoulder": 41.91490049099804
+            },
+            "pck_lr_bat_bien": 0.4992636229749632,
+            "pck_mean": 0.3022827687776141,
+            "mae_goc_hinh_hoc_nhom": {
+              "knee": 48.885390907517014,
+              "hip": 68.12357401505457,
+              "elbow": 42.49114747424572,
+              "shoulder": 41.96722436669613
+            },
+            "so_khung_mat_nguoi": 0
+          },
+          "[30,60)": {
+            "so_khung": 240,
+            "mae_goc_hinh_hoc_mean": 39.84227011263008,
+            "mae_goc_hinh_hoc_per_angle": {
+              "l_knee": 30.078802875730073,
+              "r_knee": 37.734944484297884,
+              "l_hip": 38.764054746069746,
+              "r_hip": 49.54639024584384,
+              "l_elbow": 61.86807286573459,
+              "r_elbow": 49.188122209079346,
+              "l_shoulder": 26.313449094079683,
+              "r_shoulder": 25.244324380205516
+            },
+            "pck_lr_bat_bien": 0.743114406779661,
+            "pck_mean": 0.6520127118644068,
+            "mae_goc_hinh_hoc_nhom": {
+              "knee": 33.90687368001398,
+              "hip": 44.15522249595679,
+              "elbow": 55.528097537406964,
+              "shoulder": 25.7788867371426
+            },
+            "so_khung_mat_nguoi": 0
+          },
+          "[60,90]": {
+            "so_khung": 4066,
+            "mae_goc_hinh_hoc_mean": 22.48425399817726,
+            "mae_goc_hinh_hoc_per_angle": {
+              "l_knee": 16.654841193199115,
+              "r_knee": 17.13598658566463,
+              "l_hip": 13.73942888611826,
+              "r_hip": 14.41135507244383,
+              "l_elbow": 41.37554547115226,
+              "r_elbow": 45.217727088720345,
+              "l_shoulder": 15.0009546703959,
+              "r_shoulder": 16.33819301772375
+            },
+            "pck_lr_bat_bien": 0.956174924924925,
+            "pck_mean": 0.9258946446446447,
+            "mae_goc_hinh_hoc_nhom": {
+              "knee": 16.89541388943187,
+              "hip": 14.075391979281045,
+              "elbow": 43.2966362799363,
+              "shoulder": 15.669573844059826
+            },
+            "so_khung_mat_nguoi": 0
+          }
+        },
+        "xoay_giu_dung": {
+          "[0,30)": {
+            "so_khung": 299,
+            "mae_goc_hinh_hoc_mean": 49.51050149144616,
+            "mae_goc_hinh_hoc_per_angle": {
+              "l_knee": 47.73435799948525,
+              "r_knee": 54.137601638555715,
+              "l_hip": 58.508551009309755,
+              "r_hip": 69.77544757023487,
+              "l_elbow": 38.81767347957618,
+              "r_elbow": 42.47687713411521,
+              "l_shoulder": 41.591970512525236,
+              "r_shoulder": 43.041532587767115
+            },
+            "pck_lr_bat_bien": 0.5011045655375552,
+            "pck_mean": 0.3015463917525773,
+            "mae_goc_hinh_hoc_nhom": {
+              "knee": 50.93597981902048,
+              "hip": 64.14199928977231,
+              "elbow": 40.6472753068457,
+              "shoulder": 42.31675155014618
+            },
+            "so_khung_mat_nguoi": 0
+          },
+          "[30,60)": {
+            "so_khung": 240,
+            "mae_goc_hinh_hoc_mean": 43.78655917822705,
+            "mae_goc_hinh_hoc_per_angle": {
+              "l_knee": 39.439562439090935,
+              "r_knee": 46.67562120134655,
+              "l_hip": 47.73130268540501,
+              "r_hip": 54.47753799180513,
+              "l_elbow": 43.970152845136134,
+              "r_elbow": 57.85537385044008,
+              "l_shoulder": 28.735568370622012,
+              "r_shoulder": 31.407354041970585
+            },
+            "pck_lr_bat_bien": 0.6811440677966102,
+            "pck_mean": 0.5990466101694916,
+            "mae_goc_hinh_hoc_nhom": {
+              "knee": 43.05759182021875,
+              "hip": 51.10442033860507,
+              "elbow": 50.91276334778811,
+              "shoulder": 30.0714612062963
+            },
+            "so_khung_mat_nguoi": 0
+          },
+          "[60,90]": {
+            "so_khung": 4066,
+            "mae_goc_hinh_hoc_mean": 26.88824860752755,
+            "mae_goc_hinh_hoc_per_angle": {
+              "l_knee": 20.13355139739137,
+              "r_knee": 19.363252320974,
+              "l_hip": 17.93378612069194,
+              "r_hip": 18.85835498746572,
+              "l_elbow": 47.446990057171774,
+              "r_elbow": 47.49733238106643,
+              "l_shoulder": 21.67838726232872,
+              "r_shoulder": 22.19433433313042
+            },
+            "pck_lr_bat_bien": 0.9195132632632632,
+            "pck_mean": 0.8856669169169169,
+            "mae_goc_hinh_hoc_nhom": {
+              "knee": 19.748401859182685,
+              "hip": 18.396070554078833,
+              "elbow": 47.4721612191191,
+              "shoulder": 21.93636079772957
+            },
+            "so_khung_mat_nguoi": 0
+          }
+        }
+      },
+      "squat": {
+        "goc": {
+          "[0,30)": {
+            "so_khung": 6197,
+            "mae_goc_hinh_hoc_mean": 19.01408298106347,
+            "mae_goc_hinh_hoc_per_angle": {
+              "l_knee": 16.341755991013713,
+              "r_knee": 15.921645528105904,
+              "l_hip": 16.38631500793204,
+              "r_hip": 17.68421470327392,
+              "l_elbow": 24.80821824179824,
+              "r_elbow": 19.89713560416864,
+              "l_shoulder": 18.563242690882678,
+              "r_shoulder": 22.510136081332607
+            },
+            "pck_lr_bat_bien": 0.9768383457981931,
+            "pck_mean": 0.5451475450414611,
+            "mae_goc_hinh_hoc_nhom": {
+              "knee": 16.13170075955981,
+              "hip": 17.035264855602982,
+              "elbow": 22.35267692298344,
+              "shoulder": 20.536689386107643
+            },
+            "so_khung_mat_nguoi": 0
+          },
+          "[30,60)": {
+            "so_khung": 507,
+            "mae_goc_hinh_hoc_mean": 25.14931198720724,
+            "mae_goc_hinh_hoc_per_angle": {
+              "l_knee": 27.046376456342205,
+              "r_knee": 25.818908129024706,
+              "l_hip": 22.67559320558057,
+              "r_hip": 22.908298356287983,
+              "l_elbow": 23.58355688435655,
+              "r_elbow": 19.937374124104366,
+              "l_shoulder": 27.150600803999847,
+              "r_shoulder": 32.07378793796172
+            },
+            "pck_lr_bat_bien": 0.9595982652362475,
+            "pck_mean": 0.4916685688199041,
+            "mae_goc_hinh_hoc_nhom": {
+              "knee": 26.432642292683454,
+              "hip": 22.791945780934277,
+              "elbow": 21.76046550423046,
+              "shoulder": 29.61219437098078
+            },
+            "so_khung_mat_nguoi": 0
+          },
+          "[60,90]": {
+            "so_khung": 3,
+            "mae_goc_hinh_hoc_mean": 45.730806649047146,
+            "mae_goc_hinh_hoc_per_angle": {
+              "l_knee": null,
+              "r_knee": 82.61625494646276,
+              "l_hip": null,
+              "r_hip": null,
+              "l_elbow": 8.845358351631535,
+              "r_elbow": null,
+              "l_shoulder": null,
+              "r_shoulder": null
+            },
+            "pck_lr_bat_bien": 1.0,
+            "pck_mean": 0.03333333333333333,
+            "mae_goc_hinh_hoc_nhom": {
+              "knee": 82.61625494646276,
+              "hip": null,
+              "elbow": 8.845358351631535,
+              "shoulder": null
+            },
+            "so_khung_mat_nguoi": 0
+          }
+        },
+        "pad_1.1": {
+          "[0,30)": {
+            "so_khung": 6197,
+            "mae_goc_hinh_hoc_mean": 19.15807059953426,
+            "mae_goc_hinh_hoc_per_angle": {
+              "l_knee": 17.101806631029678,
+              "r_knee": 16.992247360788344,
+              "l_hip": 15.70713123170824,
+              "r_hip": 17.5077085904692,
+              "l_elbow": 24.72721088990361,
+              "r_elbow": 20.149164625517383,
+              "l_shoulder": 18.260495034756254,
+              "r_shoulder": 22.81880043210137
+            },
+            "pck_lr_bat_bien": 0.9733729379939532,
+            "pck_mean": 0.5402676850722254,
+            "mae_goc_hinh_hoc_nhom": {
+              "knee": 17.04702699590901,
+              "hip": 16.60741991108872,
+              "elbow": 22.438187757710494,
+              "shoulder": 20.53964773342881
+            },
+            "so_khung_mat_nguoi": 0
+          },
+          "[30,60)": {
+            "so_khung": 507,
+            "mae_goc_hinh_hoc_mean": 24.589037900445575,
+            "mae_goc_hinh_hoc_per_angle": {
+              "l_knee": 24.800139927839485,
+              "r_knee": 24.76751938372859,
+              "l_hip": 23.802854148336028,
+              "r_hip": 24.48579764421882,
+              "l_elbow": 24.059542065363612,
+              "r_elbow": 23.600192080636383,
+              "l_shoulder": 19.107209406353384,
+              "r_shoulder": 32.08904854708832
+            },
+            "pck_lr_bat_bien": 0.9625656242866926,
+            "pck_mean": 0.48253823328007306,
+            "mae_goc_hinh_hoc_nhom": {
+              "knee": 24.78382965578404,
+              "hip": 24.144325896277422,
+              "elbow": 23.829867072999996,
+              "shoulder": 25.59812897672085
+            },
+            "so_khung_mat_nguoi": 0
+          },
+          "[60,90]": {
+            "so_khung": 3,
+            "mae_goc_hinh_hoc_mean": 29.25234949970892,
+            "mae_goc_hinh_hoc_per_angle": {
+              "l_knee": null,
+              "r_knee": 46.333469891890594,
+              "l_hip": null,
+              "r_hip": null,
+              "l_elbow": 12.171229107527248,
+              "r_elbow": null,
+              "l_shoulder": null,
+              "r_shoulder": null
+            },
+            "pck_lr_bat_bien": 1.0,
+            "pck_mean": 0.0,
+            "mae_goc_hinh_hoc_nhom": {
+              "knee": 46.333469891890594,
+              "hip": null,
+              "elbow": 12.171229107527248,
+              "shoulder": null
+            },
+            "so_khung_mat_nguoi": 0
+          }
+        },
+        "pad_1.6": {
+          "[0,30)": {
+            "so_khung": 6197,
+            "mae_goc_hinh_hoc_mean": 22.618856476123753,
+            "mae_goc_hinh_hoc_per_angle": {
+              "l_knee": 19.535270081796238,
+              "r_knee": 20.99915381860103,
+              "l_hip": 18.643505545902983,
+              "r_hip": 21.018798513564004,
+              "l_elbow": 27.635510226958516,
+              "r_elbow": 27.16619380833021,
+              "l_shoulder": 20.306145063820633,
+              "r_shoulder": 25.646274750016406
+            },
+            "pck_lr_bat_bien": 0.9697660849732138,
+            "pck_mean": 0.5529447126010008,
+            "mae_goc_hinh_hoc_nhom": {
+              "knee": 20.267211950198636,
+              "hip": 19.831152029733495,
+              "elbow": 27.40085201764436,
+              "shoulder": 22.97620990691852
+            },
+            "so_khung_mat_nguoi": 0
+          },
+          "[30,60)": {
+            "so_khung": 507,
+            "mae_goc_hinh_hoc_mean": 27.35013926221933,
+            "mae_goc_hinh_hoc_per_angle": {
+              "l_knee": 33.2709569753354,
+              "r_knee": 31.788537376336986,
+              "l_hip": 27.1185519356062,
+              "r_hip": 27.51567841112639,
+              "l_elbow": 21.608818567573156,
+              "r_elbow": 22.33428663957446,
+              "l_shoulder": 29.23090494676229,
+              "r_shoulder": 25.933379245439767
+            },
+            "pck_lr_bat_bien": 0.9502396713079205,
+            "pck_mean": 0.496918511755307,
+            "mae_goc_hinh_hoc_nhom": {
+              "knee": 32.52974717583619,
+              "hip": 27.317115173366297,
+              "elbow": 21.97155260357381,
+              "shoulder": 27.58214209610103
+            },
+            "so_khung_mat_nguoi": 0
+          },
+          "[60,90]": {
+            "so_khung": 3,
+            "mae_goc_hinh_hoc_mean": 49.364495478866445,
+            "mae_goc_hinh_hoc_per_angle": {
+              "l_knee": null,
+              "r_knee": 88.6776732987065,
+              "l_hip": null,
+              "r_hip": null,
+              "l_elbow": 10.051317659026388,
+              "r_elbow": null,
+              "l_shoulder": null,
+              "r_shoulder": null
+            },
+            "pck_lr_bat_bien": 0.9,
+            "pck_mean": 0.1,
+            "mae_goc_hinh_hoc_nhom": {
+              "knee": 88.6776732987065,
+              "hip": null,
+              "elbow": 10.051317659026388,
+              "shoulder": null
+            },
+            "so_khung_mat_nguoi": 0
+          }
+        }
+      }
+    },
+    "lệch có hướng sau xoay oracle": {
+      "pushup": {
+        "xoay_vua_dung": {
+          "l_knee": {
+            "so_cap": 2238,
+            "trung_binh": -4.837653906936473,
+            "do_lech_chuan": 33.73245197836452
+          },
+          "r_knee": {
+            "so_cap": 2660,
+            "trung_binh": -4.123337285639207,
+            "do_lech_chuan": 33.948308716387444
+          },
+          "l_hip": {
+            "so_cap": 2148,
+            "trung_binh": -7.848953509482385,
+            "do_lech_chuan": 33.68361803329749
+          },
+          "r_hip": {
+            "so_cap": 2597,
+            "trung_binh": -7.80705999461686,
+            "do_lech_chuan": 35.013504721302
+          },
+          "l_elbow": {
+            "so_cap": 2725,
+            "trung_binh": -15.303009390807967,
+            "do_lech_chuan": 52.97450103998627
+          },
+          "r_elbow": {
+            "so_cap": 3083,
+            "trung_binh": -20.454059611021837,
+            "do_lech_chuan": 50.962174179681696
+          },
+          "l_shoulder": {
+            "so_cap": 2360,
+            "trung_binh": 0.07806672696201049,
+            "do_lech_chuan": 29.009316278627075
+          },
+          "r_shoulder": {
+            "so_cap": 2798,
+            "trung_binh": 3.6563494736172046,
+            "do_lech_chuan": 27.73599478339603
+          }
+        },
+        "xoay_giu_dung": {
+          "l_knee": {
+            "so_cap": 2204,
+            "trung_binh": -7.028999536688901,
+            "do_lech_chuan": 38.44115591606995
+          },
+          "r_knee": {
+            "so_cap": 2693,
+            "trung_binh": -6.3759650959972936,
+            "do_lech_chuan": 39.191949251073424
+          },
+          "l_hip": {
+            "so_cap": 2115,
+            "trung_binh": -11.181794630132144,
+            "do_lech_chuan": 39.535198287354845
+          },
+          "r_hip": {
+            "so_cap": 2630,
+            "trung_binh": -11.46722761392204,
+            "do_lech_chuan": 40.72630086679704
+          },
+          "l_elbow": {
+            "so_cap": 2656,
+            "trung_binh": -16.114144336065934,
+            "do_lech_chuan": 53.48278155800578
+          },
+          "r_elbow": {
+            "so_cap": 3149,
+            "trung_binh": -20.919782373107584,
+            "do_lech_chuan": 52.79790085862139
+          },
+          "l_shoulder": {
+            "so_cap": 2320,
+            "trung_binh": 3.435828751819372,
+            "do_lech_chuan": 38.71666549964384
+          },
+          "r_shoulder": {
+            "so_cap": 2832,
+            "trung_binh": 6.568729734529692,
+            "do_lech_chuan": 37.23007368376803
+          }
+        }
+      }
+    }
+  },
+  "E0": {
+    "G1 hướng người": {
+      "pushup": {
+        "[0,30)": {
+          "so_khung": 299,
+          "mae_goc_hinh_hoc_mean": 26.16262146034613,
+          "mae_goc_hinh_hoc_per_angle": {
+            "l_knee": 21.201377572736302,
+            "r_knee": 23.026852056062808,
+            "l_hip": 58.996164614802,
+            "r_hip": 33.45089479923015,
+            "l_elbow": 11.566045424022148,
+            "r_elbow": 15.428030171473363,
+            "l_shoulder": 23.90135690010832,
+            "r_shoulder": 21.730250144333954
+          },
+          "pck_lr_bat_bien": 0.7739322533136966,
+          "pck_mean": 0.15243004418262152,
+          "mae_goc_hinh_hoc_nhom": {
+            "knee": 22.114114814399557,
+            "hip": 46.22352970701607,
+            "elbow": 13.497037797747755,
+            "shoulder": 22.815803522221138
+          },
+          "so_khung_mat_nguoi": 37
+        },
+        "[30,60)": {
+          "so_khung": 240,
+          "mae_goc_hinh_hoc_mean": 22.945554667036546,
+          "mae_goc_hinh_hoc_per_angle": {
+            "l_knee": 19.870265451580117,
+            "r_knee": 17.076079699536606,
+            "l_hip": 33.29957319015376,
+            "r_hip": 35.72035883271113,
+            "l_elbow": 19.93490124380244,
+            "r_elbow": 17.199868063365486,
+            "l_shoulder": 19.714823923757056,
+            "r_shoulder": 20.748566931385785
+          },
+          "pck_lr_bat_bien": 0.8125,
+          "pck_mean": 0.4867584745762712,
+          "mae_goc_hinh_hoc_nhom": {
+            "knee": 18.473172575558362,
+            "hip": 34.50996601143244,
+            "elbow": 18.567384653583964,
+            "shoulder": 20.23169542757142
+          },
+          "so_khung_mat_nguoi": 8
+        },
+        "[60,90]": {
+          "so_khung": 4066,
+          "mae_goc_hinh_hoc_mean": 12.19955891029353,
+          "mae_goc_hinh_hoc_per_angle": {
+            "l_knee": 7.569671727137631,
+            "r_knee": 9.842651478372833,
+            "l_hip": 7.74654874762236,
+            "r_hip": 9.167511552728854,
+            "l_elbow": 17.850074837465495,
+            "r_elbow": 17.04965937622376,
+            "l_shoulder": 13.842123356693975,
+            "r_shoulder": 14.528230206103313
+          },
+          "pck_lr_bat_bien": 0.90746996996997,
+          "pck_mean": 0.8091216216216216,
+          "mae_goc_hinh_hoc_nhom": {
+            "knee": 8.706161602755232,
+            "hip": 8.457030150175607,
+            "elbow": 17.44986710684463,
+            "shoulder": 14.185176781398644
+          },
+          "so_khung_mat_nguoi": 38
+        }
+      }
+    },
+    "G3 nhầm trái/phải từng phần": {
+      "pushup": {
+        "mae_ghep_ca_khung": 13.055772128524003,
+        "mae_goc_hinh_hoc_mean": 13.076517929945133,
+        "mae_goc_hinh_hoc_per_angle": {
+          "l_knee": 10.071688192357295,
+          "r_knee": 9.525078107837322,
+          "l_hip": 11.815014468818624,
+          "r_hip": 11.64384965176145,
+          "l_elbow": 13.834446013494803,
+          "r_elbow": 17.279994923228248,
+          "l_shoulder": 14.22913323096091,
+          "r_shoulder": 16.212938851102408
+        },
+        "so_khung_tinh_ti_le": 5124,
+        "phan_tram_tay_doi": 62.09992193598751,
+        "phan_tram_chan_doi": 46.096799375487905,
+        "phan_tram_tay_chan_khac": 43.676814988290396
+      }
+    },
+    "G4 bị che": {
+      "pushup": {
+        "thiếu": {
+          "so_khung": 5154,
+          "mae_goc_hinh_hoc_mean": 13.22114265964568,
+          "mae_goc_hinh_hoc_per_angle": {
+            "l_knee": 8.6185139264336,
+            "r_knee": 10.545363905452483,
+            "l_hip": 10.515853742297654,
+            "r_hip": 10.965900957563688,
+            "l_elbow": 17.72746621534327,
+            "r_elbow": 16.353851907883627,
+            "l_shoulder": 15.44473588069682,
+            "r_shoulder": 15.597454741494309
+          },
+          "pck_lr_bat_bien": 0.8815552225918684,
+          "pck_mean": 0.6788480585113137,
+          "mae_goc_hinh_hoc_nhom": {
+            "knee": 9.581938915943041,
+            "hip": 10.74087734993067,
+            "elbow": 17.040659061613447,
+            "shoulder": 15.521095311095564
+          },
+          "so_khung_mat_nguoi": 127
+        },
+        "đủ": {
+          "so_khung": 105,
+          "mae_goc_hinh_hoc_mean": 8.850638649923527,
+          "mae_goc_hinh_hoc_per_angle": {
+            "l_knee": 5.3958489613195475,
+            "r_knee": 6.482141271156126,
+            "l_hip": 6.378774910128635,
+            "r_hip": 6.955179851755033,
+            "l_elbow": 19.063683619276496,
+            "r_elbow": 6.41185465159985,
+            "l_shoulder": 10.815516284083651,
+            "r_shoulder": 9.302109650068877
+          },
+          "pck_lr_bat_bien": 0.9238095238095239,
+          "pck_mean": 0.7277777777777777,
+          "mae_goc_hinh_hoc_nhom": {
+            "knee": 5.938995116237837,
+            "hip": 6.666977380941834,
+            "elbow": 12.737769135438173,
+            "shoulder": 10.058812967076264
+          },
+          "so_khung_mat_nguoi": 8
+        }
+      }
+    },
+    "G5 làm mượt thời gian": {
+      "pushup": {
+        "goc": {
+          "so_khung": 5259,
+          "mae_goc_hinh_hoc_mean": 13.055772128524003,
+          "mae_goc_hinh_hoc_per_angle": {
+            "l_knee": 8.47445931739394,
+            "r_knee": 10.397138032745922,
+            "l_hip": 10.31990811401621,
+            "r_hip": 10.816900594766507,
+            "l_elbow": 17.778076558248976,
+            "r_elbow": 16.035996359479036,
+            "l_shoulder": 15.248135924098099,
+            "r_shoulder": 15.37556212744334
+          },
+          "pck_lr_bat_bien": 0.8828653689986957,
+          "pck_mean": 0.6803651844378276,
+          "mae_goc_hinh_hoc_nhom": {
+            "knee": 9.43579867506993,
+            "hip": 10.568404354391358,
+            "elbow": 16.907036458864006,
+            "shoulder": 15.31184902577072
+          },
+          "so_khung_mat_nguoi": 135
+        },
+        "one_euro": {
+          "so_khung": 5259,
+          "mae_goc_hinh_hoc_mean": 13.946371912522162,
+          "mae_goc_hinh_hoc_per_angle": {
+            "l_knee": 8.322550973435051,
+            "r_knee": 10.487008131132889,
+            "l_hip": 10.402565597788406,
+            "r_hip": 10.887571250626324,
+            "l_elbow": 20.093442537934166,
+            "r_elbow": 18.565554711724346,
+            "l_shoulder": 16.439742695407066,
+            "r_shoulder": 16.372539402129043
+          },
+          "pck_lr_bat_bien": 0.8826685040726432,
+          "pck_mean": 0.6807835224056894,
+          "mae_goc_hinh_hoc_nhom": {
+            "knee": 9.40477955228397,
+            "hip": 10.645068424207366,
+            "elbow": 19.329498624829256,
+            "shoulder": 16.406141048768056
+          },
+          "so_khung_mat_nguoi": 135
+        },
+        "trung_vi_5_khong_nhan_qua": {
+          "so_khung": 5259,
+          "mae_goc_hinh_hoc_mean": 12.977939384486751,
+          "mae_goc_hinh_hoc_per_angle": {
+            "l_knee": 8.329425878844063,
+            "r_knee": 10.337886352637858,
+            "l_hip": 10.300895683460233,
+            "r_hip": 10.724291883736102,
+            "l_elbow": 17.7573625985727,
+            "r_elbow": 15.773219690789206,
+            "l_shoulder": 15.05741226986505,
+            "r_shoulder": 15.543020717988794
+          },
+          "pck_lr_bat_bien": 0.8833575313138273,
+          "pck_mean": 0.6815955902256564,
+          "mae_goc_hinh_hoc_nhom": {
+            "knee": 9.333656115740961,
+            "hip": 10.512593783598167,
+            "elbow": 16.765291144680955,
+            "shoulder": 15.300216493926921
+          },
+          "so_khung_mat_nguoi": 135
+        }
+      }
+    },
+    "G6 chi co ngắn": {
+      "pushup": {
+        "<0,05": {
+          "so_cap": 45,
+          "mae": 47.79050313713678
+        },
+        "0,05–0,10": {
+          "so_cap": 1827,
+          "mae": 19.276163915350597
+        },
+        "0,10–0,20": {
+          "so_cap": 10224,
+          "mae": 13.961197468254614
+        },
+        "≥0,20": {
+          "so_cap": 8023,
+          "mae": 10.797633732270235
+        }
+      }
+    },
+    "lệch có hướng": {
+      "pushup": {
+        "l_knee": {
+          "so_cap": 2170,
+          "trung_binh": 0.5111023789398089,
+          "do_lech_chuan": 14.352704489682221
+        },
+        "r_knee": {
+          "so_cap": 2659,
+          "trung_binh": 3.766614179723177,
+          "do_lech_chuan": 15.322046909572089
+        },
+        "l_hip": {
+          "so_cap": 2048,
+          "trung_binh": -1.0126313025527829,
+          "do_lech_chuan": 22.620869402441667
+        },
+        "r_hip": {
+          "so_cap": 2611,
+          "trung_binh": 1.2397683976057463,
+          "do_lech_chuan": 19.159230748273615
+        },
+        "l_elbow": {
+          "so_cap": 2561,
+          "trung_binh": -4.087840492959249,
+          "do_lech_chuan": 26.97001815900118
+        },
+        "r_elbow": {
+          "so_cap": 3034,
+          "trung_binh": 0.5292413105442605,
+          "do_lech_chuan": 26.93594473081892
+        },
+        "l_shoulder": {
+          "so_cap": 2284,
+          "trung_binh": -1.8348507994105212,
+          "do_lech_chuan": 22.649676034811836
+        },
+        "r_shoulder": {
+          "so_cap": 2752,
+          "trung_binh": -0.6155846124460242,
+          "do_lech_chuan": 22.054768040485797
+        }
+      }
+    },
+    "theo_lop": {
+      "pushup": {
+        "so_khung": 5259,
+        "mae_goc_hinh_hoc_mean": 13.055772128524003,
+        "mae_goc_hinh_hoc_per_angle": {
+          "l_knee": 8.47445931739394,
+          "r_knee": 10.397138032745922,
+          "l_hip": 10.31990811401621,
+          "r_hip": 10.816900594766507,
+          "l_elbow": 17.778076558248976,
+          "r_elbow": 16.035996359479036,
+          "l_shoulder": 15.248135924098099,
+          "r_shoulder": 15.37556212744334
+        },
+        "pck_lr_bat_bien": 0.8828653689986957,
+        "pck_mean": 0.6803651844378276,
+        "mae_goc_hinh_hoc_nhom": {
+          "knee": 9.43579867506993,
+          "hip": 10.568404354391358,
+          "elbow": 16.907036458864006,
+          "shoulder": 15.31184902577072
+        },
+        "so_khung_mat_nguoi": 135
+      }
+    }
+  },
+  "kiem_tra_cheo": {
+    "E1": {
+      "tep": "E:\\Đại học\\kì 1 năm 5\\FitCoach_v2\\reports\\results\\E1_h2_local_penn_gt.json",
+      "theo_lop": {
+        "jumpingjack": {
+          "trang_thai": "KHỚP",
+          "chenh_lech": {
+            "mae_goc_hinh_hoc_mean": 0.0,
+            "pck_lr_bat_bien": 0.0,
+            "pck_mean": 0.0,
+            "l_knee": 0.0,
+            "r_knee": 0.0,
+            "l_hip": 0.0,
+            "r_hip": 0.0,
+            "l_elbow": 0.0,
+            "r_elbow": 0.0,
+            "l_shoulder": 0.0,
+            "r_shoulder": 0.0
+          }
+        },
+        "pushup": {
+          "trang_thai": "KHỚP",
+          "chenh_lech": {
+            "mae_goc_hinh_hoc_mean": 0.0008385573642186728,
+            "pck_lr_bat_bien": 0.0,
+            "pck_mean": 0.0,
+            "l_knee": 0.0,
+            "r_knee": 0.0,
+            "l_hip": 0.0,
+            "r_hip": 0.0,
+            "l_elbow": 0.0,
+            "r_elbow": 0.004829427509740469,
+            "l_shoulder": 0.0,
+            "r_shoulder": 0.0018790314040515455
+          }
+        },
+        "squat": {
+          "trang_thai": "KHỚP",
+          "chenh_lech": {
+            "mae_goc_hinh_hoc_mean": 0.0,
+            "pck_lr_bat_bien": 0.0,
+            "pck_mean": 0.0,
+            "l_knee": 0.0,
+            "r_knee": 0.0,
+            "l_hip": 0.0,
+            "r_hip": 0.0,
+            "l_elbow": 0.0,
+            "r_elbow": 0.0,
+            "l_shoulder": 0.0,
+            "r_shoulder": 0.0
+          }
+        }
+      },
+      "dung_sai_mae_do": 0.05,
+      "dung_sai_pck": 0.001
+    },
+    "E0": {
+      "tep": "E:\\Đại học\\kì 1 năm 5\\FitCoach_v2\\reports\\results\\E0_mediapipe_penn_mae_day_du.json",
+      "theo_lop": {
+        "pushup": {
+          "trang_thai": "KHỚP",
+          "chenh_lech": {
+            "mae_goc_hinh_hoc_mean": 0.0,
+            "pck_lr_bat_bien": 0.0,
+            "pck_mean": 0.0,
+            "l_knee": 0.0,
+            "r_knee": 0.0,
+            "l_hip": 0.0,
+            "r_hip": 0.0,
+            "l_elbow": 0.0,
+            "r_elbow": 0.0,
+            "l_shoulder": 0.0,
+            "r_shoulder": 0.0
+          }
+        }
+      },
+      "dung_sai_mae_do": 0.05,
+      "dung_sai_pck": 0.001
+    }
+  },
+  "hinh": {
+    "te_nhat_pushup": [
+      {
+        "seq_id": "1469",
+        "khung": 23,
+        "mae_goc": 158.98791102671262,
+        "mae_xoay_giu_dung": 9.933593679213242
+      },
+      {
+        "seq_id": "1385",
+        "khung": 33,
+        "mae_goc": 149.35534173746018,
+        "mae_xoay_giu_dung": 10.19434190351632
+      },
+      {
+        "seq_id": "1407",
+        "khung": 17,
+        "mae_goc": 145.11975320466985,
+        "mae_xoay_giu_dung": 28.464162624789086
+      },
+      {
+        "seq_id": "1405",
+        "khung": 62,
+        "mae_goc": 136.03045071307955,
+        "mae_xoay_giu_dung": 32.065389018372244
+      },
+      {
+        "seq_id": "1398",
+        "khung": 57,
+        "mae_goc": 134.6563918521078,
+        "mae_xoay_giu_dung": 76.51871398055407
+      },
+      {
+        "seq_id": "1459",
+        "khung": 12,
+        "mae_goc": 132.5171218853043,
+        "mae_xoay_giu_dung": 48.09255785766102
+      },
+      {
+        "seq_id": "1362",
+        "khung": 6,
+        "mae_goc": 126.45112553350029,
+        "mae_xoay_giu_dung": 37.630350553820584
+      },
+      {
+        "seq_id": "1381",
+        "khung": 37,
+        "mae_goc": 125.50309756898622,
+        "mae_xoay_giu_dung": 35.144270282036686
+      },
+      {
+        "seq_id": "1353",
+        "khung": 6,
+        "mae_goc": 124.13473366202128,
+        "mae_xoay_giu_dung": 10.970483311627646
+      },
+      {
+        "seq_id": "1383",
+        "khung": 31,
+        "mae_goc": 124.0815551377481,
+        "mae_xoay_giu_dung": 44.22650723378944
+      },
+      {
+        "seq_id": "1413",
+        "khung": 1,
+        "mae_goc": 124.00509960211164,
+        "mae_xoay_giu_dung": 39.07556504548497
+      },
+      {
+        "seq_id": "1391",
+        "khung": 1,
+        "mae_goc": 122.41804225027629,
+        "mae_xoay_giu_dung": 7.903294817884924
+      }
+    ],
+    "xoay_vi_du": [
+      {
+        "seq_id": "1469",
+        "khung": 23,
+        "mae_goc": 158.98791102671262,
+        "mae_xoay_giu_dung": 9.933593679213242
+      },
+      {
+        "seq_id": "1385",
+        "khung": 33,
+        "mae_goc": 149.35534173746018,
+        "mae_xoay_giu_dung": 10.19434190351632
+      },
+      {
+        "seq_id": "1407",
+        "khung": 17,
+        "mae_goc": 145.11975320466985,
+        "mae_xoay_giu_dung": 28.464162624789086
+      },
+      {
+        "seq_id": "1405",
+        "khung": 62,
+        "mae_goc": 136.03045071307955,
+        "mae_xoay_giu_dung": 32.065389018372244
+      }
+    ],
+    "tep": [
+      "E:\\Đại học\\kì 1 năm 5\\FitCoach_v2\\reports\\hinh\\e1_chan_doan\\te_nhat_pushup.jpg",
+      "E:\\Đại học\\kì 1 năm 5\\FitCoach_v2\\reports\\hinh\\e1_chan_doan\\xoay_vi_du.jpg"
+    ]
+  }
+}

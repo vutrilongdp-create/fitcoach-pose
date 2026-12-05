@@ -1,0 +1,45 @@
+{
+  "so_clip_manifest": 337,
+  "so_clip_co_cache": 337,
+  "so_clip_thieu_cache": 0,
+  "tong_khung_da_trich": 44183,
+  "theo_lop": {
+    "squat": {
+      "so_clip": 85,
+      "so_clip_co_cache": 85,
+      "so_khung": 10733,
+      "khung_co_nguoi": 10721,
+      "ty_le_khung_co_nguoi": 0.998882,
+      "ty_le_khop_conf_duoi_0_3": 0.040783
+    },
+    "jumpingjack": {
+      "so_clip": 98,
+      "so_clip_co_cache": 98,
+      "so_khung": 8118,
+      "khung_co_nguoi": 8118,
+      "ty_le_khung_co_nguoi": 1.0,
+      "ty_le_khop_conf_duoi_0_3": 0.033187
+    },
+    "lunge": {
+      "so_clip": 84,
+      "so_clip_co_cache": 84,
+      "so_khung": 19657,
+      "khung_co_nguoi": 19657,
+      "ty_le_khung_co_nguoi": 1.0,
+      "ty_le_khop_conf_duoi_0_3": 0.124341
+    },
+    "pushup": {
+      "so_clip": 70,
+      "so_clip_co_cache": 70,
+      "so_khung": 5675,
+      "khung_co_nguoi": 5674,
+      "ty_le_khung_co_nguoi": 0.999824,
+      "ty_le_khop_conf_duoi_0_3": 0.208961
+    }
+  },
+  "thoi_gian_trich_giay": 622.734,
+  "fps_trich": 31.566,
+  "backend": "fitcoach",
+  "out_name": "kps_fitcoach_n1",
+  "manifest": "manifests\\ucf101.csv"
+}

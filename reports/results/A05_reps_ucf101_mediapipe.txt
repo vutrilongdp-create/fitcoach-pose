@@ -1,0 +1,11 @@
+cache = kps_mediapipe
+NGUONG = {'squat': (155.0, 120.0), 'pushup': (145.0, 110.0), 'jumpingjack': (0.8, 1.6)}
+[squat] p5 từng clip: trung vị 70.11 (p10 47.65, p90 105.57) | p95: trung vị 176.04 (p10 170.64, p90 178.35) | n=85
+[squat] 85 clip | 0 rep: 10 | trung vị 2 | p10–p90 0–5 | max 7 | rep/giây trung vị 0.41
+[squat] lý do 0 rep: {'có chạm nghỉ / có chạm làm': 9, 'có chạm nghỉ / KHÔNG chạm làm': 1}
+[pushup] p5 từng clip: trung vị 69.07 (p10 47.89, p90 92.59) | p95: trung vị 166.27 (p10 130.56, p90 175.92) | n=68
+[pushup] 70 clip | 0 rep: 19 | trung vị 1 | p10–p90 0–2 | max 4 | rep/giây trung vị 0.35
+[pushup] lý do 0 rep: {'có chạm nghỉ / có chạm làm': 9, 'tín hiệu gần như toàn NaN': 2, 'KHÔNG chạm nghỉ / có chạm làm': 7, 'có chạm nghỉ / KHÔNG chạm làm': 1}
+[jumpingjack] p5 từng clip: trung vị 0.27 (p10 0.20, p90 0.36) | p95: trung vị 2.46 (p10 1.86, p90 3.73) | n=70
+[jumpingjack] 98 clip | 0 rep: 33 | trung vị 2 | p10–p90 0–3 | max 3 | rep/giây trung vị 0.91
+[jumpingjack] lý do 0 rep: {'tín hiệu gần như toàn NaN': 26, 'có chạm nghỉ / có chạm làm': 3, 'có chạm nghỉ / KHÔNG chạm làm': 4}

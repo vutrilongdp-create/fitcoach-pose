@@ -1,0 +1,45 @@
+{
+  "nguon": "qualcomm_fitcoach_qevd",
+  "ngay_chay": "2026-11-19 01:02:03",
+  "so_clip": 70,
+  "theo_lop": {
+    "jumpingjack": 33,
+    "plank": 5,
+    "pushup": 21,
+    "squat": 11
+  },
+  "theo_lop_variant": {
+    "jumpingjack": 33,
+    "plank/moving plank": 1,
+    "plank/plank taps": 4,
+    "pushup": 21,
+    "squat": 11
+  },
+  "tong_khung": 44868,
+  "fps": [
+    30.0
+  ],
+  "width_height": [
+    [
+      640,
+      360
+    ]
+  ],
+  "dung_luong_raw_byte": 657132574,
+  "file_manifest": "E:\\fitcoach_data\\manifests\\qualcomm_fitcoach_qevd.csv",
+  "ghi_chu": "sinh boi scripts/data/fetch_plank.py; thong ke tu manifest DOC LAI",
+  "bo_tach": {
+    "so_buoi": 74,
+    "so_doan_dan_xuat": 459,
+    "doan_bi_bo_theo_ly_do": {
+      "quá ngắn (<1 s)": 2
+    },
+    "so_doan_giu": 457,
+    "do_dai_doan_giu_khung": {
+      "min": 32,
+      "trung_vi": 624,
+      "max": 773
+    },
+    "so_buoi_thieu_cau_chot": 0
+  }
+}

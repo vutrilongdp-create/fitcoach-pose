@@ -1,0 +1,5 @@
+file,bai_tap,so_rep_that,goc_quay,t_bat_dau_s,ghi_chu
+# Mẫu: xoá các dòng bắt đầu bằng # khi điền. Nhiều đoạn trong một clip ngăn bằng dấu +.
+#squat_cheo_01.mp4,squat,12,cheo,1.5,
+#pushup_ngang_01.mp4,pushup,10,ngang,,
+#doi_bai_01.mp4,squat+lunge,10+8,cheo,2.0+31.0,đổi bài giữa clip

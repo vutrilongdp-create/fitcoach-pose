@@ -1,0 +1,25 @@
+{
+  "ngay_chay": "2026-11-18 06:21:23",
+  "manifest": "E:/fitcoach_data/manifests/penn_action.csv",
+  "nguon": "https://www.cis.upenn.edu/~kostas/Penn_Action.tar.gz",
+  "tong_chuoi": 554,
+  "tong_khung": 35226,
+  "dung_luong_gb_giu": 0.75,
+  "theo_lop": {
+    "jumpingjack": {
+      "so_train": 56,
+      "so_test": 56,
+      "tong_khung": 3362
+    },
+    "pushup": {
+      "so_train": 104,
+      "so_test": 107,
+      "tong_khung": 10513
+    },
+    "squat": {
+      "so_train": 114,
+      "so_test": 117,
+      "tong_khung": 21351
+    }
+  }
+}

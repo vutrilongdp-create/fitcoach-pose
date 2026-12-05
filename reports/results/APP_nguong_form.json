@@ -1,0 +1,159 @@
+{
+  "phieu": "APP1_T03",
+  "ngay": "2026-11-30",
+  "lenh": "python -X utf8 scripts/app/do_nguong_form.py",
+  "git_commit": "c812541d1a9d80839f272f783c679edf7bcdee7e",
+  "python": "3.12.14",
+  "manifest": "E:\\fitcoach_data\\manifests\\ucf101.csv",
+  "cache": "kps_fitcoach_n1",
+  "chia": {
+    "train": "g08-g25",
+    "test": "g01-g07 (không dùng để đo ngưỡng)"
+  },
+  "gia_dinh": "Người trong UCF101 đa số tập đúng → p80 cho tiêu chí ≤ ngưỡng, p20 cho tiêu chí ≥ ngưỡng; bien_do = |p80 − p20| của số đo đó.",
+  "so_clip_train_dung": 212,
+  "so_clip_train_thieu_cache": 0,
+  "thoi_gian_chay_giay": 1.014,
+  "theo_bai": {
+    "squat": {
+      "sau": {
+        "nguong": 79.9105,
+        "bien_do": 47.3117,
+        "p5": 3.0356,
+        "p20": 32.5988,
+        "p50": 63.6428,
+        "p80": 79.9105,
+        "p95": 95.3339,
+        "so_rep": 124,
+        "so_clip": 49,
+        "it_du_lieu": false
+      },
+      "duoi": {
+        "nguong": 156.8314,
+        "bien_do": 8.424,
+        "p5": 155.359,
+        "p20": 156.8314,
+        "p50": 160.45,
+        "p80": 165.2554,
+        "p95": 172.9349,
+        "so_rep": 124,
+        "so_clip": 49,
+        "it_du_lieu": false
+      },
+      "tong_rep": 124,
+      "so_clip_co_rep": 49,
+      "it_du_lieu": false
+    },
+    "pushup": {
+      "sau": {
+        "nguong": 87.4605,
+        "bien_do": 37.3803,
+        "p5": 25.6663,
+        "p20": 50.0802,
+        "p50": 68.7981,
+        "p80": 87.4605,
+        "p95": 97.6733,
+        "so_rep": 33,
+        "so_clip": 17,
+        "it_du_lieu": false
+      },
+      "duoi": {
+        "nguong": 147.1403,
+        "bien_do": 6.4875,
+        "p5": 144.9156,
+        "p20": 147.1403,
+        "p50": 149.2849,
+        "p80": 153.6278,
+        "p95": 158.7299,
+        "so_rep": 33,
+        "so_clip": 17,
+        "it_du_lieu": false
+      },
+      "than_thang": {
+        "nguong": 155.186,
+        "bien_do": 16.5716,
+        "p5": 140.9588,
+        "p20": 155.186,
+        "p50": 165.2452,
+        "p80": 171.7576,
+        "p95": 175.3122,
+        "so_rep": 30,
+        "so_clip": 16,
+        "it_du_lieu": false
+      },
+      "tong_rep": 33,
+      "so_clip_co_rep": 17,
+      "it_du_lieu": false
+    },
+    "lunge": {
+      "sau": {
+        "nguong": 111.7153,
+        "bien_do": 39.8462,
+        "p5": 53.3834,
+        "p20": 71.869,
+        "p50": 97.0692,
+        "p80": 111.7153,
+        "p95": 116.5946,
+        "so_rep": 56,
+        "so_clip": 26,
+        "it_du_lieu": false
+      },
+      "duoi": {
+        "nguong": 157.458,
+        "bien_do": 10.6961,
+        "p5": 155.6871,
+        "p20": 157.458,
+        "p50": 160.6443,
+        "p80": 168.1542,
+        "p95": 173.7694,
+        "so_rep": 56,
+        "so_clip": 26,
+        "it_du_lieu": false
+      },
+      "tong_rep": 56,
+      "so_clip_co_rep": 26,
+      "it_du_lieu": false
+    },
+    "jumpingjack": {
+      "dang": {
+        "nguong": 2.1845,
+        "bien_do": 0.7715,
+        "p5": 1.956,
+        "p20": 2.1845,
+        "p50": 2.4293,
+        "p80": 2.956,
+        "p95": 3.8897,
+        "so_rep": 112,
+        "so_clip": 45,
+        "it_du_lieu": false
+      },
+      "khep": {
+        "nguong": 0.7544,
+        "bien_do": 0.1608,
+        "p5": 0.3967,
+        "p20": 0.5937,
+        "p50": 0.7042,
+        "p80": 0.7544,
+        "p95": 0.7933,
+        "so_rep": 112,
+        "so_clip": 45,
+        "it_du_lieu": false
+      },
+      "tay_cao": {
+        "nguong": 0.3029,
+        "bien_do": 0.256,
+        "p5": 0.2219,
+        "p20": 0.3029,
+        "p50": 0.441,
+        "p80": 0.5589,
+        "p95": 0.625,
+        "so_rep": 111,
+        "so_clip": 45,
+        "it_du_lieu": false
+      },
+      "tong_rep": 112,
+      "so_clip_co_rep": 45,
+      "it_du_lieu": false
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "tep": "E:\\Đại học\\kì 1 năm 5\\FitCoach_v2\\reports\\results\\E1_chan_doan_pushup.json",
+  "khop": true,
+  "khop_sha256": true,
+  "dung_sai_mae_do": 0.01,
+  "theo_lop": {
+    "squat": {
+      "khop": true,
+      "khop_seq_ids": true,
+      "mae_tham_chieu": 19.930089498021122,
+      "mae_p13": 19.930089498021122,
+      "chenh_lech_do": 0.0
+    },
+    "pushup": {
+      "khop": true,
+      "khop_seq_ids": true,
+      "mae_tham_chieu": 32.793042215080355,
+      "mae_p13": 32.792203657716136,
+      "chenh_lech_do": -0.0008385573642186728
+    },
+    "jumpingjack": {
+      "khop": true,
+      "khop_seq_ids": true,
+      "mae_tham_chieu": 11.923700087975288,
+      "mae_p13": 11.923700087975288,
+      "chenh_lech_do": 0.0
+    }
+  },
+  "local_tru_kaggle": {
+    "squat": -0.005592738556178034,
+    "pushup": -0.04599264779891854,
+    "jumpingjack": -0.04010959725878571
+  }
+}

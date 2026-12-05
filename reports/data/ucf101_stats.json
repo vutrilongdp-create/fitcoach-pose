@@ -1,0 +1,44 @@
+{
+  "ngay_chay": "2026-11-29 20:38:36",
+  "tong_clip": 337,
+  "tong_group": 22,
+  "tong_khung": 44183,
+  "fps_min": 25.0,
+  "fps_max": 29.97,
+  "theo_lop": {
+    "jumpingjack": {
+      "so_clip": 98,
+      "so_group": 21,
+      "fps_min": 29.97,
+      "fps_max": 29.97,
+      "thoi_luong_tb_s": 2.764,
+      "tong_khung": 8118
+    },
+    "lunge": {
+      "so_clip": 84,
+      "so_group": 18,
+      "fps_min": 25.0,
+      "fps_max": 25.0,
+      "thoi_luong_tb_s": 9.36,
+      "tong_khung": 19657
+    },
+    "pushup": {
+      "so_clip": 70,
+      "so_group": 18,
+      "fps_min": 25.0,
+      "fps_max": 25.0,
+      "thoi_luong_tb_s": 3.243,
+      "tong_khung": 5675
+    },
+    "squat": {
+      "so_clip": 85,
+      "so_group": 20,
+      "fps_min": 25.0,
+      "fps_max": 25.0,
+      "thoi_luong_tb_s": 5.051,
+      "tong_khung": 10733
+    }
+  },
+  "manifest": "E:/fitcoach_data/manifests/ucf101.csv",
+  "nguon_copy": "E:/fitcoach_data/raw/ucf101"
+}

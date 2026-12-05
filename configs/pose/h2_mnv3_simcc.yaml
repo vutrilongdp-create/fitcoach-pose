@@ -1,0 +1,35 @@
+# P08 — cấu hình mặc định cho E1 local: H2 (MobileNetV3-Large + SimCC)
+# Train trên COCO crops do D07 chuẩn bị (annotation_json — giải đường dẫn
+# tương đối theo FITCOACH_DATA). Chạy:
+#   python -X utf8 scripts/pose/train.py --config configs/pose/h2_mnv3_simcc.yaml --offline
+ten: "e1_h2_mnv3_simcc"
+
+model:
+  name: "H2"
+  num_joints: 17
+  input_size: [256, 192]
+  pretrained: true
+  split_ratio: 2.0
+  device: "cuda"     # E1 chạy trên GTX 1650; để "cpu" nếu chỉ chạy kiểm tra
+
+du_lieu:
+  # Dùng nguyên hai split D07, đường dẫn tương đối theo data_root().
+  annotation_json: "cache/coco_crops/annotations_train.json"
+  val_json: "cache/coco_crops/annotations_val.json"
+
+train:
+  batch: 32
+  lr: 0.001
+  weight_decay: 0.01
+  # Đo trên GTX 1650: 300 bước ≈ 131 giây → 1 epoch (938 bước + val) ≈ 5,5–6 phút.
+  # Đặt epochs = số epoch chạy kịp trong ~45 phút để lịch cosine thật sự hạ LR về gần 0
+  # ở cuối (đặt 60 mà dừng ở epoch 7 thì LR vẫn còn cao, model chưa "hạ nhiệt").
+  epochs: 7
+  warmup_epochs: 1
+  # Lưới an toàn: máy chậm bất thường thì dừng sau epoch đang chạy (khi đó LR chưa về 0).
+  gio_toi_da: 0.9
+  clip_grad: 1.0
+  amp: true          # chỉ bật khi CUDA; CPU tự tắt
+  workers: 2         # Máy có 12 luồng, mỗi ảnh đã cắt nhỏ nên dùng hai worker đọc ảnh.
+  seed: 42
+  resume: false

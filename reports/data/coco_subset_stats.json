@@ -1,0 +1,18 @@
+{
+  "ngay_chay": "2026-11-19 06:02:33",
+  "n_train_yeu_cau": 30000,
+  "so_nguoi_train": 30000,
+  "so_nguoi_val": 3814,
+  "so_anh_tai_train": 22057,
+  "so_anh_tai_val": 1903,
+  "so_anh_da_tai_lan_nay": 0,
+  "dung_luong_byte": 785991940,
+  "dung_luong_vuot_ngan_sach": false,
+  "thoi_gian_zip_giay": 0.0,
+  "thoi_gian_tai_anh_giay": 0.0,
+  "file_annotations": {
+    "train": "E:\\fitcoach_data\\cache\\coco_crops\\annotations_train.json",
+    "val": "E:\\fitcoach_data\\cache\\coco_crops\\annotations_val.json"
+  },
+  "ghi_chu": "sinh boi scripts/data/fetch_coco_subset.py; dung luong = annotations + crops"
+}

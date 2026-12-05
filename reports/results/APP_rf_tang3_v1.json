@@ -1,0 +1,91 @@
+{
+  "phieu": "APP1_T01",
+  "lenh": "python -X utf8 scripts/app/train_bo_nhan_dang.py ",
+  "file_config": "E:\\Đại học\\kì 1 năm 5\\FitCoach_v2_worktrees\\app1\\configs\\seq\\s1e_tang3_n1_lam_sach.yaml",
+  "git_commit": "7358dcf44d05c04cd05d3e7b9895a3300ce8374e",
+  "python": "3.12.14",
+  "so_luong_cpu": 6,
+  "thoi_gian_chay_giay": 8.839,
+  "thu_vien": {
+    "scikit-learn": "1.9.1",
+    "numpy": "2.5.4",
+    "joblib": "1.6.0"
+  },
+  "config": {
+    "manifests": [
+      "manifests/ucf101.csv",
+      "manifests/qevd_tang3.csv"
+    ],
+    "cache_out_name": "kps_fitcoach_n1",
+    "kind": "coords+angles",
+    "win_s": 2.0,
+    "hop_s": 0.5,
+    "fps_muc_tieu": 25.0,
+    "ty_le_nguoi_toi_thieu": 0.5,
+    "bo_cua_so_dung_yen": {
+      "nguong": 0.02,
+      "nguon": [
+        "qualcomm_fitcoach_qevd"
+      ]
+    }
+  },
+  "du_lieu": {
+    "so_clip_manifest": 555,
+    "so_clip_du": 539,
+    "so_clip_bo_qua": 16,
+    "bo_qua_chi_tiet": {
+      "qualcomm_fitcoach_qevd|khong_tap|it_nguoi": 9,
+      "qualcomm_fitcoach_qevd|pushup|qua_ngan": 1,
+      "ucf101|jumpingjack|qua_ngan": 4,
+      "ucf101|squat|qua_ngan": 2
+    },
+    "so_clip_theo_lop": {
+      "jumpingjack": 127,
+      "khong_tap": 138,
+      "lunge": 90,
+      "pushup": 90,
+      "squat": 94
+    },
+    "so_nhom": 30,
+    "sha256_clip_id": "93cc9a0f912e3dfe502a5bd62f39bae48af319a4e88f736ad77c34ab164440e6",
+    "so_window_truoc_loc": 7193,
+    "so_window_bo_dung_yen": 324,
+    "so_window": 6869,
+    "so_window_theo_lop": {
+      "jumpingjack": 1501,
+      "khong_tap": 1980,
+      "lunge": 1522,
+      "pushup": 888,
+      "squat": 978
+    },
+    "so_window_bo_dung_yen_theo_lop": {
+      "jumpingjack": 65,
+      "khong_tap": 0,
+      "lunge": 13,
+      "pushup": 182,
+      "squat": 64
+    },
+    "so_nan_thay_the": 439142,
+    "W": 50,
+    "F": 43
+  },
+  "mo_hinh": {
+    "loai": "RFBaseline (RandomForestClassifier trên window_stats)",
+    "n_estimators": 100,
+    "random_state": 0,
+    "lop_thu_tu_proba": [
+      "jumpingjack",
+      "khong_tap",
+      "lunge",
+      "pushup",
+      "squat"
+    ],
+    "so_dac_trung_goc": 43,
+    "so_dac_trung_thong_ke": 172
+  },
+  "joblib": {
+    "duong": "E:\\fitcoach_data\\models\\app\\rf_tang3_v1.joblib",
+    "sha256": "4935000d342240aa853fce659d8a7b283743677676bd74dc1debd23914c08305",
+    "kich_thuoc_byte": 6836774
+  }
+}

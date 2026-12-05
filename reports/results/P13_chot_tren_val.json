@@ -1,0 +1,214 @@
+{
+  "quy_tac": "reports/tasks/P13.md — mục Quy trình bước 2–5 (thước đo: trung bình MAE 3 lớp trên val)",
+  "chon_s": {
+    "S": 4000,
+    "nguong": 0.02,
+    "thuoc_do_tot_nhat": 15.00529610339074,
+    "bang": {
+      "1000": {
+        "giai_ma_tot_nhat": "soft_0.25",
+        "thuoc_do": 16.91510371678271
+      },
+      "2000": {
+        "giai_ma_tot_nhat": "soft_0.25",
+        "thuoc_do": 16.25543278057731
+      },
+      "4000": {
+        "giai_ma_tot_nhat": "soft_1.0",
+        "thuoc_do": 15.00529610339074
+      }
+    }
+  },
+  "chon_p": {
+    "p": 0.3,
+    "bang": {
+      "0.3": {
+        "ten": "N3_b4000_p0.3_s0",
+        "giai_ma_tot_nhat": "argmax",
+        "thuoc_do": 14.66337452546872
+      },
+      "0.5": {
+        "ten": "N3_b4000_p0.5_s0",
+        "giai_ma_tot_nhat": "soft_1.0",
+        "thuoc_do": 15.019564295152827
+      }
+    }
+  },
+  "ckpt": {
+    "N0_s0": {
+      "sha256": "af60a3410fdd875da0204cc848db1f75b9cb91571bb37de75b61701736c8c944",
+      "path": "/kaggle/working/p13_models/N0_b4000_p0_s0/last.pth",
+      "giai_ma": [
+        "argmax",
+        "soft_0.25"
+      ]
+    },
+    "N0_s1": {
+      "sha256": "3273f43ff4f689be0448f98332226f893abab6aebda7c7be8ca89eae6f8118a9",
+      "path": "/kaggle/working/p13_models/N0_b4000_p0_s1/last.pth",
+      "giai_ma": [
+        "argmax",
+        "soft_0.25"
+      ]
+    },
+    "N0_s2": {
+      "sha256": "789b7085ad00134c8bf5c6c336264ae77e1c5fac863d72f24f9e01be8884ffe3",
+      "path": "/kaggle/working/p13_models/N0_b4000_p0_s2/last.pth",
+      "giai_ma": [
+        "argmax",
+        "soft_0.25"
+      ]
+    },
+    "N1_s0": {
+      "sha256": "56b9b4d46e7857486d671afc322f6ae4bf8718784f1b631701c85705d62e30bb",
+      "path": "/kaggle/working/p13_models/N1_b4000_p0_s0/last.pth",
+      "giai_ma": [
+        "argmax",
+        "soft_0.25"
+      ]
+    },
+    "N1_s1": {
+      "sha256": "39ebd8d9b66f8b0552a9a2edcdfd650bb7848c6b2220af580ce657438c2f18e5",
+      "path": "/kaggle/working/p13_models/N1_b4000_p0_s1/last.pth",
+      "giai_ma": [
+        "argmax",
+        "soft_0.25"
+      ]
+    },
+    "N1_s2": {
+      "sha256": "fc0ea4810c21a21f673ff88ed0f3d363adacf5bfb0c31495a6e9719209677eb1",
+      "path": "/kaggle/working/p13_models/N1_b4000_p0_s2/last.pth",
+      "giai_ma": [
+        "argmax",
+        "soft_0.25"
+      ]
+    },
+    "N2_s0": {
+      "sha256": "e7bf23342f97be7cb021ace4ab4855b273bd47387ec1a49c654dce203b903ca2",
+      "path": "/kaggle/working/p13_models/N2_b4000_p0.3_s0/last.pth",
+      "giai_ma": [
+        "argmax",
+        "soft_0.25"
+      ]
+    },
+    "N2_s1": {
+      "sha256": "6c9c229babc9e8dfd61315dd9d2c4fa51603dd86e350a010f1be04a12914922c",
+      "path": "/kaggle/working/p13_models/N2_b4000_p0.3_s1/last.pth",
+      "giai_ma": [
+        "argmax",
+        "soft_0.25"
+      ]
+    },
+    "N2_s2": {
+      "sha256": "a73fdc9063720ac4311177cf405a3aaf89a3fdc3f893cb53bdb3d497e5a8d333",
+      "path": "/kaggle/working/p13_models/N2_b4000_p0.3_s2/last.pth",
+      "giai_ma": [
+        "argmax",
+        "soft_0.25"
+      ]
+    },
+    "N3_s0": {
+      "sha256": "af5747d14f8543703e61dd739622a10e7dfc46a2c7afaa1eed06afab11b82784",
+      "path": "/kaggle/working/p13_models/N3_b4000_p0.3_s0/last.pth",
+      "giai_ma": [
+        "argmax",
+        "soft_0.25"
+      ]
+    },
+    "N3_s1": {
+      "sha256": "311df48e90bdd9caf7df19e949c9480f31a340cf926ba59f2355abde14179136",
+      "path": "/kaggle/working/p13_models/N3_b4000_p0.3_s1/last.pth",
+      "giai_ma": [
+        "argmax",
+        "soft_0.25"
+      ]
+    },
+    "N3_s2": {
+      "sha256": "8c448d406b1d073e5fb2c7f3ea6672e700f0c6543022011c7bf0acdd65352750",
+      "path": "/kaggle/working/p13_models/N3_b4000_p0.3_s2/last.pth",
+      "giai_ma": [
+        "argmax",
+        "soft_0.25"
+      ]
+    },
+    "E1": {
+      "sha256": "6717631699b4a7e23f88fb5df27ce15a7e390888166380318690bbb4a4f8bd7c",
+      "path": "/kaggle/input/datasets/longvu274/fit-coach-p13/p13_data/models/pose/e1_h2/best.pth",
+      "giai_ma": [
+        "argmax",
+        "soft_0.5"
+      ]
+    }
+  },
+  "chon_giai_ma": {
+    "N0": {
+      "seeds": [
+        "N0_s0",
+        "N0_s1",
+        "N0_s2"
+      ],
+      "thuoc_do_trung_binh_seed": {
+        "soft_0.25": 20.125607169991515,
+        "argmax": 20.552299781155988,
+        "soft_0.5": 20.287822703457817,
+        "soft_1.0": 21.064451439095762
+      },
+      "giai_ma_chon": "soft_0.25"
+    },
+    "N1": {
+      "seeds": [
+        "N1_s0",
+        "N1_s1",
+        "N1_s2"
+      ],
+      "thuoc_do_trung_binh_seed": {
+        "soft_0.25": 13.5884323282042,
+        "argmax": 13.865011586648256,
+        "soft_0.5": 13.610239747425295,
+        "soft_1.0": 13.762563887632774
+      },
+      "giai_ma_chon": "soft_0.25"
+    },
+    "N2": {
+      "seeds": [
+        "N2_s0",
+        "N2_s1",
+        "N2_s2"
+      ],
+      "thuoc_do_trung_binh_seed": {
+        "soft_0.25": 21.060076973386064,
+        "argmax": 21.311081672358853,
+        "soft_0.5": 21.505627396535274,
+        "soft_1.0": 22.33874292194101
+      },
+      "giai_ma_chon": "soft_0.25"
+    },
+    "N3": {
+      "seeds": [
+        "N3_s0",
+        "N3_s1",
+        "N3_s2"
+      ],
+      "thuoc_do_trung_binh_seed": {
+        "soft_0.25": 14.619943964749694,
+        "argmax": 14.690343032819738,
+        "soft_0.5": 14.763177863236677,
+        "soft_1.0": 14.93757271793349
+      },
+      "giai_ma_chon": "soft_0.25"
+    },
+    "N4": {
+      "giai_ma_chon": "soft_0.5",
+      "thuoc_do": 22.069041213431387,
+      "E1_argmax": 22.804385368633064
+    }
+  },
+  "nguon_val": {
+    "val": "/kaggle/working/fitcoach/reports/results/P13_val_day_du.json",
+    "val_p": "/kaggle/working/fitcoach/reports/results/P13_val_chon_p.json",
+    "val_s": [
+      "/kaggle/working/fitcoach/reports/results/P13_val_buoc1.json",
+      "/kaggle/working/fitcoach/reports/results/P13_val_buoc1b.json"
+    ]
+  }
+}

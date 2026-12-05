@@ -1,0 +1,33 @@
+{
+  "tong": {
+    "so_khung": 3766,
+    "ty_le_dung": 0.6141795007966012,
+    "iou_trung_binh": 0.5084558772897537,
+    "ty_le_khong_thay": 0.08815719596388741
+  },
+  "theo_lop": {
+    "jumpingjack": {
+      "so_khung": 366,
+      "ty_le_dung": 0.8224043715846995,
+      "iou_trung_binh": 0.6831667849213862,
+      "ty_le_khong_thay": 0.040983606557377046
+    },
+    "pushup": {
+      "so_khung": 1091,
+      "ty_le_dung": 0.4078826764436297,
+      "iou_trung_binh": 0.3502134101157607,
+      "ty_le_khong_thay": 0.21081576535288726
+    },
+    "squat": {
+      "so_khung": 2309,
+      "ty_le_dung": 0.678648765699437,
+      "iou_trung_binh": 0.555531814705799,
+      "ty_le_khong_thay": 0.037678648765699436
+    }
+  },
+  "ckpt": "E:\\fitcoach_data\\models\\detector\\run1\\best.pth",
+  "moi_n_khung": 5,
+  "so_chuoi": 280,
+  "nguong_app": 0.3,
+  "iou_dung": 0.5
+}

@@ -1,0 +1,35 @@
+# Môi trường
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Dữ liệu, model, kết quả nặng — để ở FITCOACH_DATA (mặc định E:/fitcoach_data), không đưa lên git
+/data/
+/runs/
+*.mp4
+*.avi
+*.mov
+*.zip
+*.tar
+*.tar.gz
+*.rar
+*.pth
+*.pt
+*.ckpt
+*.onnx
+*.npz
+*.npy
+*.task
+
+# Điều phối tự động (trạng thái, log) và bản giao việc trong worktree
+.orch/
+.task/
+
+# Bí mật — không bao giờ commit
+kaggle.json
+.env
+
+# Hàng đợi phiếu giao việc cho các phiên GLM (Z Code automation đọc)
+queue/

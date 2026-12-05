@@ -1,0 +1,4984 @@
+{
+  "tap": "val",
+  "bien_the": "goc",
+  "manifest": "/kaggle/input/datasets/longvu274/fit-coach-p13/p13_data/manifests/penn_action.csv",
+  "penn_val_split": "/kaggle/working/fitcoach/reports/results/P13_penn_val_split.json",
+  "seq_ids_theo_lop": {
+    "squat": [
+      "1670",
+      "1686",
+      "1694",
+      "1707",
+      "1710",
+      "1737",
+      "1741",
+      "1749",
+      "1772",
+      "1803",
+      "1804",
+      "1817",
+      "1824",
+      "1840",
+      "1847",
+      "1854",
+      "1879"
+    ],
+    "pushup": [
+      "1371",
+      "1373",
+      "1397",
+      "1447",
+      "1456",
+      "1470",
+      "1474",
+      "1475",
+      "1477",
+      "1483",
+      "1485",
+      "1498",
+      "1499",
+      "1534",
+      "1535",
+      "1536"
+    ],
+    "jumpingjack": [
+      "1041",
+      "1051",
+      "1064",
+      "1066",
+      "1102",
+      "1108",
+      "1139",
+      "1143"
+    ]
+  },
+  "max_seq_moi_lop": null,
+  "thiet_bi": "cuda",
+  "so_luong_cpu_torch": 2,
+  "so_luong_cpu_opencv": 4,
+  "ckpt": {
+    "E1": {
+      "path": "/kaggle/input/datasets/longvu274/fit-coach-p13/p13_data/models/pose/e1_h2/best.pth",
+      "sha256": "6717631699b4a7e23f88fb5df27ce15a7e390888166380318690bbb4a4f8bd7c",
+      "giai_ma": [
+        "argmax",
+        "soft_0.25",
+        "soft_0.5",
+        "soft_1.0"
+      ]
+    },
+    "N3_b4000_p0.3_s0": {
+      "path": "/kaggle/working/p13_models/N3_b4000_p0.3_s0/last.pth",
+      "sha256": "af5747d14f8543703e61dd739622a10e7dfc46a2c7afaa1eed06afab11b82784",
+      "giai_ma": [
+        "argmax",
+        "soft_0.25",
+        "soft_0.5",
+        "soft_1.0"
+      ]
+    },
+    "N3_b4000_p0.5_s0": {
+      "path": "/kaggle/working/p13_models/N3_b4000_p0.5_s0/last.pth",
+      "sha256": "2b053c89aa08d069699a72f44bb13708ebdf91bc47235fe19ec7275c135273de",
+      "giai_ma": [
+        "argmax",
+        "soft_0.25",
+        "soft_0.5",
+        "soft_1.0"
+      ]
+    }
+  },
+  "ket_qua": {
+    "E1": {
+      "argmax": {
+        "squat": {
+          "so_khung": 1415,
+          "mae_goc_hinh_hoc_mean": 19.986799067148333,
+          "mae_goc_hinh_hoc_per_angle": {
+            "l_knee": 13.901554560497631,
+            "r_knee": 15.602152441528624,
+            "l_hip": 11.17002497818658,
+            "r_hip": 12.06398593711846,
+            "l_elbow": 25.738996947252865,
+            "r_elbow": 32.1199700486914,
+            "l_shoulder": 22.148255814475764,
+            "r_shoulder": 27.149451809435334
+          },
+          "pck_lr_bat_bien": 0.9477406002069679,
+          "pck_mean": 0.5307864780958952,
+          "mae_goc_hinh_hoc_nhom": {
+            "knee": 14.751853501013127,
+            "hip": 11.617005457652521,
+            "elbow": 28.929483497972132,
+            "shoulder": 24.648853811955547
+          },
+          "so_khung_mat_nguoi": 0,
+          "G1 hướng người": {
+            "[0,30)": {
+              "so_khung": 1010,
+              "mae_goc_hinh_hoc_mean": 19.57603782586626,
+              "mae_goc_hinh_hoc_per_angle": {
+                "l_knee": 13.30309786221028,
+                "r_knee": 13.683067110995552,
+                "l_hip": 10.793248010765637,
+                "r_hip": 11.858365469765902,
+                "l_elbow": 25.60145828723665,
+                "r_elbow": 32.102907368491124,
+                "l_shoulder": 22.723983062573875,
+                "r_shoulder": 26.542175434891057
+              },
+              "pck_lr_bat_bien": 0.9638961605584643,
+              "pck_mean": 0.5058900523560209,
+              "mae_goc_hinh_hoc_nhom": {
+                "knee": 13.493082486602916,
+                "hip": 11.325806740265769,
+                "elbow": 28.852182827863885,
+                "shoulder": 24.633079248732464
+              },
+              "so_khung_mat_nguoi": 0
+            },
+            "[30,60)": {
+              "so_khung": 73,
+              "mae_goc_hinh_hoc_mean": 19.81170055653869,
+              "mae_goc_hinh_hoc_per_angle": {
+                "l_knee": 13.99624469518739,
+                "r_knee": 8.763541980186684,
+                "l_hip": 16.184056929249877,
+                "r_hip": 18.663423794053053,
+                "l_elbow": null,
+                "r_elbow": 19.621784871998955,
+                "l_shoulder": 14.957309598034655,
+                "r_shoulder": 46.49554202706021
+              },
+              "pck_lr_bat_bien": 0.9401913875598086,
+              "pck_mean": 0.8732057416267942,
+              "mae_goc_hinh_hoc_nhom": {
+                "knee": 11.379893337687037,
+                "hip": 17.423740361651465,
+                "elbow": 19.621784871998955,
+                "shoulder": 30.726425812547433
+              },
+              "so_khung_mat_nguoi": 0
+            },
+            "[60,90]": {
+              "so_khung": 0,
+              "mae_goc_hinh_hoc_mean": null
+            }
+          },
+          "lệch có hướng": {
+            "l_knee": {
+              "so_cap": 824,
+              "trung_binh": 0.7608246645813522,
+              "do_lech_chuan": 20.58803103768393
+            },
+            "r_knee": {
+              "so_cap": 838,
+              "trung_binh": 8.081647216074087,
+              "do_lech_chuan": 20.481339115985076
+            },
+            "l_hip": {
+              "so_cap": 744,
+              "trung_binh": -2.542907900171012,
+              "do_lech_chuan": 14.501589041087945
+            },
+            "r_hip": {
+              "so_cap": 695,
+              "trung_binh": -2.1333179046811015,
+              "do_lech_chuan": 17.62523660771505
+            },
+            "l_elbow": {
+              "so_cap": 487,
+              "trung_binh": -13.57417105421195,
+              "do_lech_chuan": 30.216951661040174
+            },
+            "r_elbow": {
+              "so_cap": 512,
+              "trung_binh": 5.826704219030592,
+              "do_lech_chuan": 44.96771098707038
+            },
+            "l_shoulder": {
+              "so_cap": 688,
+              "trung_binh": -13.830631402738295,
+              "do_lech_chuan": 26.60341082877797
+            },
+            "r_shoulder": {
+              "so_cap": 690,
+              "trung_binh": -15.510198177525186,
+              "do_lech_chuan": 32.781897530824544
+            }
+          },
+          "G6 chi co ngắn": {
+            "<0,05": {
+              "so_cap": 2,
+              "mae": 15.566349673682499
+            },
+            "0,05–0,10": {
+              "so_cap": 528,
+              "mae": 30.839157653465186
+            },
+            "0,10–0,20": {
+              "so_cap": 2550,
+              "mae": 20.100498969035044
+            },
+            "≥0,20": {
+              "so_cap": 2398,
+              "mae": 15.264975450214632
+            }
+          }
+        },
+        "pushup": {
+          "so_khung": 752,
+          "mae_goc_hinh_hoc_mean": 37.665301550143866,
+          "mae_goc_hinh_hoc_per_angle": {
+            "l_knee": 28.836751350437424,
+            "r_knee": 33.6523226213661,
+            "l_hip": 30.303775688074886,
+            "r_hip": 45.99365470632334,
+            "l_elbow": 45.93680082901288,
+            "r_elbow": 34.99592390096016,
+            "l_shoulder": 43.074124041778994,
+            "r_shoulder": 38.52905926319718
+          },
+          "pck_lr_bat_bien": 0.7885572139303483,
+          "pck_mean": 0.6611940298507463,
+          "mae_goc_hinh_hoc_nhom": {
+            "knee": 31.244536985901764,
+            "hip": 38.14871519719911,
+            "elbow": 40.46636236498652,
+            "shoulder": 40.801591652488085
+          },
+          "so_khung_mat_nguoi": 0,
+          "G1 hướng người": {
+            "[0,30)": {
+              "so_khung": 99,
+              "mae_goc_hinh_hoc_mean": 60.58362321139279,
+              "mae_goc_hinh_hoc_per_angle": {
+                "l_knee": 46.902812939103654,
+                "r_knee": 85.14399677851394,
+                "l_hip": 75.76758255297605,
+                "r_hip": 112.59561632824763,
+                "l_elbow": 49.483308387255256,
+                "r_elbow": 33.971182779792244,
+                "l_shoulder": 45.07880972150002,
+                "r_shoulder": 35.725676203753515
+              },
+              "pck_lr_bat_bien": 0.4386973180076628,
+              "pck_mean": 0.2988505747126437,
+              "mae_goc_hinh_hoc_nhom": {
+                "knee": 66.02340485880879,
+                "hip": 94.18159944061185,
+                "elbow": 41.727245583523754,
+                "shoulder": 40.40224296262677
+              },
+              "so_khung_mat_nguoi": 0
+            },
+            "[30,60)": {
+              "so_khung": 12,
+              "mae_goc_hinh_hoc_mean": 65.79138862025903,
+              "mae_goc_hinh_hoc_per_angle": {
+                "l_knee": 119.50052642658858,
+                "r_knee": null,
+                "l_hip": 55.21317888806667,
+                "r_hip": null,
+                "l_elbow": 34.180845799858105,
+                "r_elbow": 67.61186650600239,
+                "l_shoulder": 16.33060884256246,
+                "r_shoulder": 101.91130525847598
+              },
+              "pck_lr_bat_bien": 0.594059405940594,
+              "pck_mean": 0.594059405940594,
+              "mae_goc_hinh_hoc_nhom": {
+                "knee": 119.50052642658858,
+                "hip": 55.21317888806667,
+                "elbow": 50.896356152930245,
+                "shoulder": 59.120957050519216
+              },
+              "so_khung_mat_nguoi": 0
+            },
+            "[60,90]": {
+              "so_khung": 515,
+              "mae_goc_hinh_hoc_mean": 32.385291545168684,
+              "mae_goc_hinh_hoc_per_angle": {
+                "l_knee": 25.39845992252362,
+                "r_knee": 16.677045426701984,
+                "l_hip": 22.956448512646997,
+                "r_hip": 23.91565637861363,
+                "l_elbow": 51.388606509328056,
+                "r_elbow": 37.41790416408031,
+                "l_shoulder": 43.045254103579346,
+                "r_shoulder": 38.28295734387548
+              },
+              "pck_lr_bat_bien": 0.891566265060241,
+              "pck_mean": 0.8453815261044176,
+              "mae_goc_hinh_hoc_nhom": {
+                "knee": 21.037752674612804,
+                "hip": 23.436052445630313,
+                "elbow": 44.403255336704184,
+                "shoulder": 40.66410572372742
+              },
+              "so_khung_mat_nguoi": 0
+            }
+          },
+          "lệch có hướng": {
+            "l_knee": {
+              "so_cap": 430,
+              "trung_binh": -24.0180843195045,
+              "do_lech_chuan": 42.21500157300251
+            },
+            "r_knee": {
+              "so_cap": 242,
+              "trung_binh": -28.158913765000783,
+              "do_lech_chuan": 50.94960794155594
+            },
+            "l_hip": {
+              "so_cap": 462,
+              "trung_binh": -21.034660793521248,
+              "do_lech_chuan": 42.198452652013096
+            },
+            "r_hip": {
+              "so_cap": 241,
+              "trung_binh": -37.25526030580061,
+              "do_lech_chuan": 57.66820290864463
+            },
+            "l_elbow": {
+              "so_cap": 598,
+              "trung_binh": -17.897973524626906,
+              "do_lech_chuan": 57.218544896443824
+            },
+            "r_elbow": {
+              "so_cap": 370,
+              "trung_binh": -2.742388003831414,
+              "do_lech_chuan": 49.39254901789383
+            },
+            "l_shoulder": {
+              "so_cap": 496,
+              "trung_binh": 22.676771057366306,
+              "do_lech_chuan": 52.55972688383732
+            },
+            "r_shoulder": {
+              "so_cap": 264,
+              "trung_binh": 0.16697490714740365,
+              "do_lech_chuan": 54.60555076558562
+            }
+          },
+          "G6 chi co ngắn": {
+            "<0,05": {
+              "so_cap": 3,
+              "mae": 25.537018738676867
+            },
+            "0,05–0,10": {
+              "so_cap": 348,
+              "mae": 53.87863307038286
+            },
+            "0,10–0,20": {
+              "so_cap": 1604,
+              "mae": 41.82102183001166
+            },
+            "≥0,20": {
+              "so_cap": 1148,
+              "mae": 27.592614840101596
+            }
+          }
+        },
+        "jumpingjack": {
+          "so_khung": 241,
+          "mae_goc_hinh_hoc_mean": 10.761055488606996,
+          "mae_goc_hinh_hoc_per_angle": {
+            "l_knee": 8.382225734105194,
+            "r_knee": 8.186919045912768,
+            "l_hip": 5.328439604029527,
+            "r_hip": 5.03267133216638,
+            "l_elbow": 19.23126156299727,
+            "r_elbow": 22.467286551738717,
+            "l_shoulder": 8.277644775688476,
+            "r_shoulder": 9.181995302217626
+          },
+          "pck_lr_bat_bien": 0.997134670487106,
+          "pck_mean": 0.5358166189111748,
+          "mae_goc_hinh_hoc_nhom": {
+            "knee": 8.284572390008982,
+            "hip": 5.180555468097953,
+            "elbow": 20.849274057367992,
+            "shoulder": 8.72982003895305
+          },
+          "so_khung_mat_nguoi": 0,
+          "G1 hướng người": {
+            "[0,30)": {
+              "so_khung": 241,
+              "mae_goc_hinh_hoc_mean": 10.761055488606996,
+              "mae_goc_hinh_hoc_per_angle": {
+                "l_knee": 8.382225734105194,
+                "r_knee": 8.186919045912768,
+                "l_hip": 5.328439604029527,
+                "r_hip": 5.03267133216638,
+                "l_elbow": 19.23126156299727,
+                "r_elbow": 22.467286551738717,
+                "l_shoulder": 8.277644775688476,
+                "r_shoulder": 9.181995302217626
+              },
+              "pck_lr_bat_bien": 0.997134670487106,
+              "pck_mean": 0.5358166189111748,
+              "mae_goc_hinh_hoc_nhom": {
+                "knee": 8.284572390008982,
+                "hip": 5.180555468097953,
+                "elbow": 20.849274057367992,
+                "shoulder": 8.72982003895305
+              },
+              "so_khung_mat_nguoi": 0
+            },
+            "[30,60)": {
+              "so_khung": 0,
+              "mae_goc_hinh_hoc_mean": null
+            },
+            "[60,90]": {
+              "so_khung": 0,
+              "mae_goc_hinh_hoc_mean": null
+            }
+          },
+          "lệch có hướng": {
+            "l_knee": {
+              "so_cap": 213,
+              "trung_binh": -2.210637019374618,
+              "do_lech_chuan": 18.037644319963206
+            },
+            "r_knee": {
+              "so_cap": 208,
+              "trung_binh": -3.9172249621994926,
+              "do_lech_chuan": 20.354543957188213
+            },
+            "l_hip": {
+              "so_cap": 241,
+              "trung_binh": -2.3711227673957915,
+              "do_lech_chuan": 6.411205191163946
+            },
+            "r_hip": {
+              "so_cap": 241,
+              "trung_binh": -1.761429854689576,
+              "do_lech_chuan": 6.5437626745456745
+            },
+            "l_elbow": {
+              "so_cap": 225,
+              "trung_binh": -7.992876504977535,
+              "do_lech_chuan": 33.594418009223354
+            },
+            "r_elbow": {
+              "so_cap": 222,
+              "trung_binh": -10.408909472649889,
+              "do_lech_chuan": 39.60308530917711
+            },
+            "l_shoulder": {
+              "so_cap": 235,
+              "trung_binh": 1.721815237731503,
+              "do_lech_chuan": 10.779015539544902
+            },
+            "r_shoulder": {
+              "so_cap": 231,
+              "trung_binh": 5.57247278403159,
+              "do_lech_chuan": 11.264410662340328
+            }
+          },
+          "G6 chi co ngắn": {
+            "<0,05": {
+              "so_cap": 4,
+              "mae": 79.6711416343809
+            },
+            "0,05–0,10": {
+              "so_cap": 113,
+              "mae": 27.00593638612756
+            },
+            "0,10–0,20": {
+              "so_cap": 1244,
+              "mae": 11.015843371568723
+            },
+            "≥0,20": {
+              "so_cap": 455,
+              "mae": 5.038055712957118
+            }
+          }
+        }
+      },
+      "soft_0.25": {
+        "squat": {
+          "so_khung": 1415,
+          "mae_goc_hinh_hoc_mean": 19.666620097152087,
+          "mae_goc_hinh_hoc_per_angle": {
+            "l_knee": 13.97835461254993,
+            "r_knee": 15.450797463793473,
+            "l_hip": 10.611294587106539,
+            "r_hip": 11.797110955475391,
+            "l_elbow": 24.47601746024748,
+            "r_elbow": 30.523658140173172,
+            "l_shoulder": 22.198522094450034,
+            "r_shoulder": 28.297205463420692
+          },
+          "pck_lr_bat_bien": 0.9536909279061745,
+          "pck_mean": 0.539755087961366,
+          "mae_goc_hinh_hoc_nhom": {
+            "knee": 14.714576038171701,
+            "hip": 11.204202771290966,
+            "elbow": 27.499837800210326,
+            "shoulder": 25.24786377893536
+          },
+          "so_khung_mat_nguoi": 0,
+          "G1 hướng người": {
+            "[0,30)": {
+              "so_khung": 1010,
+              "mae_goc_hinh_hoc_mean": 19.179119686976826,
+              "mae_goc_hinh_hoc_per_angle": {
+                "l_knee": 13.127860695334444,
+                "r_knee": 13.517653270533483,
+                "l_hip": 10.14561137009126,
+                "r_hip": 11.682626997744729,
+                "l_elbow": 24.24407695742085,
+                "r_elbow": 30.4421172850361,
+                "l_shoulder": 22.90624242046921,
+                "r_shoulder": 27.366768499184527
+              },
+              "pck_lr_bat_bien": 0.9693499127399651,
+              "pck_mean": 0.5163612565445026,
+              "mae_goc_hinh_hoc_nhom": {
+                "knee": 13.322756982933964,
+                "hip": 10.914119183917993,
+                "elbow": 27.343097121228475,
+                "shoulder": 25.136505459826868
+              },
+              "so_khung_mat_nguoi": 0
+            },
+            "[30,60)": {
+              "so_khung": 73,
+              "mae_goc_hinh_hoc_mean": 20.130037849761948,
+              "mae_goc_hinh_hoc_per_angle": {
+                "l_knee": 14.037498636616183,
+                "r_knee": 7.9556848073937845,
+                "l_hip": 17.27341571216186,
+                "r_hip": 14.969270617595834,
+                "l_elbow": null,
+                "r_elbow": 20.062874774240072,
+                "l_shoulder": 12.688530213567383,
+                "r_shoulder": 53.922990186758504
+              },
+              "pck_lr_bat_bien": 0.9401913875598086,
+              "pck_mean": 0.8827751196172249,
+              "mae_goc_hinh_hoc_nhom": {
+                "knee": 10.996591722004984,
+                "hip": 16.121343164878848,
+                "elbow": 20.062874774240072,
+                "shoulder": 33.30576020016294
+              },
+              "so_khung_mat_nguoi": 0
+            },
+            "[60,90]": {
+              "so_khung": 0,
+              "mae_goc_hinh_hoc_mean": null
+            }
+          },
+          "lệch có hướng": {
+            "l_knee": {
+              "so_cap": 838,
+              "trung_binh": 1.744876334442841,
+              "do_lech_chuan": 20.792094017169674
+            },
+            "r_knee": {
+              "so_cap": 824,
+              "trung_binh": 9.108964428794371,
+              "do_lech_chuan": 18.947880017248664
+            },
+            "l_hip": {
+              "so_cap": 750,
+              "trung_binh": -2.075911198146592,
+              "do_lech_chuan": 13.91225823101424
+            },
+            "r_hip": {
+              "so_cap": 689,
+              "trung_binh": -2.0080469615511567,
+              "do_lech_chuan": 16.190084025579356
+            },
+            "l_elbow": {
+              "so_cap": 486,
+              "trung_binh": -14.419964374138619,
+              "do_lech_chuan": 27.889636809604614
+            },
+            "r_elbow": {
+              "so_cap": 513,
+              "trung_binh": 5.430657735392755,
+              "do_lech_chuan": 42.24705412347611
+            },
+            "l_shoulder": {
+              "so_cap": 693,
+              "trung_binh": -13.994766860463246,
+              "do_lech_chuan": 26.56881210336478
+            },
+            "r_shoulder": {
+              "so_cap": 685,
+              "trung_binh": -17.63295230188018,
+              "do_lech_chuan": 33.54657566275897
+            }
+          },
+          "G6 chi co ngắn": {
+            "<0,05": {
+              "so_cap": 2,
+              "mae": 15.540732478748225
+            },
+            "0,05–0,10": {
+              "so_cap": 528,
+              "mae": 30.126548175040416
+            },
+            "0,10–0,20": {
+              "so_cap": 2550,
+              "mae": 19.691325521934925
+            },
+            "≥0,20": {
+              "so_cap": 2398,
+              "mae": 15.305405482614
+            }
+          }
+        },
+        "pushup": {
+          "so_khung": 752,
+          "mae_goc_hinh_hoc_mean": 36.899330325931146,
+          "mae_goc_hinh_hoc_per_angle": {
+            "l_knee": 24.09856081292465,
+            "r_knee": 30.358202646247175,
+            "l_hip": 30.01694188903707,
+            "r_hip": 45.4509456024057,
+            "l_elbow": 43.97701340972709,
+            "r_elbow": 39.81281307325904,
+            "l_shoulder": 38.09852044273909,
+            "r_shoulder": 43.38164473110934
+          },
+          "pck_lr_bat_bien": 0.7855721393034826,
+          "pck_mean": 0.6537313432835821,
+          "mae_goc_hinh_hoc_nhom": {
+            "knee": 27.228381729585912,
+            "hip": 37.73394374572139,
+            "elbow": 41.89491324149307,
+            "shoulder": 40.74008258692422
+          },
+          "so_khung_mat_nguoi": 0,
+          "G1 hướng người": {
+            "[0,30)": {
+              "so_khung": 99,
+              "mae_goc_hinh_hoc_mean": 60.41113525901402,
+              "mae_goc_hinh_hoc_per_angle": {
+                "l_knee": 30.9739742255486,
+                "r_knee": 81.18013852338431,
+                "l_hip": 81.64088274127387,
+                "r_hip": 120.66017759559048,
+                "l_elbow": 46.64625037873185,
+                "r_elbow": 39.35681507004001,
+                "l_shoulder": 39.1439633216759,
+                "r_shoulder": 43.686880215867134
+              },
+              "pck_lr_bat_bien": 0.41762452107279696,
+              "pck_mean": 0.27586206896551724,
+              "mae_goc_hinh_hoc_nhom": {
+                "knee": 56.07705637446646,
+                "hip": 101.15053016843217,
+                "elbow": 43.001532724385925,
+                "shoulder": 41.415421768771516
+              },
+              "so_khung_mat_nguoi": 0
+            },
+            "[30,60)": {
+              "so_khung": 12,
+              "mae_goc_hinh_hoc_mean": 60.534315173378275,
+              "mae_goc_hinh_hoc_per_angle": {
+                "l_knee": 119.75452570309855,
+                "r_knee": null,
+                "l_hip": 46.7616161959405,
+                "r_hip": null,
+                "l_elbow": 38.63479060084424,
+                "r_elbow": 36.42948458945103,
+                "l_shoulder": 13.973385021424649,
+                "r_shoulder": 107.65208892951068
+              },
+              "pck_lr_bat_bien": 0.6039603960396039,
+              "pck_mean": 0.6039603960396039,
+              "mae_goc_hinh_hoc_nhom": {
+                "knee": 119.75452570309855,
+                "hip": 46.7616161959405,
+                "elbow": 37.53213759514763,
+                "shoulder": 60.812736975467665
+              },
+              "so_khung_mat_nguoi": 0
+            },
+            "[60,90]": {
+              "so_khung": 515,
+              "mae_goc_hinh_hoc_mean": 31.04348199551309,
+              "mae_goc_hinh_hoc_per_angle": {
+                "l_knee": 22.435098734308163,
+                "r_knee": 14.051699156256646,
+                "l_hip": 21.774251706261342,
+                "r_hip": 21.189903023958987,
+                "l_elbow": 46.972840478878446,
+                "r_elbow": 42.405257466589916,
+                "l_shoulder": 38.26789117572992,
+                "r_shoulder": 41.250914222121295
+              },
+              "pck_lr_bat_bien": 0.8985943775100401,
+              "pck_mean": 0.8458835341365462,
+              "mae_goc_hinh_hoc_nhom": {
+                "knee": 18.243398945282404,
+                "hip": 21.482077365110165,
+                "elbow": 44.689048972734184,
+                "shoulder": 39.75940269892561
+              },
+              "so_khung_mat_nguoi": 0
+            }
+          },
+          "lệch có hướng": {
+            "l_knee": {
+              "so_cap": 425,
+              "trung_binh": -18.209782933086707,
+              "do_lech_chuan": 38.22984307254279
+            },
+            "r_knee": {
+              "so_cap": 247,
+              "trung_binh": -25.546517923802142,
+              "do_lech_chuan": 43.73877640692363
+            },
+            "l_hip": {
+              "so_cap": 457,
+              "trung_binh": -19.65998292849761,
+              "do_lech_chuan": 41.880737353058436
+            },
+            "r_hip": {
+              "so_cap": 246,
+              "trung_binh": -38.32181532175304,
+              "do_lech_chuan": 59.462011002439276
+            },
+            "l_elbow": {
+              "so_cap": 609,
+              "trung_binh": -18.182054634476277,
+              "do_lech_chuan": 55.361551477465916
+            },
+            "r_elbow": {
+              "so_cap": 378,
+              "trung_binh": 5.988291236153579,
+              "do_lech_chuan": 55.071424258083226
+            },
+            "l_shoulder": {
+              "so_cap": 492,
+              "trung_binh": 19.015367891168523,
+              "do_lech_chuan": 47.793845700537545
+            },
+            "r_shoulder": {
+              "so_cap": 269,
+              "trung_binh": -4.068470293124282,
+              "do_lech_chuan": 59.78496265219798
+            }
+          },
+          "G6 chi co ngắn": {
+            "<0,05": {
+              "so_cap": 3,
+              "mae": 21.769268281201164
+            },
+            "0,05–0,10": {
+              "so_cap": 350,
+              "mae": 50.994672572619415
+            },
+            "0,10–0,20": {
+              "so_cap": 1619,
+              "mae": 40.321217697285945
+            },
+            "≥0,20": {
+              "so_cap": 1151,
+              "mae": 27.5333829731913
+            }
+          }
+        },
+        "jumpingjack": {
+          "so_khung": 241,
+          "mae_goc_hinh_hoc_mean": 9.711708528989668,
+          "mae_goc_hinh_hoc_per_angle": {
+            "l_knee": 6.817541900833539,
+            "r_knee": 6.1200263661589425,
+            "l_hip": 5.268756705152036,
+            "r_hip": 4.8607638017169,
+            "l_elbow": 17.78215533196389,
+            "r_elbow": 20.110901893515965,
+            "l_shoulder": 8.082657566083912,
+            "r_shoulder": 8.650864666492167
+          },
+          "pck_lr_bat_bien": 0.9978510028653295,
+          "pck_mean": 0.5386819484240688,
+          "mae_goc_hinh_hoc_nhom": {
+            "knee": 6.468784133496241,
+            "hip": 5.064760253434468,
+            "elbow": 18.946528612739925,
+            "shoulder": 8.366761116288039
+          },
+          "so_khung_mat_nguoi": 0,
+          "G1 hướng người": {
+            "[0,30)": {
+              "so_khung": 241,
+              "mae_goc_hinh_hoc_mean": 9.711708528989668,
+              "mae_goc_hinh_hoc_per_angle": {
+                "l_knee": 6.817541900833539,
+                "r_knee": 6.1200263661589425,
+                "l_hip": 5.268756705152036,
+                "r_hip": 4.8607638017169,
+                "l_elbow": 17.78215533196389,
+                "r_elbow": 20.110901893515965,
+                "l_shoulder": 8.082657566083912,
+                "r_shoulder": 8.650864666492167
+              },
+              "pck_lr_bat_bien": 0.9978510028653295,
+              "pck_mean": 0.5386819484240688,
+              "mae_goc_hinh_hoc_nhom": {
+                "knee": 6.468784133496241,
+                "hip": 5.064760253434468,
+                "elbow": 18.946528612739925,
+                "shoulder": 8.366761116288039
+              },
+              "so_khung_mat_nguoi": 0
+            },
+            "[30,60)": {
+              "so_khung": 0,
+              "mae_goc_hinh_hoc_mean": null
+            },
+            "[60,90]": {
+              "so_khung": 0,
+              "mae_goc_hinh_hoc_mean": null
+            }
+          },
+          "lệch có hướng": {
+            "l_knee": {
+              "so_cap": 213,
+              "trung_binh": -0.7861049464222826,
+              "do_lech_chuan": 11.157482582812506
+            },
+            "r_knee": {
+              "so_cap": 209,
+              "trung_binh": -1.683984199163171,
+              "do_lech_chuan": 11.466310917025883
+            },
+            "l_hip": {
+              "so_cap": 241,
+              "trung_binh": -2.341029049300378,
+              "do_lech_chuan": 6.067119185840793
+            },
+            "r_hip": {
+              "so_cap": 241,
+              "trung_binh": -1.612921369456635,
+              "do_lech_chuan": 6.219692774708043
+            },
+            "l_elbow": {
+              "so_cap": 225,
+              "trung_binh": -7.2564497773340815,
+              "do_lech_chuan": 32.23082449720666
+            },
+            "r_elbow": {
+              "so_cap": 222,
+              "trung_binh": -9.056674431349123,
+              "do_lech_chuan": 34.7985097954533
+            },
+            "l_shoulder": {
+              "so_cap": 235,
+              "trung_binh": 1.9810748293279548,
+              "do_lech_chuan": 10.077783249312175
+            },
+            "r_shoulder": {
+              "so_cap": 231,
+              "trung_binh": 5.332668838112084,
+              "do_lech_chuan": 10.327582326631072
+            }
+          },
+          "G6 chi co ngắn": {
+            "<0,05": {
+              "so_cap": 4,
+              "mae": 81.31538923525261
+            },
+            "0,05–0,10": {
+              "so_cap": 113,
+              "mae": 25.680875462546698
+            },
+            "0,10–0,20": {
+              "so_cap": 1245,
+              "mae": 9.687147587237595
+            },
+            "≥0,20": {
+              "so_cap": 455,
+              "mae": 4.940915567653656
+            }
+          }
+        }
+      },
+      "soft_0.5": {
+        "squat": {
+          "so_khung": 1415,
+          "mae_goc_hinh_hoc_mean": 19.855599535605034,
+          "mae_goc_hinh_hoc_per_angle": {
+            "l_knee": 13.798816825709471,
+            "r_knee": 16.045688374002946,
+            "l_hip": 10.4776404442516,
+            "r_hip": 12.494594076644136,
+            "l_elbow": 23.54222331539354,
+            "r_elbow": 31.553714398716473,
+            "l_shoulder": 22.274322380255676,
+            "r_shoulder": 28.657796469866433
+          },
+          "pck_lr_bat_bien": 0.9558468437392205,
+          "pck_mean": 0.543377026560883,
+          "mae_goc_hinh_hoc_nhom": {
+            "knee": 14.922252599856208,
+            "hip": 11.486117260447868,
+            "elbow": 27.547968857055004,
+            "shoulder": 25.466059425061054
+          },
+          "so_khung_mat_nguoi": 0,
+          "G1 hướng người": {
+            "[0,30)": {
+              "so_khung": 1010,
+              "mae_goc_hinh_hoc_mean": 19.302382927901252,
+              "mae_goc_hinh_hoc_per_angle": {
+                "l_knee": 12.743795104971595,
+                "r_knee": 13.894596728768038,
+                "l_hip": 10.1306800227249,
+                "r_hip": 12.36146141214658,
+                "l_elbow": 23.322622292266086,
+                "r_elbow": 31.493787013004553,
+                "l_shoulder": 22.82388193089071,
+                "r_shoulder": 27.648238918437556
+              },
+              "pck_lr_bat_bien": 0.9732766143106457,
+              "pck_mean": 0.5226876090750436,
+              "mae_goc_hinh_hoc_nhom": {
+                "knee": 13.319195916869816,
+                "hip": 11.246070717435739,
+                "elbow": 27.40820465263532,
+                "shoulder": 25.23606042466413
+              },
+              "so_khung_mat_nguoi": 0
+            },
+            "[30,60)": {
+              "so_khung": 73,
+              "mae_goc_hinh_hoc_mean": 20.13501033557919,
+              "mae_goc_hinh_hoc_per_angle": {
+                "l_knee": 12.67194356343159,
+                "r_knee": 9.118896111761073,
+                "l_hip": 15.66759008292182,
+                "r_hip": 15.945392740420761,
+                "l_elbow": null,
+                "r_elbow": 18.29145815161187,
+                "l_shoulder": 14.545410402175824,
+                "r_shoulder": 54.7043812967314
+              },
+              "pck_lr_bat_bien": 0.9354066985645934,
+              "pck_mean": 0.8803827751196173,
+              "mae_goc_hinh_hoc_nhom": {
+                "knee": 10.895419837596332,
+                "hip": 15.80649141167129,
+                "elbow": 18.29145815161187,
+                "shoulder": 34.62489584945361
+              },
+              "so_khung_mat_nguoi": 0
+            },
+            "[60,90]": {
+              "so_khung": 0,
+              "mae_goc_hinh_hoc_mean": null
+            }
+          },
+          "lệch có hướng": {
+            "l_knee": {
+              "so_cap": 853,
+              "trung_binh": 2.2558980277492466,
+              "do_lech_chuan": 20.585869469660064
+            },
+            "r_knee": {
+              "so_cap": 809,
+              "trung_binh": 9.452220961491983,
+              "do_lech_chuan": 19.57598252796965
+            },
+            "l_hip": {
+              "so_cap": 766,
+              "trung_binh": -1.7390549851644013,
+              "do_lech_chuan": 13.907376387299747
+            },
+            "r_hip": {
+              "so_cap": 673,
+              "trung_binh": -2.6877069758514867,
+              "do_lech_chuan": 17.286439841518217
+            },
+            "l_elbow": {
+              "so_cap": 490,
+              "trung_binh": -12.976046885488485,
+              "do_lech_chuan": 26.721172396190475
+            },
+            "r_elbow": {
+              "so_cap": 509,
+              "trung_binh": 6.093108015076741,
+              "do_lech_chuan": 41.63122008622596
+            },
+            "l_shoulder": {
+              "so_cap": 708,
+              "trung_binh": -14.743603707913598,
+              "do_lech_chuan": 26.132305634590907
+            },
+            "r_shoulder": {
+              "so_cap": 670,
+              "trung_binh": -17.843779370909594,
+              "do_lech_chuan": 34.22920818704141
+            }
+          },
+          "G6 chi co ngắn": {
+            "<0,05": {
+              "so_cap": 2,
+              "mae": 15.992523748497755
+            },
+            "0,05–0,10": {
+              "so_cap": 528,
+              "mae": 29.3987054385229
+            },
+            "0,10–0,20": {
+              "so_cap": 2550,
+              "mae": 19.674757046909196
+            },
+            "≥0,20": {
+              "so_cap": 2398,
+              "mae": 15.8583940724113
+            }
+          }
+        },
+        "pushup": {
+          "so_khung": 752,
+          "mae_goc_hinh_hoc_mean": 36.89513030944061,
+          "mae_goc_hinh_hoc_per_angle": {
+            "l_knee": 24.36565002089591,
+            "r_knee": 24.591822925163285,
+            "l_hip": 29.881724385181407,
+            "r_hip": 47.550964096865876,
+            "l_elbow": 44.04375872754586,
+            "r_elbow": 41.24611703719323,
+            "l_shoulder": 37.051792067799504,
+            "r_shoulder": 46.42921321487979
+          },
+          "pck_lr_bat_bien": 0.7728026533996684,
+          "pck_mean": 0.639966832504146,
+          "mae_goc_hinh_hoc_nhom": {
+            "knee": 24.4787364730296,
+            "hip": 38.71634424102364,
+            "elbow": 42.64493788236955,
+            "shoulder": 41.740502641339646
+          },
+          "so_khung_mat_nguoi": 0,
+          "G1 hướng người": {
+            "[0,30)": {
+              "so_khung": 99,
+              "mae_goc_hinh_hoc_mean": 59.96992276194724,
+              "mae_goc_hinh_hoc_per_angle": {
+                "l_knee": 33.11103670339995,
+                "r_knee": 58.818590350379935,
+                "l_hip": 81.56976388588217,
+                "r_hip": 127.93545390787811,
+                "l_elbow": 42.84078571890169,
+                "r_elbow": 41.10815497993549,
+                "l_shoulder": 47.72644457626742,
+                "r_shoulder": 46.64915197293313
+              },
+              "pck_lr_bat_bien": 0.38697318007662834,
+              "pck_mean": 0.25191570881226055,
+              "mae_goc_hinh_hoc_nhom": {
+                "knee": 45.96481352688994,
+                "hip": 104.75260889688013,
+                "elbow": 41.974470349418596,
+                "shoulder": 47.187798274600276
+              },
+              "so_khung_mat_nguoi": 0
+            },
+            "[30,60)": {
+              "so_khung": 12,
+              "mae_goc_hinh_hoc_mean": 53.60350578709375,
+              "mae_goc_hinh_hoc_per_angle": {
+                "l_knee": 109.29546012523332,
+                "r_knee": null,
+                "l_hip": 44.41912499631943,
+                "r_hip": null,
+                "l_elbow": 27.25152615466415,
+                "r_elbow": 19.927717427161387,
+                "l_shoulder": 12.755467077116217,
+                "r_shoulder": 107.97173894206801
+              },
+              "pck_lr_bat_bien": 0.5544554455445545,
+              "pck_mean": 0.5544554455445545,
+              "mae_goc_hinh_hoc_nhom": {
+                "knee": 109.29546012523332,
+                "hip": 44.41912499631943,
+                "elbow": 23.589621790912766,
+                "shoulder": 60.36360300959212
+              },
+              "so_khung_mat_nguoi": 0
+            },
+            "[60,90]": {
+              "so_khung": 515,
+              "mae_goc_hinh_hoc_mean": 31.313552275576743,
+              "mae_goc_hinh_hoc_per_angle": {
+                "l_knee": 22.478196702529292,
+                "r_knee": 13.30827322454242,
+                "l_hip": 21.710693328242602,
+                "r_hip": 21.33863046284015,
+                "l_elbow": 47.52567567009989,
+                "r_elbow": 44.97268485617521,
+                "l_shoulder": 34.7664407188213,
+                "r_shoulder": 44.407823241363076
+              },
+              "pck_lr_bat_bien": 0.8943273092369478,
+              "pck_mean": 0.8378514056224899,
+              "mae_goc_hinh_hoc_nhom": {
+                "knee": 17.893234963535857,
+                "hip": 21.524661895541378,
+                "elbow": 46.24918026313755,
+                "shoulder": 39.58713198009219
+              },
+              "so_khung_mat_nguoi": 0
+            }
+          },
+          "lệch có hướng": {
+            "l_knee": {
+              "so_cap": 430,
+              "trung_binh": -19.122873925811227,
+              "do_lech_chuan": 37.162045674801156
+            },
+            "r_knee": {
+              "so_cap": 242,
+              "trung_binh": -19.985159282298255,
+              "do_lech_chuan": 36.91154652858141
+            },
+            "l_hip": {
+              "so_cap": 459,
+              "trung_binh": -20.45291279384413,
+              "do_lech_chuan": 41.06980441486282
+            },
+            "r_hip": {
+              "so_cap": 244,
+              "trung_binh": -41.44341884730423,
+              "do_lech_chuan": 60.43835621927211
+            },
+            "l_elbow": {
+              "so_cap": 611,
+              "trung_binh": -16.544959975967178,
+              "do_lech_chuan": 56.4786176476559
+            },
+            "r_elbow": {
+              "so_cap": 376,
+              "trung_binh": 7.0610306110271805,
+              "do_lech_chuan": 55.58040860071973
+            },
+            "l_shoulder": {
+              "so_cap": 494,
+              "trung_binh": 13.279058507113419,
+              "do_lech_chuan": 46.95049766418613
+            },
+            "r_shoulder": {
+              "so_cap": 267,
+              "trung_binh": -5.1005473392662255,
+              "do_lech_chuan": 63.17822407893121
+            }
+          },
+          "G6 chi co ngắn": {
+            "<0,05": {
+              "so_cap": 3,
+              "mae": 18.86249519389342
+            },
+            "0,05–0,10": {
+              "so_cap": 350,
+              "mae": 49.822243665478226
+            },
+            "0,10–0,20": {
+              "so_cap": 1619,
+              "mae": 40.51475715005297
+            },
+            "≥0,20": {
+              "so_cap": 1151,
+              "mae": 27.609291566685066
+            }
+          }
+        },
+        "jumpingjack": {
+          "so_khung": 241,
+          "mae_goc_hinh_hoc_mean": 9.456393795248506,
+          "mae_goc_hinh_hoc_per_angle": {
+            "l_knee": 6.0300093880982315,
+            "r_knee": 5.584188099658397,
+            "l_hip": 5.2633264495677325,
+            "r_hip": 4.784187001831892,
+            "l_elbow": 17.026884146613938,
+            "r_elbow": 19.662383187105277,
+            "l_shoulder": 8.277442670545808,
+            "r_shoulder": 9.022729418566767
+          },
+          "pck_lr_bat_bien": 0.998567335243553,
+          "pck_mean": 0.542621776504298,
+          "mae_goc_hinh_hoc_nhom": {
+            "knee": 5.807098743878314,
+            "hip": 5.023756725699812,
+            "elbow": 18.344633666859608,
+            "shoulder": 8.650086044556287
+          },
+          "so_khung_mat_nguoi": 0,
+          "G1 hướng người": {
+            "[0,30)": {
+              "so_khung": 241,
+              "mae_goc_hinh_hoc_mean": 9.456393795248506,
+              "mae_goc_hinh_hoc_per_angle": {
+                "l_knee": 6.0300093880982315,
+                "r_knee": 5.584188099658397,
+                "l_hip": 5.2633264495677325,
+                "r_hip": 4.784187001831892,
+                "l_elbow": 17.026884146613938,
+                "r_elbow": 19.662383187105277,
+                "l_shoulder": 8.277442670545808,
+                "r_shoulder": 9.022729418566767
+              },
+              "pck_lr_bat_bien": 0.998567335243553,
+              "pck_mean": 0.542621776504298,
+              "mae_goc_hinh_hoc_nhom": {
+                "knee": 5.807098743878314,
+                "hip": 5.023756725699812,
+                "elbow": 18.344633666859608,
+                "shoulder": 8.650086044556287
+              },
+              "so_khung_mat_nguoi": 0
+            },
+            "[30,60)": {
+              "so_khung": 0,
+              "mae_goc_hinh_hoc_mean": null
+            },
+            "[60,90]": {
+              "so_khung": 0,
+              "mae_goc_hinh_hoc_mean": null
+            }
+          },
+          "lệch có hướng": {
+            "l_knee": {
+              "so_cap": 212,
+              "trung_binh": -0.20010758839786466,
+              "do_lech_chuan": 8.639118523365035
+            },
+            "r_knee": {
+              "so_cap": 210,
+              "trung_binh": -1.1220397506339692,
+              "do_lech_chuan": 8.94115920132603
+            },
+            "l_hip": {
+              "so_cap": 241,
+              "trung_binh": -2.3168424272295267,
+              "do_lech_chuan": 6.0870512468264995
+            },
+            "r_hip": {
+              "so_cap": 241,
+              "trung_binh": -1.349631867455173,
+              "do_lech_chuan": 6.141173639625578
+            },
+            "l_elbow": {
+              "so_cap": 225,
+              "trung_binh": -6.545067772309413,
+              "do_lech_chuan": 29.64501255790418
+            },
+            "r_elbow": {
+              "so_cap": 222,
+              "trung_binh": -8.685222147527483,
+              "do_lech_chuan": 33.49676281622945
+            },
+            "l_shoulder": {
+              "so_cap": 234,
+              "trung_binh": 2.04636667099185,
+              "do_lech_chuan": 10.384360656529564
+            },
+            "r_shoulder": {
+              "so_cap": 232,
+              "trung_binh": 5.242387542435716,
+              "do_lech_chuan": 11.436249566949382
+            }
+          },
+          "G6 chi co ngắn": {
+            "<0,05": {
+              "so_cap": 4,
+              "mae": 81.87704555368734
+            },
+            "0,05–0,10": {
+              "so_cap": 113,
+              "mae": 25.510629860592477
+            },
+            "0,10–0,20": {
+              "so_cap": 1245,
+              "mae": 9.350964072088896
+            },
+            "≥0,20": {
+              "so_cap": 455,
+              "mae": 4.9376382798258
+            }
+          }
+        }
+      },
+      "soft_1.0": {
+        "squat": {
+          "so_khung": 1415,
+          "mae_goc_hinh_hoc_mean": 20.694509505341976,
+          "mae_goc_hinh_hoc_per_angle": {
+            "l_knee": 13.573609219360865,
+            "r_knee": 18.05873219849945,
+            "l_hip": 10.969040625677726,
+            "r_hip": 13.681086203393852,
+            "l_elbow": 23.038418719605694,
+            "r_elbow": 33.72041341315644,
+            "l_shoulder": 22.987108650087357,
+            "r_shoulder": 29.52766701295442
+          },
+          "pck_lr_bat_bien": 0.9552431873059676,
+          "pck_mean": 0.5480338047602622,
+          "mae_goc_hinh_hoc_nhom": {
+            "knee": 15.816170708930157,
+            "hip": 12.325063414535789,
+            "elbow": 28.37941606638107,
+            "shoulder": 26.257387831520887
+          },
+          "so_khung_mat_nguoi": 0,
+          "G1 hướng người": {
+            "[0,30)": {
+              "so_khung": 1010,
+              "mae_goc_hinh_hoc_mean": 19.911328350987066,
+              "mae_goc_hinh_hoc_per_angle": {
+                "l_knee": 12.695748912167362,
+                "r_knee": 14.579177292659663,
+                "l_hip": 10.530385609695326,
+                "r_hip": 13.362340193662082,
+                "l_elbow": 22.654333644508945,
+                "r_elbow": 33.71191528890404,
+                "l_shoulder": 23.33442478712789,
+                "r_shoulder": 28.42230107917122
+              },
+              "pck_lr_bat_bien": 0.9762216404886562,
+              "pck_mean": 0.5309773123909249,
+              "mae_goc_hinh_hoc_nhom": {
+                "knee": 13.637463102413513,
+                "hip": 11.946362901678704,
+                "elbow": 28.18312446670649,
+                "shoulder": 25.878362933149553
+              },
+              "so_khung_mat_nguoi": 0
+            },
+            "[30,60)": {
+              "so_khung": 73,
+              "mae_goc_hinh_hoc_mean": 23.303307523043827,
+              "mae_goc_hinh_hoc_per_angle": {
+                "l_knee": 12.501330702172078,
+                "r_knee": 26.930735337998556,
+                "l_hip": 18.286603846838645,
+                "r_hip": 20.627550967203444,
+                "l_elbow": null,
+                "r_elbow": 13.755360079483268,
+                "l_shoulder": 17.518898771565507,
+                "r_shoulder": 53.50267295604529
+              },
+              "pck_lr_bat_bien": 0.930622009569378,
+              "pck_mean": 0.8827751196172249,
+              "mae_goc_hinh_hoc_nhom": {
+                "knee": 19.716033020085316,
+                "hip": 19.457077407021046,
+                "elbow": 13.755360079483268,
+                "shoulder": 35.510785863805395
+              },
+              "so_khung_mat_nguoi": 0
+            },
+            "[60,90]": {
+              "so_khung": 0,
+              "mae_goc_hinh_hoc_mean": null
+            }
+          },
+          "lệch có hướng": {
+            "l_knee": {
+              "so_cap": 853,
+              "trung_binh": 2.004996648345312,
+              "do_lech_chuan": 20.372752133634886
+            },
+            "r_knee": {
+              "so_cap": 809,
+              "trung_binh": 11.223436207785658,
+              "do_lech_chuan": 22.403619733318358
+            },
+            "l_hip": {
+              "so_cap": 778,
+              "trung_binh": -1.9041419013331466,
+              "do_lech_chuan": 15.14890891807297
+            },
+            "r_hip": {
+              "so_cap": 661,
+              "trung_binh": -2.046694049643867,
+              "do_lech_chuan": 19.052298201244014
+            },
+            "l_elbow": {
+              "so_cap": 498,
+              "trung_binh": -9.002257061329733,
+              "do_lech_chuan": 26.345290432823475
+            },
+            "r_elbow": {
+              "so_cap": 501,
+              "trung_binh": 6.544680286511132,
+              "do_lech_chuan": 41.60031616157209
+            },
+            "l_shoulder": {
+              "so_cap": 720,
+              "trung_binh": -16.46939586575621,
+              "do_lech_chuan": 25.371935002267904
+            },
+            "r_shoulder": {
+              "so_cap": 658,
+              "trung_binh": -18.548985298083174,
+              "do_lech_chuan": 35.306498558728656
+            }
+          },
+          "G6 chi co ngắn": {
+            "<0,05": {
+              "so_cap": 2,
+              "mae": 16.24718780420373
+            },
+            "0,05–0,10": {
+              "so_cap": 528,
+              "mae": 29.335536679022336
+            },
+            "0,10–0,20": {
+              "so_cap": 2550,
+              "mae": 20.01235220354684
+            },
+            "≥0,20": {
+              "so_cap": 2398,
+              "mae": 17.330584446908574
+            }
+          }
+        },
+        "pushup": {
+          "so_khung": 752,
+          "mae_goc_hinh_hoc_mean": 37.03103154063545,
+          "mae_goc_hinh_hoc_per_angle": {
+            "l_knee": 27.7119386505229,
+            "r_knee": 23.42437687260623,
+            "l_hip": 31.193714714472065,
+            "r_hip": 47.33154562161249,
+            "l_elbow": 43.22158997232871,
+            "r_elbow": 41.043331848931196,
+            "l_shoulder": 36.93341103845083,
+            "r_shoulder": 45.38834360615924
+          },
+          "pck_lr_bat_bien": 0.7437810945273632,
+          "pck_mean": 0.618407960199005,
+          "mae_goc_hinh_hoc_nhom": {
+            "knee": 25.568157761564564,
+            "hip": 39.26263016804228,
+            "elbow": 42.13246091062995,
+            "shoulder": 41.16087732230503
+          },
+          "so_khung_mat_nguoi": 0,
+          "G1 hướng người": {
+            "[0,30)": {
+              "so_khung": 99,
+              "mae_goc_hinh_hoc_mean": 61.255664893577986,
+              "mae_goc_hinh_hoc_per_angle": {
+                "l_knee": 46.33113502088895,
+                "r_knee": 52.59947984547487,
+                "l_hip": 76.91355774601097,
+                "r_hip": 126.48788002792301,
+                "l_elbow": 43.7867951460165,
+                "r_elbow": 42.35024862828376,
+                "l_shoulder": 51.98650271556004,
+                "r_shoulder": 49.58972001846582
+              },
+              "pck_lr_bat_bien": 0.3649425287356322,
+              "pck_mean": 0.23563218390804597,
+              "mae_goc_hinh_hoc_nhom": {
+                "knee": 49.465307433181906,
+                "hip": 101.700718886967,
+                "elbow": 43.068521887150126,
+                "shoulder": 50.78811136701293
+              },
+              "so_khung_mat_nguoi": 0
+            },
+            "[30,60)": {
+              "so_khung": 12,
+              "mae_goc_hinh_hoc_mean": 46.297107929940246,
+              "mae_goc_hinh_hoc_per_angle": {
+                "l_knee": 100.93909217593041,
+                "r_knee": null,
+                "l_hip": 50.382432050147116,
+                "r_hip": 28.02792949227151,
+                "l_elbow": 23.021734942480006,
+                "r_elbow": 18.368410017634098,
+                "l_shoulder": 11.555228717437947,
+                "r_shoulder": 91.78492811368062
+              },
+              "pck_lr_bat_bien": 0.4752475247524752,
+              "pck_mean": 0.46534653465346537,
+              "mae_goc_hinh_hoc_nhom": {
+                "knee": 100.93909217593041,
+                "hip": 39.205180771209314,
+                "elbow": 20.69507248005705,
+                "shoulder": 51.67007841555928
+              },
+              "so_khung_mat_nguoi": 0
+            },
+            "[60,90]": {
+              "so_khung": 515,
+              "mae_goc_hinh_hoc_mean": 30.778302950449802,
+              "mae_goc_hinh_hoc_per_angle": {
+                "l_knee": 24.296787057893763,
+                "r_knee": 13.69934254831669,
+                "l_hip": 23.902074699404768,
+                "r_hip": 21.624608402866357,
+                "l_elbow": 45.862503628950066,
+                "r_elbow": 42.227378640888055,
+                "l_shoulder": 33.48499098147213,
+                "r_shoulder": 41.1287376438066
+              },
+              "pck_lr_bat_bien": 0.8747489959839357,
+              "pck_mean": 0.8207831325301205,
+              "mae_goc_hinh_hoc_nhom": {
+                "knee": 18.998064803105226,
+                "hip": 22.76334155113556,
+                "elbow": 44.04494113491906,
+                "shoulder": 37.30686431263936
+              },
+              "so_khung_mat_nguoi": 0
+            }
+          },
+          "lệch có hướng": {
+            "l_knee": {
+              "so_cap": 432,
+              "trung_binh": -24.155736254860557,
+              "do_lech_chuan": 36.62100237691586
+            },
+            "r_knee": {
+              "so_cap": 240,
+              "trung_binh": -18.921354534831085,
+              "do_lech_chuan": 34.275646479476194
+            },
+            "l_hip": {
+              "so_cap": 458,
+              "trung_binh": -23.04399843486188,
+              "do_lech_chuan": 39.32841635776586
+            },
+            "r_hip": {
+              "so_cap": 245,
+              "trung_binh": -43.1495750870139,
+              "do_lech_chuan": 55.45894796326098
+            },
+            "l_elbow": {
+              "so_cap": 610,
+              "trung_binh": -11.379284154976144,
+              "do_lech_chuan": 55.1869120855676
+            },
+            "r_elbow": {
+              "so_cap": 377,
+              "trung_binh": 5.703197263625634,
+              "do_lech_chuan": 54.19141709747266
+            },
+            "l_shoulder": {
+              "so_cap": 493,
+              "trung_binh": 6.424603537696826,
+              "do_lech_chuan": 48.499474668066526
+            },
+            "r_shoulder": {
+              "so_cap": 268,
+              "trung_binh": -12.282915622573475,
+              "do_lech_chuan": 60.31589172643525
+            }
+          },
+          "G6 chi co ngắn": {
+            "<0,05": {
+              "so_cap": 3,
+              "mae": 16.538303383040862
+            },
+            "0,05–0,10": {
+              "so_cap": 350,
+              "mae": 51.751636358997516
+            },
+            "0,10–0,20": {
+              "so_cap": 1619,
+              "mae": 39.514877854936564
+            },
+            "≥0,20": {
+              "so_cap": 1151,
+              "mae": 29.148424672987495
+            }
+          }
+        },
+        "jumpingjack": {
+          "so_khung": 241,
+          "mae_goc_hinh_hoc_mean": 9.544763672319046,
+          "mae_goc_hinh_hoc_per_angle": {
+            "l_knee": 5.564094268735619,
+            "r_knee": 5.299907107859014,
+            "l_hip": 5.141603637688465,
+            "r_hip": 4.596647783744644,
+            "l_elbow": 17.571404638828636,
+            "r_elbow": 20.175847260869705,
+            "l_shoulder": 8.476249733514791,
+            "r_shoulder": 9.532354947311495
+          },
+          "pck_lr_bat_bien": 0.9982091690544412,
+          "pck_mean": 0.548352435530086,
+          "mae_goc_hinh_hoc_nhom": {
+            "knee": 5.432000688297316,
+            "hip": 4.869125710716554,
+            "elbow": 18.87362594984917,
+            "shoulder": 9.004302340413144
+          },
+          "so_khung_mat_nguoi": 0,
+          "G1 hướng người": {
+            "[0,30)": {
+              "so_khung": 241,
+              "mae_goc_hinh_hoc_mean": 9.544763672319046,
+              "mae_goc_hinh_hoc_per_angle": {
+                "l_knee": 5.564094268735619,
+                "r_knee": 5.299907107859014,
+                "l_hip": 5.141603637688465,
+                "r_hip": 4.596647783744644,
+                "l_elbow": 17.571404638828636,
+                "r_elbow": 20.175847260869705,
+                "l_shoulder": 8.476249733514791,
+                "r_shoulder": 9.532354947311495
+              },
+              "pck_lr_bat_bien": 0.9982091690544412,
+              "pck_mean": 0.548352435530086,
+              "mae_goc_hinh_hoc_nhom": {
+                "knee": 5.432000688297316,
+                "hip": 4.869125710716554,
+                "elbow": 18.87362594984917,
+                "shoulder": 9.004302340413144
+              },
+              "so_khung_mat_nguoi": 0
+            },
+            "[30,60)": {
+              "so_khung": 0,
+              "mae_goc_hinh_hoc_mean": null
+            },
+            "[60,90]": {
+              "so_khung": 0,
+              "mae_goc_hinh_hoc_mean": null
+            }
+          },
+          "lệch có hướng": {
+            "l_knee": {
+              "so_cap": 211,
+              "trung_binh": 0.11051482730770848,
+              "do_lech_chuan": 7.5080201479020605
+            },
+            "r_knee": {
+              "so_cap": 211,
+              "trung_binh": -0.9793434656383445,
+              "do_lech_chuan": 7.649822477836552
+            },
+            "l_hip": {
+              "so_cap": 241,
+              "trung_binh": -2.006259791499776,
+              "do_lech_chuan": 6.0589491034146645
+            },
+            "r_hip": {
+              "so_cap": 241,
+              "trung_binh": -0.820904433421983,
+              "do_lech_chuan": 5.9498947418531625
+            },
+            "l_elbow": {
+              "so_cap": 225,
+              "trung_binh": -6.736403024301154,
+              "do_lech_chuan": 30.127461176022813
+            },
+            "r_elbow": {
+              "so_cap": 222,
+              "trung_binh": -8.914563106170124,
+              "do_lech_chuan": 33.979357943432426
+            },
+            "l_shoulder": {
+              "so_cap": 233,
+              "trung_binh": 1.8884027617535664,
+              "do_lech_chuan": 10.897489890348034
+            },
+            "r_shoulder": {
+              "so_cap": 233,
+              "trung_binh": 5.398918632958891,
+              "do_lech_chuan": 12.432793844986179
+            }
+          },
+          "G6 chi co ngắn": {
+            "<0,05": {
+              "so_cap": 4,
+              "mae": 88.32580735200793
+            },
+            "0,05–0,10": {
+              "so_cap": 113,
+              "mae": 26.330672547190087
+            },
+            "0,10–0,20": {
+              "so_cap": 1245,
+              "mae": 9.431429485218395
+            },
+            "≥0,20": {
+              "so_cap": 455,
+              "mae": 4.828643896640605
+            }
+          }
+        }
+      }
+    },
+    "N3_b4000_p0.3_s0": {
+      "argmax": {
+        "squat": {
+          "so_khung": 1415,
+          "mae_goc_hinh_hoc_mean": 13.372310145020965,
+          "mae_goc_hinh_hoc_per_angle": {
+            "l_knee": 13.805893650278216,
+            "r_knee": 10.441974556982483,
+            "l_hip": 11.662557601968075,
+            "r_hip": 10.739826871155543,
+            "l_elbow": 18.477671441874786,
+            "r_elbow": 12.392901975537413,
+            "l_shoulder": 14.447651526056587,
+            "r_shoulder": 15.010003536314622
+          },
+          "pck_lr_bat_bien": 0.99060020696792,
+          "pck_mean": 0.5426871334943084,
+          "mae_goc_hinh_hoc_nhom": {
+            "knee": 12.12393410363035,
+            "hip": 11.201192236561809,
+            "elbow": 15.4352867087061,
+            "shoulder": 14.728827531185605
+          },
+          "so_khung_mat_nguoi": 0,
+          "G1 hướng người": {
+            "[0,30)": {
+              "so_khung": 1010,
+              "mae_goc_hinh_hoc_mean": 12.894572270694264,
+              "mae_goc_hinh_hoc_per_angle": {
+                "l_knee": 13.340650126392116,
+                "r_knee": 9.882488979171715,
+                "l_hip": 10.565048344754967,
+                "r_hip": 10.193568118874111,
+                "l_elbow": 17.73531082893029,
+                "r_elbow": 12.256084261564304,
+                "l_shoulder": 14.95401810672474,
+                "r_shoulder": 14.229409399141854
+              },
+              "pck_lr_bat_bien": 0.9956369982547993,
+              "pck_mean": 0.49781849912739967,
+              "mae_goc_hinh_hoc_nhom": {
+                "knee": 11.611569552781916,
+                "hip": 10.379308231814539,
+                "elbow": 14.995697545247298,
+                "shoulder": 14.591713752933298
+              },
+              "so_khung_mat_nguoi": 0
+            },
+            "[30,60)": {
+              "so_khung": 73,
+              "mae_goc_hinh_hoc_mean": 34.70382113639996,
+              "mae_goc_hinh_hoc_per_angle": {
+                "l_knee": 28.29352507915869,
+                "r_knee": 49.660922974216945,
+                "l_hip": 24.10099585038332,
+                "r_hip": 39.56548103000645,
+                "l_elbow": null,
+                "r_elbow": 35.9693736518912,
+                "l_shoulder": 9.135093671250031,
+                "r_shoulder": 56.201355697893064
+              },
+              "pck_lr_bat_bien": 0.9736842105263158,
+              "pck_mean": 0.8875598086124402,
+              "mae_goc_hinh_hoc_nhom": {
+                "knee": 38.97722402668782,
+                "hip": 31.833238440194886,
+                "elbow": 35.9693736518912,
+                "shoulder": 32.66822468457155
+              },
+              "so_khung_mat_nguoi": 0
+            },
+            "[60,90]": {
+              "so_khung": 0,
+              "mae_goc_hinh_hoc_mean": null
+            }
+          },
+          "lệch có hướng": {
+            "l_knee": {
+              "so_cap": 795,
+              "trung_binh": -5.848588621437844,
+              "do_lech_chuan": 17.79733747536665
+            },
+            "r_knee": {
+              "so_cap": 867,
+              "trung_binh": 2.454160537009764,
+              "do_lech_chuan": 15.823771110018932
+            },
+            "l_hip": {
+              "so_cap": 740,
+              "trung_binh": -3.3064833344322224,
+              "do_lech_chuan": 15.36805817936237
+            },
+            "r_hip": {
+              "so_cap": 699,
+              "trung_binh": 2.153872304843523,
+              "do_lech_chuan": 16.180020528454545
+            },
+            "l_elbow": {
+              "so_cap": 455,
+              "trung_binh": -16.604651137423595,
+              "do_lech_chuan": 19.618060686200486
+            },
+            "r_elbow": {
+              "so_cap": 543,
+              "trung_binh": -4.424575524419423,
+              "do_lech_chuan": 14.137496922300677
+            },
+            "l_shoulder": {
+              "so_cap": 678,
+              "trung_binh": -5.535129646659746,
+              "do_lech_chuan": 19.15652886298806
+            },
+            "r_shoulder": {
+              "so_cap": 699,
+              "trung_binh": -5.5701402051974895,
+              "do_lech_chuan": 20.477822943594795
+            }
+          },
+          "G6 chi co ngắn": {
+            "<0,05": {
+              "so_cap": 2,
+              "mae": 4.289496317882502
+            },
+            "0,05–0,10": {
+              "so_cap": 526,
+              "mae": 25.77630586757819
+            },
+            "0,10–0,20": {
+              "so_cap": 2550,
+              "mae": 11.634997952188414
+            },
+            "≥0,20": {
+              "so_cap": 2398,
+              "mae": 11.824159645340648
+            }
+          }
+        },
+        "pushup": {
+          "so_khung": 752,
+          "mae_goc_hinh_hoc_mean": 23.340973109991147,
+          "mae_goc_hinh_hoc_per_angle": {
+            "l_knee": 20.293170170715108,
+            "r_knee": 37.0488182596379,
+            "l_hip": 20.871703994683262,
+            "r_hip": 32.750820017143845,
+            "l_elbow": 22.075427465450375,
+            "r_elbow": 23.372642348317815,
+            "l_shoulder": 11.236832192786338,
+            "r_shoulder": 19.078370431194553
+          },
+          "pck_lr_bat_bien": 0.9598673300165838,
+          "pck_mean": 0.6844112769485904,
+          "mae_goc_hinh_hoc_nhom": {
+            "knee": 28.670994215176503,
+            "hip": 26.811262005913555,
+            "elbow": 22.724034906884093,
+            "shoulder": 15.157601311990446
+          },
+          "so_khung_mat_nguoi": 0,
+          "G1 hướng người": {
+            "[0,30)": {
+              "so_khung": 99,
+              "mae_goc_hinh_hoc_mean": 56.538682719622955,
+              "mae_goc_hinh_hoc_per_angle": {
+                "l_knee": 75.5345515321914,
+                "r_knee": 123.2195947488978,
+                "l_hip": 91.19999586249463,
+                "r_hip": 99.05140131218101,
+                "l_elbow": 21.573195796196256,
+                "r_elbow": 16.03534768287972,
+                "l_shoulder": 11.16585040249268,
+                "r_shoulder": 14.529524419650162
+              },
+              "pck_lr_bat_bien": 0.89272030651341,
+              "pck_mean": 0.20881226053639848,
+              "mae_goc_hinh_hoc_nhom": {
+                "knee": 99.37707314054461,
+                "hip": 95.12569858733782,
+                "elbow": 18.804271739537988,
+                "shoulder": 12.847687411071421
+              },
+              "so_khung_mat_nguoi": 0
+            },
+            "[30,60)": {
+              "so_khung": 12,
+              "mae_goc_hinh_hoc_mean": 34.442889194306105,
+              "mae_goc_hinh_hoc_per_angle": {
+                "l_knee": 1.224144569579778,
+                "r_knee": 139.82444088857645,
+                "l_hip": 6.000325929106789,
+                "r_hip": 84.55659242106765,
+                "l_elbow": 23.347203029878003,
+                "r_elbow": 12.08369396688074,
+                "l_shoulder": 6.799730807982693,
+                "r_shoulder": 1.706981941376739
+              },
+              "pck_lr_bat_bien": 0.8316831683168316,
+              "pck_mean": 0.43564356435643564,
+              "mae_goc_hinh_hoc_nhom": {
+                "knee": 70.52429272907811,
+                "hip": 45.27845917508722,
+                "elbow": 17.71544849837937,
+                "shoulder": 4.253356374679716
+              },
+              "so_khung_mat_nguoi": 0
+            },
+            "[60,90]": {
+              "so_khung": 515,
+              "mae_goc_hinh_hoc_mean": 16.650932073517737,
+              "mae_goc_hinh_hoc_per_angle": {
+                "l_knee": 10.741245950171802,
+                "r_knee": 11.32675868898164,
+                "l_hip": 9.70827360637185,
+                "r_hip": 13.18848676420135,
+                "l_elbow": 19.857182154729816,
+                "r_elbow": 35.40235854846263,
+                "l_shoulder": 11.390225908368514,
+                "r_shoulder": 21.592924966854298
+              },
+              "pck_lr_bat_bien": 0.9897088353413654,
+              "pck_mean": 0.9430220883534136,
+              "mae_goc_hinh_hoc_nhom": {
+                "knee": 11.034002319576722,
+                "hip": 11.4483801852866,
+                "elbow": 27.62977035159622,
+                "shoulder": 16.491575437611406
+              },
+              "so_khung_mat_nguoi": 0
+            }
+          },
+          "lệch có hướng": {
+            "l_knee": {
+              "so_cap": 406,
+              "trung_binh": -8.499856809385802,
+              "do_lech_chuan": 39.73942869967248
+            },
+            "r_knee": {
+              "so_cap": 266,
+              "trung_binh": -25.095110059084377,
+              "do_lech_chuan": 61.379780330259514
+            },
+            "l_hip": {
+              "so_cap": 436,
+              "trung_binh": -5.191437811659948,
+              "do_lech_chuan": 40.63683007785039
+            },
+            "r_hip": {
+              "so_cap": 267,
+              "trung_binh": -13.297608129910072,
+              "do_lech_chuan": 53.0144955103711
+            },
+            "l_elbow": {
+              "so_cap": 587,
+              "trung_binh": -2.793592451964743,
+              "do_lech_chuan": 31.04190428740207
+            },
+            "r_elbow": {
+              "so_cap": 399,
+              "trung_binh": -15.161760077058867,
+              "do_lech_chuan": 40.44252033156515
+            },
+            "l_shoulder": {
+              "so_cap": 474,
+              "trung_binh": -6.230134257667748,
+              "do_lech_chuan": 13.476091777313899
+            },
+            "r_shoulder": {
+              "so_cap": 286,
+              "trung_binh": -15.248848848170713,
+              "do_lech_chuan": 27.688038484879403
+            }
+          },
+          "G6 chi co ngắn": {
+            "<0,05": {
+              "so_cap": 3,
+              "mae": 24.62542438006918
+            },
+            "0,05–0,10": {
+              "so_cap": 348,
+              "mae": 54.69572575273946
+            },
+            "0,10–0,20": {
+              "so_cap": 1619,
+              "mae": 23.045196339614147
+            },
+            "≥0,20": {
+              "so_cap": 1151,
+              "mae": 10.935721586103412
+            }
+          }
+        },
+        "jumpingjack": {
+          "so_khung": 241,
+          "mae_goc_hinh_hoc_mean": 7.276840321394051,
+          "mae_goc_hinh_hoc_per_angle": {
+            "l_knee": 4.4727639683714955,
+            "r_knee": 4.6391603105733035,
+            "l_hip": 4.572718803976534,
+            "r_hip": 4.775500088268405,
+            "l_elbow": 11.219991277314039,
+            "r_elbow": 13.462199445577559,
+            "l_shoulder": 7.52231640606545,
+            "r_shoulder": 7.550072271005614
+          },
+          "pck_lr_bat_bien": 0.9992836676217765,
+          "pck_mean": 0.5272206303724928,
+          "mae_goc_hinh_hoc_nhom": {
+            "knee": 4.555962139472399,
+            "hip": 4.67410944612247,
+            "elbow": 12.341095361445799,
+            "shoulder": 7.536194338535532
+          },
+          "so_khung_mat_nguoi": 0,
+          "G1 hướng người": {
+            "[0,30)": {
+              "so_khung": 241,
+              "mae_goc_hinh_hoc_mean": 7.276840321394051,
+              "mae_goc_hinh_hoc_per_angle": {
+                "l_knee": 4.4727639683714955,
+                "r_knee": 4.6391603105733035,
+                "l_hip": 4.572718803976534,
+                "r_hip": 4.775500088268405,
+                "l_elbow": 11.219991277314039,
+                "r_elbow": 13.462199445577559,
+                "l_shoulder": 7.52231640606545,
+                "r_shoulder": 7.550072271005614
+              },
+              "pck_lr_bat_bien": 0.9992836676217765,
+              "pck_mean": 0.5272206303724928,
+              "mae_goc_hinh_hoc_nhom": {
+                "knee": 4.555962139472399,
+                "hip": 4.67410944612247,
+                "elbow": 12.341095361445799,
+                "shoulder": 7.536194338535532
+              },
+              "so_khung_mat_nguoi": 0
+            },
+            "[30,60)": {
+              "so_khung": 0,
+              "mae_goc_hinh_hoc_mean": null
+            },
+            "[60,90]": {
+              "so_khung": 0,
+              "mae_goc_hinh_hoc_mean": null
+            }
+          },
+          "lệch có hướng": {
+            "l_knee": {
+              "so_cap": 212,
+              "trung_binh": 1.1021084039170215,
+              "do_lech_chuan": 5.999874289528944
+            },
+            "r_knee": {
+              "so_cap": 210,
+              "trung_binh": 0.8973175556256633,
+              "do_lech_chuan": 6.394614951136573
+            },
+            "l_hip": {
+              "so_cap": 241,
+              "trung_binh": -0.17737923524364355,
+              "do_lech_chuan": 5.730407140734699
+            },
+            "r_hip": {
+              "so_cap": 241,
+              "trung_binh": -1.0763635333933845,
+              "do_lech_chuan": 5.913580180903076
+            },
+            "l_elbow": {
+              "so_cap": 224,
+              "trung_binh": -1.265884222671295,
+              "do_lech_chuan": 17.409178491416398
+            },
+            "r_elbow": {
+              "so_cap": 223,
+              "trung_binh": -1.599952499211919,
+              "do_lech_chuan": 19.759822919148903
+            },
+            "l_shoulder": {
+              "so_cap": 234,
+              "trung_binh": 1.3761056844000994,
+              "do_lech_chuan": 10.036217096540833
+            },
+            "r_shoulder": {
+              "so_cap": 232,
+              "trung_binh": 3.7891024924530337,
+              "do_lech_chuan": 9.349702785466674
+            }
+          },
+          "G6 chi co ngắn": {
+            "<0,05": {
+              "so_cap": 4,
+              "mae": 38.166083122636635
+            },
+            "0,05–0,10": {
+              "so_cap": 113,
+              "mae": 15.624071487639217
+            },
+            "0,10–0,20": {
+              "so_cap": 1245,
+              "mae": 7.352633814410353
+            },
+            "≥0,20": {
+              "so_cap": 455,
+              "mae": 4.682075161288512
+            }
+          }
+        }
+      },
+      "soft_0.25": {
+        "squat": {
+          "so_khung": 1415,
+          "mae_goc_hinh_hoc_mean": 13.330904929220583,
+          "mae_goc_hinh_hoc_per_angle": {
+            "l_knee": 13.993584644635918,
+            "r_knee": 9.973175271579603,
+            "l_hip": 11.722728195209596,
+            "r_hip": 10.230765167547883,
+            "l_elbow": 19.119685870711272,
+            "r_elbow": 12.132057804636856,
+            "l_shoulder": 14.846096828811525,
+            "r_shoulder": 14.629145650632017
+          },
+          "pck_lr_bat_bien": 0.9909451535012073,
+          "pck_mean": 0.542342186961021,
+          "mae_goc_hinh_hoc_nhom": {
+            "knee": 11.983379958107761,
+            "hip": 10.976746681378739,
+            "elbow": 15.625871837674065,
+            "shoulder": 14.737621239721772
+          },
+          "so_khung_mat_nguoi": 0,
+          "G1 hướng người": {
+            "[0,30)": {
+              "so_khung": 1010,
+              "mae_goc_hinh_hoc_mean": 12.838851731622961,
+              "mae_goc_hinh_hoc_per_angle": {
+                "l_knee": 13.200260734462901,
+                "r_knee": 9.640178439893452,
+                "l_hip": 10.544542809426513,
+                "r_hip": 9.810778758693687,
+                "l_elbow": 18.3559793469784,
+                "r_elbow": 11.936725008337328,
+                "l_shoulder": 15.209500002285221,
+                "r_shoulder": 14.012848752906192
+              },
+              "pck_lr_bat_bien": 0.9958551483420593,
+              "pck_mean": 0.4968368237347295,
+              "mae_goc_hinh_hoc_nhom": {
+                "knee": 11.420219587178178,
+                "hip": 10.1776607840601,
+                "elbow": 15.146352177657864,
+                "shoulder": 14.611174377595706
+              },
+              "so_khung_mat_nguoi": 0
+            },
+            "[30,60)": {
+              "so_khung": 73,
+              "mae_goc_hinh_hoc_mean": 32.45551601440878,
+              "mae_goc_hinh_hoc_per_angle": {
+                "l_knee": 28.848970395913994,
+                "r_knee": 49.37842354987367,
+                "l_hip": 25.4216294604163,
+                "r_hip": 30.63010502618028,
+                "l_elbow": null,
+                "r_elbow": 37.42206848708405,
+                "l_shoulder": 10.923848784078164,
+                "r_shoulder": 44.56356639731496
+              },
+              "pck_lr_bat_bien": 0.9760765550239234,
+              "pck_mean": 0.8875598086124402,
+              "mae_goc_hinh_hoc_nhom": {
+                "knee": 39.113696972893834,
+                "hip": 28.02586724329829,
+                "elbow": 37.42206848708405,
+                "shoulder": 27.74370759069656
+              },
+              "so_khung_mat_nguoi": 0
+            },
+            "[60,90]": {
+              "so_khung": 0,
+              "mae_goc_hinh_hoc_mean": null
+            }
+          },
+          "lệch có hướng": {
+            "l_knee": {
+              "so_cap": 801,
+              "trung_binh": -5.15887078926957,
+              "do_lech_chuan": 18.160910490131425
+            },
+            "r_knee": {
+              "so_cap": 861,
+              "trung_binh": 2.215431139165472,
+              "do_lech_chuan": 15.004086503230663
+            },
+            "l_hip": {
+              "so_cap": 745,
+              "trung_binh": -2.876471402240511,
+              "do_lech_chuan": 15.931278609913416
+            },
+            "r_hip": {
+              "so_cap": 694,
+              "trung_binh": 1.9859261546409273,
+              "do_lech_chuan": 15.253485340462465
+            },
+            "l_elbow": {
+              "so_cap": 460,
+              "trung_binh": -17.387506376215587,
+              "do_lech_chuan": 20.505223624466417
+            },
+            "r_elbow": {
+              "so_cap": 539,
+              "trung_binh": -4.434661199168885,
+              "do_lech_chuan": 13.682012116167813
+            },
+            "l_shoulder": {
+              "so_cap": 684,
+              "trung_binh": -6.011572405134476,
+              "do_lech_chuan": 20.64439273313451
+            },
+            "r_shoulder": {
+              "so_cap": 694,
+              "trung_binh": -5.381836406947963,
+              "do_lech_chuan": 19.74781610276505
+            }
+          },
+          "G6 chi co ngắn": {
+            "<0,05": {
+              "so_cap": 2,
+              "mae": 4.419730234427622
+            },
+            "0,05–0,10": {
+              "so_cap": 528,
+              "mae": 26.227827484834197
+            },
+            "0,10–0,20": {
+              "so_cap": 2550,
+              "mae": 11.64586966713797
+            },
+            "≥0,20": {
+              "so_cap": 2398,
+              "mae": 11.558315549166725
+            }
+          }
+        },
+        "pushup": {
+          "so_khung": 752,
+          "mae_goc_hinh_hoc_mean": 23.836955173860474,
+          "mae_goc_hinh_hoc_per_angle": {
+            "l_knee": 22.16653734627999,
+            "r_knee": 37.60233629969602,
+            "l_hip": 22.757645036914333,
+            "r_hip": 34.44863806815814,
+            "l_elbow": 21.86055597555365,
+            "r_elbow": 21.818084430110208,
+            "l_shoulder": 10.836992831489415,
+            "r_shoulder": 19.204851402682028
+          },
+          "pck_lr_bat_bien": 0.9593698175787728,
+          "pck_mean": 0.6819237147595356,
+          "mae_goc_hinh_hoc_nhom": {
+            "knee": 29.884436822988008,
+            "hip": 28.603141552536236,
+            "elbow": 21.839320202831928,
+            "shoulder": 15.020922117085721
+          },
+          "so_khung_mat_nguoi": 0,
+          "G1 hướng người": {
+            "[0,30)": {
+              "so_khung": 99,
+              "mae_goc_hinh_hoc_mean": 62.330449293289696,
+              "mae_goc_hinh_hoc_per_angle": {
+                "l_knee": 94.47035934151943,
+                "r_knee": 126.4325042552519,
+                "l_hip": 103.90953651662707,
+                "r_hip": 105.0098379599467,
+                "l_elbow": 23.530818694704816,
+                "r_elbow": 18.327209026767857,
+                "l_shoulder": 11.116860130268243,
+                "r_shoulder": 15.84646842123157
+              },
+              "pck_lr_bat_bien": 0.8812260536398467,
+              "pck_mean": 0.1896551724137931,
+              "mae_goc_hinh_hoc_nhom": {
+                "knee": 110.45143179838567,
+                "hip": 104.45968723828688,
+                "elbow": 20.929013860736337,
+                "shoulder": 13.481664275749907
+              },
+              "so_khung_mat_nguoi": 0
+            },
+            "[30,60)": {
+              "so_khung": 12,
+              "mae_goc_hinh_hoc_mean": 37.35090295777644,
+              "mae_goc_hinh_hoc_per_angle": {
+                "l_knee": 1.5837420511901144,
+                "r_knee": 143.085435064764,
+                "l_hip": 7.574945086168436,
+                "r_hip": 90.51725210201205,
+                "l_elbow": 23.68683158552027,
+                "r_elbow": 10.803883497940449,
+                "l_shoulder": 12.430551814114029,
+                "r_shoulder": 9.124582460502154
+              },
+              "pck_lr_bat_bien": 0.8217821782178217,
+              "pck_mean": 0.42574257425742573,
+              "mae_goc_hinh_hoc_nhom": {
+                "knee": 72.33458855797706,
+                "hip": 49.046098594090246,
+                "elbow": 17.24535754173036,
+                "shoulder": 10.777567137308091
+              },
+              "so_khung_mat_nguoi": 0
+            },
+            "[60,90]": {
+              "so_khung": 515,
+              "mae_goc_hinh_hoc_mean": 15.779015884532198,
+              "mae_goc_hinh_hoc_per_angle": {
+                "l_knee": 9.795057333617308,
+                "r_knee": 10.561076717116794,
+                "l_hip": 10.016265599372232,
+                "r_hip": 13.10664499581403,
+                "l_elbow": 19.209332365717902,
+                "r_elbow": 31.76342458605395,
+                "l_shoulder": 10.713733944873681,
+                "r_shoulder": 21.066591533691675
+              },
+              "pck_lr_bat_bien": 0.9914658634538153,
+              "pck_mean": 0.9460341365461847,
+              "mae_goc_hinh_hoc_nhom": {
+                "knee": 10.178067025367051,
+                "hip": 11.561455297593131,
+                "elbow": 25.486378475885928,
+                "shoulder": 15.890162739282678
+              },
+              "so_khung_mat_nguoi": 0
+            }
+          },
+          "lệch có hướng": {
+            "l_knee": {
+              "so_cap": 410,
+              "trung_binh": -11.359826180774348,
+              "do_lech_chuan": 44.47807303586556
+            },
+            "r_knee": {
+              "so_cap": 262,
+              "trung_binh": -25.22452138448271,
+              "do_lech_chuan": 62.15104837710195
+            },
+            "l_hip": {
+              "so_cap": 441,
+              "trung_binh": -6.19107707293306,
+              "do_lech_chuan": 44.566634191774504
+            },
+            "r_hip": {
+              "so_cap": 262,
+              "trung_binh": -15.250571679058503,
+              "do_lech_chuan": 54.856333194618195
+            },
+            "l_elbow": {
+              "so_cap": 590,
+              "trung_binh": -2.3453858012540625,
+              "do_lech_chuan": 31.450702790845114
+            },
+            "r_elbow": {
+              "so_cap": 397,
+              "trung_binh": -14.203473306277226,
+              "do_lech_chuan": 39.346592496626926
+            },
+            "l_shoulder": {
+              "so_cap": 477,
+              "trung_binh": -7.119873209122291,
+              "do_lech_chuan": 13.104764582233484
+            },
+            "r_shoulder": {
+              "so_cap": 284,
+              "trung_binh": -15.724335048125125,
+              "do_lech_chuan": 25.700020140716283
+            }
+          },
+          "G6 chi co ngắn": {
+            "<0,05": {
+              "so_cap": 3,
+              "mae": 23.62487126899965
+            },
+            "0,05–0,10": {
+              "so_cap": 350,
+              "mae": 55.99259776601786
+            },
+            "0,10–0,20": {
+              "so_cap": 1619,
+              "mae": 23.481866316522648
+            },
+            "≥0,20": {
+              "so_cap": 1151,
+              "mae": 10.859480957933044
+            }
+          }
+        },
+        "jumpingjack": {
+          "so_khung": 241,
+          "mae_goc_hinh_hoc_mean": 7.017484289947939,
+          "mae_goc_hinh_hoc_per_angle": {
+            "l_knee": 4.614112479816741,
+            "r_knee": 4.406061887043329,
+            "l_hip": 4.520577998262387,
+            "r_hip": 4.57564770294027,
+            "l_elbow": 10.3972955869314,
+            "r_elbow": 13.026435788228184,
+            "l_shoulder": 7.297324492838375,
+            "r_shoulder": 7.302418383522831
+          },
+          "pck_lr_bat_bien": 0.9996418338108882,
+          "pck_mean": 0.5297277936962751,
+          "mae_goc_hinh_hoc_nhom": {
+            "knee": 4.510087183430035,
+            "hip": 4.548112850601328,
+            "elbow": 11.711865687579792,
+            "shoulder": 7.2998714381806025
+          },
+          "so_khung_mat_nguoi": 0,
+          "G1 hướng người": {
+            "[0,30)": {
+              "so_khung": 241,
+              "mae_goc_hinh_hoc_mean": 7.017484289947939,
+              "mae_goc_hinh_hoc_per_angle": {
+                "l_knee": 4.614112479816741,
+                "r_knee": 4.406061887043329,
+                "l_hip": 4.520577998262387,
+                "r_hip": 4.57564770294027,
+                "l_elbow": 10.3972955869314,
+                "r_elbow": 13.026435788228184,
+                "l_shoulder": 7.297324492838375,
+                "r_shoulder": 7.302418383522831
+              },
+              "pck_lr_bat_bien": 0.9996418338108882,
+              "pck_mean": 0.5297277936962751,
+              "mae_goc_hinh_hoc_nhom": {
+                "knee": 4.510087183430035,
+                "hip": 4.548112850601328,
+                "elbow": 11.711865687579792,
+                "shoulder": 7.2998714381806025
+              },
+              "so_khung_mat_nguoi": 0
+            },
+            "[30,60)": {
+              "so_khung": 0,
+              "mae_goc_hinh_hoc_mean": null
+            },
+            "[60,90]": {
+              "so_khung": 0,
+              "mae_goc_hinh_hoc_mean": null
+            }
+          },
+          "lệch có hướng": {
+            "l_knee": {
+              "so_cap": 213,
+              "trung_binh": 1.4807979727652967,
+              "do_lech_chuan": 6.024712846689766
+            },
+            "r_knee": {
+              "so_cap": 209,
+              "trung_binh": 1.5431586230550753,
+              "do_lech_chuan": 5.979349577554685
+            },
+            "l_hip": {
+              "so_cap": 241,
+              "trung_binh": -0.06811311039694655,
+              "do_lech_chuan": 5.621760079610674
+            },
+            "r_hip": {
+              "so_cap": 241,
+              "trung_binh": -0.5335911880006317,
+              "do_lech_chuan": 5.871346501004323
+            },
+            "l_elbow": {
+              "so_cap": 225,
+              "trung_binh": -1.20961472833526,
+              "do_lech_chuan": 16.224493079994968
+            },
+            "r_elbow": {
+              "so_cap": 222,
+              "trung_binh": -1.6317008523874639,
+              "do_lech_chuan": 19.765846174643592
+            },
+            "l_shoulder": {
+              "so_cap": 235,
+              "trung_binh": 1.158383783737287,
+              "do_lech_chuan": 9.507224005681467
+            },
+            "r_shoulder": {
+              "so_cap": 231,
+              "trung_binh": 3.4533970957955527,
+              "do_lech_chuan": 8.954648757624856
+            }
+          },
+          "G6 chi co ngắn": {
+            "<0,05": {
+              "so_cap": 4,
+              "mae": 34.79156866038771
+            },
+            "0,05–0,10": {
+              "so_cap": 113,
+              "mae": 15.601435249659785
+            },
+            "0,10–0,20": {
+              "so_cap": 1245,
+              "mae": 7.064031017800746
+            },
+            "≥0,20": {
+              "so_cap": 455,
+              "mae": 4.46594805719745
+            }
+          }
+        }
+      },
+      "soft_0.5": {
+        "squat": {
+          "so_khung": 1415,
+          "mae_goc_hinh_hoc_mean": 13.364649521146331,
+          "mae_goc_hinh_hoc_per_angle": {
+            "l_knee": 13.948863242949606,
+            "r_knee": 10.195836467017845,
+            "l_hip": 11.67203969387288,
+            "r_hip": 10.44716137740973,
+            "l_elbow": 18.961716668100525,
+            "r_elbow": 12.104712454119776,
+            "l_shoulder": 14.864468355481776,
+            "r_shoulder": 14.722397910218517
+          },
+          "pck_lr_bat_bien": 0.9910313901345291,
+          "pck_mean": 0.5432045532942394,
+          "mae_goc_hinh_hoc_nhom": {
+            "knee": 12.072349854983726,
+            "hip": 11.059600535641305,
+            "elbow": 15.53321456111015,
+            "shoulder": 14.793433132850147
+          },
+          "so_khung_mat_nguoi": 0,
+          "G1 hướng người": {
+            "[0,30)": {
+              "so_khung": 1010,
+              "mae_goc_hinh_hoc_mean": 12.870343161069727,
+              "mae_goc_hinh_hoc_per_angle": {
+                "l_knee": 13.262657642406074,
+                "r_knee": 9.70724451778869,
+                "l_hip": 10.694568051322754,
+                "r_hip": 9.789524889206648,
+                "l_elbow": 18.191915828717878,
+                "r_elbow": 11.911219742527997,
+                "l_shoulder": 15.355635220256799,
+                "r_shoulder": 14.049979396330983
+              },
+              "pck_lr_bat_bien": 0.9959642233856894,
+              "pck_mean": 0.4977094240837696,
+              "mae_goc_hinh_hoc_nhom": {
+                "knee": 11.484951080097382,
+                "hip": 10.2420464702647,
+                "elbow": 15.051567785622938,
+                "shoulder": 14.702807308293892
+              },
+              "so_khung_mat_nguoi": 0
+            },
+            "[30,60)": {
+              "so_khung": 73,
+              "mae_goc_hinh_hoc_mean": 31.443099294581437,
+              "mae_goc_hinh_hoc_per_angle": {
+                "l_knee": 28.54279550540961,
+                "r_knee": 47.06913490855462,
+                "l_hip": 23.863776908225372,
+                "r_hip": 35.29120648730387,
+                "l_elbow": null,
+                "r_elbow": 36.03933515388735,
+                "l_shoulder": 9.170570997163905,
+                "r_shoulder": 40.12487510152535
+              },
+              "pck_lr_bat_bien": 0.9760765550239234,
+              "pck_mean": 0.8995215311004785,
+              "mae_goc_hinh_hoc_nhom": {
+                "knee": 37.805965206982115,
+                "hip": 29.57749169776462,
+                "elbow": 36.03933515388735,
+                "shoulder": 24.647723049344627
+              },
+              "so_khung_mat_nguoi": 0
+            },
+            "[60,90]": {
+              "so_khung": 0,
+              "mae_goc_hinh_hoc_mean": null
+            }
+          },
+          "lệch có hướng": {
+            "l_knee": {
+              "so_cap": 799,
+              "trung_binh": -5.31940949534087,
+              "do_lech_chuan": 18.08696931284214
+            },
+            "r_knee": {
+              "so_cap": 863,
+              "trung_binh": 2.4085251021292713,
+              "do_lech_chuan": 15.05251038762841
+            },
+            "l_hip": {
+              "so_cap": 741,
+              "trung_binh": -2.983587547308041,
+              "do_lech_chuan": 15.594628969433456
+            },
+            "r_hip": {
+              "so_cap": 698,
+              "trung_binh": 2.0980586832177193,
+              "do_lech_chuan": 15.998826160820865
+            },
+            "l_elbow": {
+              "so_cap": 461,
+              "trung_binh": -17.327802380442574,
+              "do_lech_chuan": 19.89520033199934
+            },
+            "r_elbow": {
+              "so_cap": 538,
+              "trung_binh": -4.3008266837474345,
+              "do_lech_chuan": 13.683469229121673
+            },
+            "l_shoulder": {
+              "so_cap": 680,
+              "trung_binh": -6.10537268634442,
+              "do_lech_chuan": 21.14035052630665
+            },
+            "r_shoulder": {
+              "so_cap": 698,
+              "trung_binh": -5.531105132546046,
+              "do_lech_chuan": 19.70825165227207
+            }
+          },
+          "G6 chi co ngắn": {
+            "<0,05": {
+              "so_cap": 2,
+              "mae": 4.243901694554189
+            },
+            "0,05–0,10": {
+              "so_cap": 528,
+              "mae": 26.0785615134619
+            },
+            "0,10–0,20": {
+              "so_cap": 2550,
+              "mae": 11.714980021502624
+            },
+            "≥0,20": {
+              "so_cap": 2398,
+              "mae": 11.622952554957118
+            }
+          }
+        },
+        "pushup": {
+          "so_khung": 752,
+          "mae_goc_hinh_hoc_mean": 24.33739687353551,
+          "mae_goc_hinh_hoc_per_angle": {
+            "l_knee": 23.218132128772478,
+            "r_knee": 37.94916841312105,
+            "l_hip": 23.39050262528119,
+            "r_hip": 34.9697883635141,
+            "l_elbow": 22.75880576519563,
+            "r_elbow": 20.7296773335628,
+            "l_shoulder": 11.15823861463073,
+            "r_shoulder": 20.5248617442061
+          },
+          "pck_lr_bat_bien": 0.9572139303482587,
+          "pck_mean": 0.679436152570481,
+          "mae_goc_hinh_hoc_nhom": {
+            "knee": 30.583650270946762,
+            "hip": 29.180145494397642,
+            "elbow": 21.744241549379215,
+            "shoulder": 15.841550179418414
+          },
+          "so_khung_mat_nguoi": 0,
+          "G1 hướng người": {
+            "[0,30)": {
+              "so_khung": 99,
+              "mae_goc_hinh_hoc_mean": 64.86048514091664,
+              "mae_goc_hinh_hoc_per_angle": {
+                "l_knee": 102.4825883679323,
+                "r_knee": 125.8711079335349,
+                "l_hip": 107.92302737146464,
+                "r_hip": 106.56071702971279,
+                "l_elbow": 25.87927819372345,
+                "r_elbow": 20.995364617308546,
+                "l_shoulder": 10.772440138516261,
+                "r_shoulder": 18.39935747514014
+              },
+              "pck_lr_bat_bien": 0.8659003831417624,
+              "pck_mean": 0.1839080459770115,
+              "mae_goc_hinh_hoc_nhom": {
+                "knee": 114.1768481507336,
+                "hip": 107.24187220058872,
+                "elbow": 23.437321405516,
+                "shoulder": 14.585898806828201
+              },
+              "so_khung_mat_nguoi": 0
+            },
+            "[30,60)": {
+              "so_khung": 12,
+              "mae_goc_hinh_hoc_mean": 36.52048686881415,
+              "mae_goc_hinh_hoc_per_angle": {
+                "l_knee": 1.7448233210078286,
+                "r_knee": 142.2793327481415,
+                "l_hip": 7.83843588888421,
+                "r_hip": 89.45066842149608,
+                "l_elbow": 22.243681584621594,
+                "r_elbow": 9.597682445334163,
+                "l_shoulder": 13.045659784867052,
+                "r_shoulder": 5.96361075616079
+              },
+              "pck_lr_bat_bien": 0.8118811881188119,
+              "pck_mean": 0.43564356435643564,
+              "mae_goc_hinh_hoc_nhom": {
+                "knee": 72.01207803457467,
+                "hip": 48.64455215519014,
+                "elbow": 15.920682014977878,
+                "shoulder": 9.504635270513921
+              },
+              "so_khung_mat_nguoi": 0
+            },
+            "[60,90]": {
+              "so_khung": 515,
+              "mae_goc_hinh_hoc_mean": 15.595253817377827,
+              "mae_goc_hinh_hoc_per_angle": {
+                "l_knee": 9.844137593343593,
+                "r_knee": 10.501992211285073,
+                "l_hip": 10.28882082435323,
+                "r_hip": 12.776234281728883,
+                "l_elbow": 20.453808796027243,
+                "r_elbow": 27.91016914149992,
+                "l_shoulder": 11.205099948670332,
+                "r_shoulder": 21.78176774211434
+              },
+              "pck_lr_bat_bien": 0.9927208835341366,
+              "pck_mean": 0.9460341365461847,
+              "mae_goc_hinh_hoc_nhom": {
+                "knee": 10.173064902314334,
+                "hip": 11.532527553041056,
+                "elbow": 24.181988968763584,
+                "shoulder": 16.493433845392335
+              },
+              "so_khung_mat_nguoi": 0
+            }
+          },
+          "lệch có hướng": {
+            "l_knee": {
+              "so_cap": 415,
+              "trung_binh": -12.323626475942422,
+              "do_lech_chuan": 45.57601345245869
+            },
+            "r_knee": {
+              "so_cap": 257,
+              "trung_binh": -25.963334381309615,
+              "do_lech_chuan": 61.59693584785775
+            },
+            "l_hip": {
+              "so_cap": 446,
+              "trung_binh": -6.308490130491965,
+              "do_lech_chuan": 45.315789844927544
+            },
+            "r_hip": {
+              "so_cap": 257,
+              "trung_binh": -16.465813954742263,
+              "do_lech_chuan": 55.23794484234833
+            },
+            "l_elbow": {
+              "so_cap": 595,
+              "trung_binh": -3.363495280117748,
+              "do_lech_chuan": 33.27164288953698
+            },
+            "r_elbow": {
+              "so_cap": 392,
+              "trung_binh": -13.347655838731232,
+              "do_lech_chuan": 35.57600744002398
+            },
+            "l_shoulder": {
+              "so_cap": 482,
+              "trung_binh": -7.50686850666848,
+              "do_lech_chuan": 13.475238510258457
+            },
+            "r_shoulder": {
+              "so_cap": 279,
+              "trung_binh": -17.122437013001047,
+              "do_lech_chuan": 27.334213849596008
+            }
+          },
+          "G6 chi co ngắn": {
+            "<0,05": {
+              "so_cap": 3,
+              "mae": 23.64126061047973
+            },
+            "0,05–0,10": {
+              "so_cap": 350,
+              "mae": 57.93297944955054
+            },
+            "0,10–0,20": {
+              "so_cap": 1619,
+              "mae": 23.627101184404022
+            },
+            "≥0,20": {
+              "so_cap": 1151,
+              "mae": 11.277452539635542
+            }
+          }
+        },
+        "jumpingjack": {
+          "so_khung": 241,
+          "mae_goc_hinh_hoc_mean": 7.006032523876556,
+          "mae_goc_hinh_hoc_per_angle": {
+            "l_knee": 4.624787838619305,
+            "r_knee": 4.42516850847283,
+            "l_hip": 4.491802497220045,
+            "r_hip": 4.570359648072888,
+            "l_elbow": 10.34075013916477,
+            "r_elbow": 12.900434544249343,
+            "l_shoulder": 7.355568454190994,
+            "r_shoulder": 7.339388561022273
+          },
+          "pck_lr_bat_bien": 0.9996418338108882,
+          "pck_mean": 0.5308022922636103,
+          "mae_goc_hinh_hoc_nhom": {
+            "knee": 4.524978173546067,
+            "hip": 4.531081072646467,
+            "elbow": 11.620592341707056,
+            "shoulder": 7.347478507606633
+          },
+          "so_khung_mat_nguoi": 0,
+          "G1 hướng người": {
+            "[0,30)": {
+              "so_khung": 241,
+              "mae_goc_hinh_hoc_mean": 7.006032523876556,
+              "mae_goc_hinh_hoc_per_angle": {
+                "l_knee": 4.624787838619305,
+                "r_knee": 4.42516850847283,
+                "l_hip": 4.491802497220045,
+                "r_hip": 4.570359648072888,
+                "l_elbow": 10.34075013916477,
+                "r_elbow": 12.900434544249343,
+                "l_shoulder": 7.355568454190994,
+                "r_shoulder": 7.339388561022273
+              },
+              "pck_lr_bat_bien": 0.9996418338108882,
+              "pck_mean": 0.5308022922636103,
+              "mae_goc_hinh_hoc_nhom": {
+                "knee": 4.524978173546067,
+                "hip": 4.531081072646467,
+                "elbow": 11.620592341707056,
+                "shoulder": 7.347478507606633
+              },
+              "so_khung_mat_nguoi": 0
+            },
+            "[30,60)": {
+              "so_khung": 0,
+              "mae_goc_hinh_hoc_mean": null
+            },
+            "[60,90]": {
+              "so_khung": 0,
+              "mae_goc_hinh_hoc_mean": null
+            }
+          },
+          "lệch có hướng": {
+            "l_knee": {
+              "so_cap": 213,
+              "trung_binh": 1.4673611019636341,
+              "do_lech_chuan": 6.038322104252489
+            },
+            "r_knee": {
+              "so_cap": 209,
+              "trung_binh": 1.5097939492896453,
+              "do_lech_chuan": 5.999200276451163
+            },
+            "l_hip": {
+              "so_cap": 241,
+              "trung_binh": -0.05072753898123795,
+              "do_lech_chuan": 5.600795973279013
+            },
+            "r_hip": {
+              "so_cap": 241,
+              "trung_binh": -0.44269355777162284,
+              "do_lech_chuan": 5.867542645734604
+            },
+            "l_elbow": {
+              "so_cap": 225,
+              "trung_binh": -1.1273830182486517,
+              "do_lech_chuan": 16.004842449724055
+            },
+            "r_elbow": {
+              "so_cap": 222,
+              "trung_binh": -1.5395671229097156,
+              "do_lech_chuan": 19.260799787938883
+            },
+            "l_shoulder": {
+              "so_cap": 235,
+              "trung_binh": 1.1807069939259445,
+              "do_lech_chuan": 9.549604665286012
+            },
+            "r_shoulder": {
+              "so_cap": 231,
+              "trung_binh": 3.451281573035646,
+              "do_lech_chuan": 8.974709537801235
+            }
+          },
+          "G6 chi co ngắn": {
+            "<0,05": {
+              "so_cap": 4,
+              "mae": 34.888524731702674
+            },
+            "0,05–0,10": {
+              "so_cap": 113,
+              "mae": 15.50720293594454
+            },
+            "0,10–0,20": {
+              "so_cap": 1245,
+              "mae": 7.066591290476004
+            },
+            "≥0,20": {
+              "so_cap": 455,
+              "mae": 4.436636290214546
+            }
+          }
+        }
+      },
+      "soft_1.0": {
+        "squat": {
+          "so_khung": 1415,
+          "mae_goc_hinh_hoc_mean": 13.44613200461203,
+          "mae_goc_hinh_hoc_per_angle": {
+            "l_knee": 14.0271450140156,
+            "r_knee": 10.467857947016105,
+            "l_hip": 11.80506281535306,
+            "r_hip": 10.697250226495001,
+            "l_elbow": 18.66055897103512,
+            "r_elbow": 12.006137492400237,
+            "l_shoulder": 14.716508243422393,
+            "r_shoulder": 15.188535327158718
+          },
+          "pck_lr_bat_bien": 0.9908589168678855,
+          "pck_mean": 0.5439806829941359,
+          "mae_goc_hinh_hoc_nhom": {
+            "knee": 12.247501480515853,
+            "hip": 11.251156520924031,
+            "elbow": 15.333348231717679,
+            "shoulder": 14.952521785290555
+          },
+          "so_khung_mat_nguoi": 0,
+          "G1 hướng người": {
+            "[0,30)": {
+              "so_khung": 1010,
+              "mae_goc_hinh_hoc_mean": 12.94354174295929,
+              "mae_goc_hinh_hoc_per_angle": {
+                "l_knee": 13.182148514716221,
+                "r_knee": 10.150978375311176,
+                "l_hip": 10.675084163543996,
+                "r_hip": 10.137295625182476,
+                "l_elbow": 17.879862416286226,
+                "r_elbow": 11.817684978425515,
+                "l_shoulder": 15.046020122838282,
+                "r_shoulder": 14.659259747370418
+              },
+              "pck_lr_bat_bien": 0.9958551483420593,
+              "pck_mean": 0.4985820244328098,
+              "mae_goc_hinh_hoc_nhom": {
+                "knee": 11.666563445013699,
+                "hip": 10.406189894363237,
+                "elbow": 14.84877369735587,
+                "shoulder": 14.85263993510435
+              },
+              "so_khung_mat_nguoi": 0
+            },
+            "[30,60)": {
+              "so_khung": 73,
+              "mae_goc_hinh_hoc_mean": 30.573065776400803,
+              "mae_goc_hinh_hoc_per_angle": {
+                "l_knee": 29.137214195425248,
+                "r_knee": 48.33187134871999,
+                "l_hip": 26.139051268856882,
+                "r_hip": 30.767201989328125,
+                "l_elbow": null,
+                "r_elbow": 34.646480312901815,
+                "l_shoulder": 10.830754948423685,
+                "r_shoulder": 34.1588863711499
+              },
+              "pck_lr_bat_bien": 0.9736842105263158,
+              "pck_mean": 0.9090909090909091,
+              "mae_goc_hinh_hoc_nhom": {
+                "knee": 38.73454277207262,
+                "hip": 28.453126629092502,
+                "elbow": 34.646480312901815,
+                "shoulder": 22.49482065978679
+              },
+              "so_khung_mat_nguoi": 0
+            },
+            "[60,90]": {
+              "so_khung": 0,
+              "mae_goc_hinh_hoc_mean": null
+            }
+          },
+          "lệch có hướng": {
+            "l_knee": {
+              "so_cap": 798,
+              "trung_binh": -5.2487660553003845,
+              "do_lech_chuan": 18.365906964682825
+            },
+            "r_knee": {
+              "so_cap": 864,
+              "trung_binh": 2.1446472685429407,
+              "do_lech_chuan": 15.299789952077893
+            },
+            "l_hip": {
+              "so_cap": 739,
+              "trung_binh": -2.9004463398767544,
+              "do_lech_chuan": 16.057296584544016
+            },
+            "r_hip": {
+              "so_cap": 700,
+              "trung_binh": 1.8615998837908116,
+              "do_lech_chuan": 16.521809844826127
+            },
+            "l_elbow": {
+              "so_cap": 461,
+              "trung_binh": -17.30106827035523,
+              "do_lech_chuan": 18.882707819514884
+            },
+            "r_elbow": {
+              "so_cap": 538,
+              "trung_binh": -4.022288337335849,
+              "do_lech_chuan": 13.688738731989439
+            },
+            "l_shoulder": {
+              "so_cap": 678,
+              "trung_binh": -6.020480495745631,
+              "do_lech_chuan": 20.61438969151717
+            },
+            "r_shoulder": {
+              "so_cap": 700,
+              "trung_binh": -5.824044450093273,
+              "do_lech_chuan": 19.96395177215938
+            }
+          },
+          "G6 chi co ngắn": {
+            "<0,05": {
+              "so_cap": 2,
+              "mae": 4.09055987735519
+            },
+            "0,05–0,10": {
+              "so_cap": 528,
+              "mae": 25.740764554334948
+            },
+            "0,10–0,20": {
+              "so_cap": 2550,
+              "mae": 11.812298045651266
+            },
+            "≥0,20": {
+              "so_cap": 2398,
+              "mae": 11.843548674001035
+            }
+          }
+        },
+        "pushup": {
+          "so_khung": 752,
+          "mae_goc_hinh_hoc_mean": 24.814871337652054,
+          "mae_goc_hinh_hoc_per_angle": {
+            "l_knee": 22.32345350033741,
+            "r_knee": 35.908078109076676,
+            "l_hip": 22.936604009769443,
+            "r_hip": 33.6165304265427,
+            "l_elbow": 22.843632907887706,
+            "r_elbow": 24.325346937097798,
+            "l_shoulder": 12.352718817965412,
+            "r_shoulder": 24.212605992539277
+          },
+          "pck_lr_bat_bien": 0.9439469320066335,
+          "pck_mean": 0.6769485903814262,
+          "mae_goc_hinh_hoc_nhom": {
+            "knee": 29.115765804707046,
+            "hip": 28.276567218156075,
+            "elbow": 23.58448992249275,
+            "shoulder": 18.282662405252346
+          },
+          "so_khung_mat_nguoi": 0,
+          "G1 hướng người": {
+            "[0,30)": {
+              "so_khung": 99,
+              "mae_goc_hinh_hoc_mean": 64.72314064712344,
+              "mae_goc_hinh_hoc_per_angle": {
+                "l_knee": 95.43498827698583,
+                "r_knee": 118.62648446003433,
+                "l_hip": 104.24922952309436,
+                "r_hip": 100.68532263950837,
+                "l_elbow": 32.317086275276324,
+                "r_elbow": 27.47918215989584,
+                "l_shoulder": 14.96900926015635,
+                "r_shoulder": 24.02382258203619
+              },
+              "pck_lr_bat_bien": 0.7950191570881227,
+              "pck_mean": 0.16762452107279693,
+              "mae_goc_hinh_hoc_nhom": {
+                "knee": 107.03073636851008,
+                "hip": 102.46727608130136,
+                "elbow": 29.898134217586083,
+                "shoulder": 19.49641592109627
+              },
+              "so_khung_mat_nguoi": 0
+            },
+            "[30,60)": {
+              "so_khung": 12,
+              "mae_goc_hinh_hoc_mean": 35.60699873923432,
+              "mae_goc_hinh_hoc_per_angle": {
+                "l_knee": 1.9820667788221158,
+                "r_knee": 140.3515332686976,
+                "l_hip": 8.460314823897752,
+                "r_hip": 87.50821641845967,
+                "l_elbow": 18.316560875323574,
+                "r_elbow": 11.32366337120689,
+                "l_shoulder": 12.344481742755688,
+                "r_shoulder": 4.5691526347112585
+              },
+              "pck_lr_bat_bien": 0.7920792079207921,
+              "pck_mean": 0.44554455445544555,
+              "mae_goc_hinh_hoc_nhom": {
+                "knee": 71.16680002375986,
+                "hip": 47.98426562117871,
+                "elbow": 14.820112123265233,
+                "shoulder": 8.456817188733474
+              },
+              "so_khung_mat_nguoi": 0
+            },
+            "[60,90]": {
+              "so_khung": 515,
+              "mae_goc_hinh_hoc_mean": 16.253306117216326,
+              "mae_goc_hinh_hoc_per_angle": {
+                "l_knee": 9.883707916641143,
+                "r_knee": 10.443013605473258,
+                "l_hip": 10.225994472145395,
+                "r_hip": 13.123971538251952,
+                "l_elbow": 19.0254422621383,
+                "r_elbow": 31.25005942541214,
+                "l_shoulder": 11.651032785581684,
+                "r_shoulder": 24.42322693208672
+              },
+              "pck_lr_bat_bien": 0.9927208835341366,
+              "pck_mean": 0.947289156626506,
+              "mae_goc_hinh_hoc_nhom": {
+                "knee": 10.1633607610572,
+                "hip": 11.674983005198673,
+                "elbow": 25.13775084377522,
+                "shoulder": 18.037129858834202
+              },
+              "so_khung_mat_nguoi": 0
+            }
+          },
+          "lệch có hướng": {
+            "l_knee": {
+              "so_cap": 412,
+              "trung_binh": -11.668890056970552,
+              "do_lech_chuan": 42.75344255040298
+            },
+            "r_knee": {
+              "so_cap": 260,
+              "trung_binh": -23.557893625305418,
+              "do_lech_chuan": 58.60368871220919
+            },
+            "l_hip": {
+              "so_cap": 443,
+              "trung_binh": -6.10570101569634,
+              "do_lech_chuan": 43.90064006183918
+            },
+            "r_hip": {
+              "so_cap": 260,
+              "trung_binh": -14.561044165324693,
+              "do_lech_chuan": 53.15605588430883
+            },
+            "l_elbow": {
+              "so_cap": 592,
+              "trung_binh": -2.964161980086943,
+              "do_lech_chuan": 32.09534218339358
+            },
+            "r_elbow": {
+              "so_cap": 395,
+              "trung_binh": -17.21426409140324,
+              "do_lech_chuan": 38.649417663034455
+            },
+            "l_shoulder": {
+              "so_cap": 479,
+              "trung_binh": -9.332299190546443,
+              "do_lech_chuan": 13.931718944927246
+            },
+            "r_shoulder": {
+              "so_cap": 282,
+              "trung_binh": -20.65329399126986,
+              "do_lech_chuan": 31.0953323633368
+            }
+          },
+          "G6 chi co ngắn": {
+            "<0,05": {
+              "so_cap": 3,
+              "mae": 23.615425044776625
+            },
+            "0,05–0,10": {
+              "so_cap": 350,
+              "mae": 58.634242679905924
+            },
+            "0,10–0,20": {
+              "so_cap": 1619,
+              "mae": 23.452174735769628
+            },
+            "≥0,20": {
+              "so_cap": 1151,
+              "mae": 12.814530367280748
+            }
+          }
+        },
+        "jumpingjack": {
+          "so_khung": 241,
+          "mae_goc_hinh_hoc_mean": 7.016670950212392,
+          "mae_goc_hinh_hoc_per_angle": {
+            "l_knee": 4.452475779623906,
+            "r_knee": 4.545365576580615,
+            "l_hip": 4.470253502768809,
+            "r_hip": 4.530232958196012,
+            "l_elbow": 10.356823376994342,
+            "r_elbow": 12.626213604400593,
+            "l_shoulder": 7.586770387572077,
+            "r_shoulder": 7.565232415562778
+          },
+          "pck_lr_bat_bien": 0.9996418338108882,
+          "pck_mean": 0.5322349570200573,
+          "mae_goc_hinh_hoc_nhom": {
+            "knee": 4.498920678102261,
+            "hip": 4.500243230482411,
+            "elbow": 11.491518490697468,
+            "shoulder": 7.576001401567428
+          },
+          "so_khung_mat_nguoi": 0,
+          "G1 hướng người": {
+            "[0,30)": {
+              "so_khung": 241,
+              "mae_goc_hinh_hoc_mean": 7.016670950212392,
+              "mae_goc_hinh_hoc_per_angle": {
+                "l_knee": 4.452475779623906,
+                "r_knee": 4.545365576580615,
+                "l_hip": 4.470253502768809,
+                "r_hip": 4.530232958196012,
+                "l_elbow": 10.356823376994342,
+                "r_elbow": 12.626213604400593,
+                "l_shoulder": 7.586770387572077,
+                "r_shoulder": 7.565232415562778
+              },
+              "pck_lr_bat_bien": 0.9996418338108882,
+              "pck_mean": 0.5322349570200573,
+              "mae_goc_hinh_hoc_nhom": {
+                "knee": 4.498920678102261,
+                "hip": 4.500243230482411,
+                "elbow": 11.491518490697468,
+                "shoulder": 7.576001401567428
+              },
+              "so_khung_mat_nguoi": 0
+            },
+            "[30,60)": {
+              "so_khung": 0,
+              "mae_goc_hinh_hoc_mean": null
+            },
+            "[60,90]": {
+              "so_khung": 0,
+              "mae_goc_hinh_hoc_mean": null
+            }
+          },
+          "lệch có hướng": {
+            "l_knee": {
+              "so_cap": 212,
+              "trung_binh": 1.2206024516230691,
+              "do_lech_chuan": 5.863102545857734
+            },
+            "r_knee": {
+              "so_cap": 210,
+              "trung_binh": 1.5753378089172942,
+              "do_lech_chuan": 6.112994880801524
+            },
+            "l_hip": {
+              "so_cap": 241,
+              "trung_binh": 0.058030170930450535,
+              "do_lech_chuan": 5.584181326885529
+            },
+            "r_hip": {
+              "so_cap": 241,
+              "trung_binh": -0.26917292088882205,
+              "do_lech_chuan": 5.818135993101019
+            },
+            "l_elbow": {
+              "so_cap": 225,
+              "trung_binh": -0.9022298647709424,
+              "do_lech_chuan": 15.808810376668227
+            },
+            "r_elbow": {
+              "so_cap": 222,
+              "trung_binh": -1.313849495180281,
+              "do_lech_chuan": 18.139563913555737
+            },
+            "l_shoulder": {
+              "so_cap": 234,
+              "trung_binh": 1.3411734271940845,
+              "do_lech_chuan": 9.726065433785712
+            },
+            "r_shoulder": {
+              "so_cap": 232,
+              "trung_binh": 3.4374276054340305,
+              "do_lech_chuan": 9.225273520882512
+            }
+          },
+          "G6 chi co ngắn": {
+            "<0,05": {
+              "so_cap": 4,
+              "mae": 34.747202959772196
+            },
+            "0,05–0,10": {
+              "so_cap": 113,
+              "mae": 15.307376957065523
+            },
+            "0,10–0,20": {
+              "so_cap": 1245,
+              "mae": 7.121839107503192
+            },
+            "≥0,20": {
+              "so_cap": 455,
+              "mae": 4.38659263237108
+            }
+          }
+        }
+      }
+    },
+    "N3_b4000_p0.5_s0": {
+      "argmax": {
+        "squat": {
+          "so_khung": 1415,
+          "mae_goc_hinh_hoc_mean": 13.518132336825987,
+          "mae_goc_hinh_hoc_per_angle": {
+            "l_knee": 13.681225208241894,
+            "r_knee": 11.435098949280992,
+            "l_hip": 10.98739925928047,
+            "r_hip": 11.575327978611725,
+            "l_elbow": 18.21088005502812,
+            "r_elbow": 12.897362881597662,
+            "l_shoulder": 14.00137193437797,
+            "r_shoulder": 15.35639242818906
+          },
+          "pck_lr_bat_bien": 0.9884442911348741,
+          "pck_mean": 0.5393239047947568,
+          "mae_goc_hinh_hoc_nhom": {
+            "knee": 12.558162078761443,
+            "hip": 11.281363618946099,
+            "elbow": 15.554121468312891,
+            "shoulder": 14.678882181283516
+          },
+          "so_khung_mat_nguoi": 0,
+          "G1 hướng người": {
+            "[0,30)": {
+              "so_khung": 1010,
+              "mae_goc_hinh_hoc_mean": 13.129242454622837,
+              "mae_goc_hinh_hoc_per_angle": {
+                "l_knee": 13.06451942892333,
+                "r_knee": 11.401611301653098,
+                "l_hip": 9.88775010928982,
+                "r_hip": 11.148679745564687,
+                "l_elbow": 17.471039360594567,
+                "r_elbow": 12.744086344904732,
+                "l_shoulder": 14.299570890378115,
+                "r_shoulder": 15.016682455674347
+              },
+              "pck_lr_bat_bien": 0.9949825479930192,
+              "pck_mean": 0.493891797556719,
+              "mae_goc_hinh_hoc_nhom": {
+                "knee": 12.233065365288214,
+                "hip": 10.518214927427254,
+                "elbow": 15.107562852749648,
+                "shoulder": 14.658126673026231
+              },
+              "so_khung_mat_nguoi": 0
+            },
+            "[30,60)": {
+              "so_khung": 73,
+              "mae_goc_hinh_hoc_mean": 25.564545178229128,
+              "mae_goc_hinh_hoc_per_angle": {
+                "l_knee": 25.549181844807602,
+                "r_knee": 17.819828633458002,
+                "l_hip": 23.462729271243358,
+                "r_hip": 31.713124578431984,
+                "l_elbow": null,
+                "r_elbow": 38.143350112087134,
+                "l_shoulder": 10.872898676692254,
+                "r_shoulder": 31.390703130883548
+              },
+              "pck_lr_bat_bien": 0.9856459330143541,
+              "pck_mean": 0.9090909090909091,
+              "mae_goc_hinh_hoc_nhom": {
+                "knee": 21.684505239132804,
+                "hip": 27.58792692483767,
+                "elbow": 38.143350112087134,
+                "shoulder": 21.1318009037879
+              },
+              "so_khung_mat_nguoi": 0
+            },
+            "[60,90]": {
+              "so_khung": 0,
+              "mae_goc_hinh_hoc_mean": null
+            }
+          },
+          "lệch có hướng": {
+            "l_knee": {
+              "so_cap": 795,
+              "trung_binh": -5.874298094085407,
+              "do_lech_chuan": 17.971631564669604
+            },
+            "r_knee": {
+              "so_cap": 867,
+              "trung_binh": 4.337410832885469,
+              "do_lech_chuan": 15.515075290893028
+            },
+            "l_hip": {
+              "so_cap": 716,
+              "trung_binh": -3.2216936803577956,
+              "do_lech_chuan": 14.807827047332323
+            },
+            "r_hip": {
+              "so_cap": 723,
+              "trung_binh": 2.6274682351453356,
+              "do_lech_chuan": 16.552047365805493
+            },
+            "l_elbow": {
+              "so_cap": 445,
+              "trung_binh": -16.270333959389493,
+              "do_lech_chuan": 18.4894730655333
+            },
+            "r_elbow": {
+              "so_cap": 554,
+              "trung_binh": -4.002261321427835,
+              "do_lech_chuan": 14.845771921076812
+            },
+            "l_shoulder": {
+              "so_cap": 655,
+              "trung_binh": -5.020395210604818,
+              "do_lech_chuan": 17.893858276770597
+            },
+            "r_shoulder": {
+              "so_cap": 723,
+              "trung_binh": -6.489509074150962,
+              "do_lech_chuan": 19.960580944676664
+            }
+          },
+          "G6 chi co ngắn": {
+            "<0,05": {
+              "so_cap": 2,
+              "mae": 4.702166844755649
+            },
+            "0,05–0,10": {
+              "so_cap": 528,
+              "mae": 23.88824826754123
+            },
+            "0,10–0,20": {
+              "so_cap": 2550,
+              "mae": 12.000501210650947
+            },
+            "≥0,20": {
+              "so_cap": 2398,
+              "mae": 12.229198634336827
+            }
+          }
+        },
+        "pushup": {
+          "so_khung": 752,
+          "mae_goc_hinh_hoc_mean": 24.934006805643925,
+          "mae_goc_hinh_hoc_per_angle": {
+            "l_knee": 25.84630494182425,
+            "r_knee": 31.8469763469731,
+            "l_hip": 24.02950731181008,
+            "r_hip": 32.29376518702842,
+            "l_elbow": 24.2505450928185,
+            "r_elbow": 25.13631824719194,
+            "l_shoulder": 13.32550433274373,
+            "r_shoulder": 22.743132984761395
+          },
+          "pck_lr_bat_bien": 0.9588723051409619,
+          "pck_mean": 0.6991708126036484,
+          "mae_goc_hinh_hoc_nhom": {
+            "knee": 28.846640644398676,
+            "hip": 28.16163624941925,
+            "elbow": 24.693431670005218,
+            "shoulder": 18.03431865875256
+          },
+          "so_khung_mat_nguoi": 0,
+          "G1 hướng người": {
+            "[0,30)": {
+              "so_khung": 99,
+              "mae_goc_hinh_hoc_mean": 61.54976409561476,
+              "mae_goc_hinh_hoc_per_angle": {
+                "l_knee": 113.09776173761756,
+                "r_knee": 105.48570003894937,
+                "l_hip": 112.66965876902479,
+                "r_hip": 96.29562246264167,
+                "l_elbow": 15.027403222219533,
+                "r_elbow": 18.524293776127458,
+                "l_shoulder": 12.547803908096608,
+                "r_shoulder": 18.749868850241135
+              },
+              "pck_lr_bat_bien": 0.8716475095785441,
+              "pck_mean": 0.23467432950191572,
+              "mae_goc_hinh_hoc_nhom": {
+                "knee": 109.29173088828347,
+                "hip": 104.48264061583323,
+                "elbow": 16.775848499173495,
+                "shoulder": 15.648836379168872
+              },
+              "so_khung_mat_nguoi": 0
+            },
+            "[30,60)": {
+              "so_khung": 12,
+              "mae_goc_hinh_hoc_mean": 20.54011031547649,
+              "mae_goc_hinh_hoc_per_angle": {
+                "l_knee": 0.9440240696769138,
+                "r_knee": 20.058215585199477,
+                "l_hip": 9.135420611645586,
+                "r_hip": 30.504412973051203,
+                "l_elbow": 37.46436600852197,
+                "r_elbow": 39.27583036438347,
+                "l_shoulder": 5.433372576353738,
+                "r_shoulder": 21.505240334979533
+              },
+              "pck_lr_bat_bien": 0.8316831683168316,
+              "pck_mean": 0.5346534653465347,
+              "mae_goc_hinh_hoc_nhom": {
+                "knee": 10.501119827438195,
+                "hip": 19.819916792348394,
+                "elbow": 38.37009818645272,
+                "shoulder": 13.469306455666636
+              },
+              "so_khung_mat_nguoi": 0
+            },
+            "[60,90]": {
+              "so_khung": 515,
+              "mae_goc_hinh_hoc_mean": 18.150226936464676,
+              "mae_goc_hinh_hoc_per_angle": {
+                "l_knee": 11.08657370421674,
+                "r_knee": 9.478780099476639,
+                "l_hip": 10.232555947082123,
+                "r_hip": 12.809896738689249,
+                "l_elbow": 25.52828266384708,
+                "r_elbow": 37.34420827833829,
+                "l_shoulder": 13.743503420153823,
+                "r_shoulder": 24.978014639913468
+              },
+              "pck_lr_bat_bien": 0.992218875502008,
+              "pck_mean": 0.9515562248995983,
+              "mae_goc_hinh_hoc_nhom": {
+                "knee": 10.282676901846688,
+                "hip": 11.521226342885686,
+                "elbow": 31.436245471092686,
+                "shoulder": 19.360759030033645
+              },
+              "so_khung_mat_nguoi": 0
+            }
+          },
+          "lệch có hướng": {
+            "l_knee": {
+              "so_cap": 414,
+              "trung_binh": -14.167898639519851,
+              "do_lech_chuan": 49.32801618266633
+            },
+            "r_knee": {
+              "so_cap": 258,
+              "trung_binh": -19.825044745518227,
+              "do_lech_chuan": 55.761864440763
+            },
+            "l_hip": {
+              "so_cap": 445,
+              "trung_binh": -7.305192755835393,
+              "do_lech_chuan": 46.64320705422572
+            },
+            "r_hip": {
+              "so_cap": 258,
+              "trung_binh": -14.07125148365614,
+              "do_lech_chuan": 53.651465025154394
+            },
+            "l_elbow": {
+              "so_cap": 596,
+              "trung_binh": 0.42490215478508137,
+              "do_lech_chuan": 33.95952189433177
+            },
+            "r_elbow": {
+              "so_cap": 391,
+              "trung_binh": -12.980066868871884,
+              "do_lech_chuan": 39.19628039085371
+            },
+            "l_shoulder": {
+              "so_cap": 482,
+              "trung_binh": -7.377549350102062,
+              "do_lech_chuan": 16.34823216629997
+            },
+            "r_shoulder": {
+              "so_cap": 279,
+              "trung_binh": -16.80235726350313,
+              "do_lech_chuan": 26.41204213416658
+            }
+          },
+          "G6 chi co ngắn": {
+            "<0,05": {
+              "so_cap": 3,
+              "mae": 30.389264116972736
+            },
+            "0,05–0,10": {
+              "so_cap": 350,
+              "mae": 53.598726673854046
+            },
+            "0,10–0,20": {
+              "so_cap": 1619,
+              "mae": 26.438178175473343
+            },
+            "≥0,20": {
+              "so_cap": 1151,
+              "mae": 11.587777777806005
+            }
+          }
+        },
+        "jumpingjack": {
+          "so_khung": 241,
+          "mae_goc_hinh_hoc_mean": 7.753578400818546,
+          "mae_goc_hinh_hoc_per_angle": {
+            "l_knee": 5.422349135201683,
+            "r_knee": 4.694067075934559,
+            "l_hip": 4.574189002590651,
+            "r_hip": 5.038172721725151,
+            "l_elbow": 12.552503108893774,
+            "r_elbow": 13.340123542886753,
+            "l_shoulder": 8.524618885495501,
+            "r_shoulder": 7.882603733820304
+          },
+          "pck_lr_bat_bien": 0.9992836676217765,
+          "pck_mean": 0.5297277936962751,
+          "mae_goc_hinh_hoc_nhom": {
+            "knee": 5.058208105568121,
+            "hip": 4.806180862157901,
+            "elbow": 12.946313325890262,
+            "shoulder": 8.203611309657902
+          },
+          "so_khung_mat_nguoi": 0,
+          "G1 hướng người": {
+            "[0,30)": {
+              "so_khung": 241,
+              "mae_goc_hinh_hoc_mean": 7.753578400818546,
+              "mae_goc_hinh_hoc_per_angle": {
+                "l_knee": 5.422349135201683,
+                "r_knee": 4.694067075934559,
+                "l_hip": 4.574189002590651,
+                "r_hip": 5.038172721725151,
+                "l_elbow": 12.552503108893774,
+                "r_elbow": 13.340123542886753,
+                "l_shoulder": 8.524618885495501,
+                "r_shoulder": 7.882603733820304
+              },
+              "pck_lr_bat_bien": 0.9992836676217765,
+              "pck_mean": 0.5297277936962751,
+              "mae_goc_hinh_hoc_nhom": {
+                "knee": 5.058208105568121,
+                "hip": 4.806180862157901,
+                "elbow": 12.946313325890262,
+                "shoulder": 8.203611309657902
+              },
+              "so_khung_mat_nguoi": 0
+            },
+            "[30,60)": {
+              "so_khung": 0,
+              "mae_goc_hinh_hoc_mean": null
+            },
+            "[60,90]": {
+              "so_khung": 0,
+              "mae_goc_hinh_hoc_mean": null
+            }
+          },
+          "lệch có hướng": {
+            "l_knee": {
+              "so_cap": 212,
+              "trung_binh": 1.3286356151424226,
+              "do_lech_chuan": 7.244434317730047
+            },
+            "r_knee": {
+              "so_cap": 210,
+              "trung_binh": 0.7171947882294281,
+              "do_lech_chuan": 6.858123752892244
+            },
+            "l_hip": {
+              "so_cap": 241,
+              "trung_binh": 0.834798027831078,
+              "do_lech_chuan": 5.877796287819242
+            },
+            "r_hip": {
+              "so_cap": 241,
+              "trung_binh": -0.8667826402517279,
+              "do_lech_chuan": 6.282419253561573
+            },
+            "l_elbow": {
+              "so_cap": 224,
+              "trung_binh": -2.451265489045955,
+              "do_lech_chuan": 18.69239248638478
+            },
+            "r_elbow": {
+              "so_cap": 223,
+              "trung_binh": -2.007525168558641,
+              "do_lech_chuan": 18.19130607314481
+            },
+            "l_shoulder": {
+              "so_cap": 234,
+              "trung_binh": 0.1168624643018993,
+              "do_lech_chuan": 11.11042086104142
+            },
+            "r_shoulder": {
+              "so_cap": 232,
+              "trung_binh": 3.418956845419843,
+              "do_lech_chuan": 9.939772469841648
+            }
+          },
+          "G6 chi co ngắn": {
+            "<0,05": {
+              "so_cap": 4,
+              "mae": 39.93902038792233
+            },
+            "0,05–0,10": {
+              "so_cap": 113,
+              "mae": 16.49032349177586
+            },
+            "0,10–0,20": {
+              "so_cap": 1245,
+              "mae": 7.9419594342440005
+            },
+            "≥0,20": {
+              "so_cap": 455,
+              "mae": 4.7276973149916195
+            }
+          }
+        }
+      },
+      "soft_0.25": {
+        "squat": {
+          "so_khung": 1415,
+          "mae_goc_hinh_hoc_mean": 13.307034669695003,
+          "mae_goc_hinh_hoc_per_angle": {
+            "l_knee": 13.472587461115666,
+            "r_knee": 10.999876290848066,
+            "l_hip": 10.803651552367905,
+            "r_hip": 11.012285164974692,
+            "l_elbow": 18.217116707439015,
+            "r_elbow": 12.430295414593136,
+            "l_shoulder": 14.262528573970298,
+            "r_shoulder": 15.25793619225125
+          },
+          "pck_lr_bat_bien": 0.989047947568127,
+          "pck_mean": 0.5394101414280786,
+          "mae_goc_hinh_hoc_nhom": {
+            "knee": 12.236231875981865,
+            "hip": 10.907968358671297,
+            "elbow": 15.323706061016075,
+            "shoulder": 14.760232383110775
+          },
+          "so_khung_mat_nguoi": 0,
+          "G1 hướng người": {
+            "[0,30)": {
+              "so_khung": 1010,
+              "mae_goc_hinh_hoc_mean": 12.848851143495224,
+              "mae_goc_hinh_hoc_per_angle": {
+                "l_knee": 12.795931561052017,
+                "r_knee": 10.770754322888612,
+                "l_hip": 9.674314702215188,
+                "r_hip": 10.5612988627658,
+                "l_elbow": 17.406297013162895,
+                "r_elbow": 12.256595719123046,
+                "l_shoulder": 14.617372617594546,
+                "r_shoulder": 14.708244349159697
+              },
+              "pck_lr_bat_bien": 0.9955279232111692,
+              "pck_mean": 0.49356457242582896,
+              "mae_goc_hinh_hoc_nhom": {
+                "knee": 11.783342941970314,
+                "hip": 10.117806782490494,
+                "elbow": 14.83144636614297,
+                "shoulder": 14.662808483377122
+              },
+              "so_khung_mat_nguoi": 0
+            },
+            "[30,60)": {
+              "so_khung": 73,
+              "mae_goc_hinh_hoc_mean": 27.72993772140839,
+              "mae_goc_hinh_hoc_per_angle": {
+                "l_knee": 25.17275084947156,
+                "r_knee": 28.59380534870853,
+                "l_hip": 23.682054229548005,
+                "r_hip": 31.193922188822622,
+                "l_elbow": null,
+                "r_elbow": 35.086392148352076,
+                "l_shoulder": 10.523993114357717,
+                "r_shoulder": 39.856646170598225
+              },
+              "pck_lr_bat_bien": 0.9856459330143541,
+              "pck_mean": 0.9138755980861244,
+              "mae_goc_hinh_hoc_nhom": {
+                "knee": 26.88327809909004,
+                "hip": 27.437988209185313,
+                "elbow": 35.086392148352076,
+                "shoulder": 25.19031964247797
+              },
+              "so_khung_mat_nguoi": 0
+            },
+            "[60,90]": {
+              "so_khung": 0,
+              "mae_goc_hinh_hoc_mean": null
+            }
+          },
+          "lệch có hướng": {
+            "l_knee": {
+              "so_cap": 796,
+              "trung_binh": -5.4820028818596045,
+              "do_lech_chuan": 17.745456742646052
+            },
+            "r_knee": {
+              "so_cap": 866,
+              "trung_binh": 4.523659937384593,
+              "do_lech_chuan": 15.245454868694214
+            },
+            "l_hip": {
+              "so_cap": 707,
+              "trung_binh": -3.066464259080338,
+              "do_lech_chuan": 14.420884039834672
+            },
+            "r_hip": {
+              "so_cap": 732,
+              "trung_binh": 3.0756396915683797,
+              "do_lech_chuan": 15.520437115442085
+            },
+            "l_elbow": {
+              "so_cap": 442,
+              "trung_binh": -16.494288670385654,
+              "do_lech_chuan": 18.694141158126293
+            },
+            "r_elbow": {
+              "so_cap": 557,
+              "trung_binh": -3.8911603933599217,
+              "do_lech_chuan": 14.293758885364538
+            },
+            "l_shoulder": {
+              "so_cap": 646,
+              "trung_binh": -4.984909011296587,
+              "do_lech_chuan": 18.699213815690094
+            },
+            "r_shoulder": {
+              "so_cap": 732,
+              "trung_binh": -6.936322325716379,
+              "do_lech_chuan": 20.067469678568077
+            }
+          },
+          "G6 chi co ngắn": {
+            "<0,05": {
+              "so_cap": 2,
+              "mae": 3.4678081410336468
+            },
+            "0,05–0,10": {
+              "so_cap": 528,
+              "mae": 24.18197609960564
+            },
+            "0,10–0,20": {
+              "so_cap": 2550,
+              "mae": 11.781233410181793
+            },
+            "≥0,20": {
+              "so_cap": 2398,
+              "mae": 11.880786307130865
+            }
+          }
+        },
+        "pushup": {
+          "so_khung": 752,
+          "mae_goc_hinh_hoc_mean": 24.386236582848333,
+          "mae_goc_hinh_hoc_per_angle": {
+            "l_knee": 25.54117733170843,
+            "r_knee": 32.23475961533388,
+            "l_hip": 23.811766062982727,
+            "r_hip": 32.31302783927516,
+            "l_elbow": 22.80438858487259,
+            "r_elbow": 22.80196968626379,
+            "l_shoulder": 12.625159881452833,
+            "r_shoulder": 22.957643660897237
+          },
+          "pck_lr_bat_bien": 0.9557213930348258,
+          "pck_mean": 0.6948590381426202,
+          "mae_goc_hinh_hoc_nhom": {
+            "knee": 28.887968473521155,
+            "hip": 28.062396951128942,
+            "elbow": 22.80317913556819,
+            "shoulder": 17.791401771175035
+          },
+          "so_khung_mat_nguoi": 0,
+          "G1 hướng người": {
+            "[0,30)": {
+              "so_khung": 99,
+              "mae_goc_hinh_hoc_mean": 60.507375826305214,
+              "mae_goc_hinh_hoc_per_angle": {
+                "l_knee": 110.53446604974809,
+                "r_knee": 105.10390396638836,
+                "l_hip": 108.63952624913826,
+                "r_hip": 95.9444960200541,
+                "l_elbow": 13.69677324871368,
+                "r_elbow": 19.88497809718517,
+                "l_shoulder": 10.556827546569485,
+                "r_shoulder": 19.698035432644573
+              },
+              "pck_lr_bat_bien": 0.8601532567049809,
+              "pck_mean": 0.22126436781609196,
+              "mae_goc_hinh_hoc_nhom": {
+                "knee": 107.81918500806822,
+                "hip": 102.29201113459618,
+                "elbow": 16.790875672949426,
+                "shoulder": 15.12743148960703
+              },
+              "so_khung_mat_nguoi": 0
+            },
+            "[30,60)": {
+              "so_khung": 12,
+              "mae_goc_hinh_hoc_mean": 39.445081391535176,
+              "mae_goc_hinh_hoc_per_angle": {
+                "l_knee": 0.16936465111308507,
+                "r_knee": 123.97920550583497,
+                "l_hip": 7.818840085132777,
+                "r_hip": 99.55281352709142,
+                "l_elbow": 23.42447373586243,
+                "r_elbow": 9.454309036554228,
+                "l_shoulder": 4.962975892402593,
+                "r_shoulder": 46.1986686982899
+              },
+              "pck_lr_bat_bien": 0.7821782178217822,
+              "pck_mean": 0.48514851485148514,
+              "mae_goc_hinh_hoc_nhom": {
+                "knee": 62.07428507847403,
+                "hip": 53.6858268061121,
+                "elbow": 16.439391386208328,
+                "shoulder": 25.580822295346245
+              },
+              "so_khung_mat_nguoi": 0
+            },
+            "[60,90]": {
+              "so_khung": 515,
+              "mae_goc_hinh_hoc_mean": 17.430387262701196,
+              "mae_goc_hinh_hoc_per_angle": {
+                "l_knee": 11.20720696334181,
+                "r_knee": 9.459794783937092,
+                "l_hip": 10.670429075345274,
+                "r_hip": 12.490946836547845,
+                "l_elbow": 24.212660403639433,
+                "r_elbow": 33.51307539164014,
+                "l_shoulder": 13.379547927147076,
+                "r_shoulder": 24.509436720010875
+              },
+              "pck_lr_bat_bien": 0.992218875502008,
+              "pck_mean": 0.9515562248995983,
+              "mae_goc_hinh_hoc_nhom": {
+                "knee": 10.333500873639451,
+                "hip": 11.580687955946559,
+                "elbow": 28.862867897639788,
+                "shoulder": 18.944492323578977
+              },
+              "so_khung_mat_nguoi": 0
+            }
+          },
+          "lệch có hướng": {
+            "l_knee": {
+              "so_cap": 415,
+              "trung_binh": -12.91719350855139,
+              "do_lech_chuan": 47.2516179868061
+            },
+            "r_knee": {
+              "so_cap": 257,
+              "trung_binh": -19.037268172531235,
+              "do_lech_chuan": 54.935368747672406
+            },
+            "l_hip": {
+              "so_cap": 446,
+              "trung_binh": -5.953588971704477,
+              "do_lech_chuan": 44.34272681222566
+            },
+            "r_hip": {
+              "so_cap": 257,
+              "trung_binh": -15.112450403685358,
+              "do_lech_chuan": 53.13310797330409
+            },
+            "l_elbow": {
+              "so_cap": 596,
+              "trung_binh": 1.3192999783330173,
+              "do_lech_chuan": 31.4662747932308
+            },
+            "r_elbow": {
+              "so_cap": 391,
+              "trung_binh": -12.125527199129728,
+              "do_lech_chuan": 35.743762923833444
+            },
+            "l_shoulder": {
+              "so_cap": 482,
+              "trung_binh": -7.9468707069153846,
+              "do_lech_chuan": 15.709728660421037
+            },
+            "r_shoulder": {
+              "so_cap": 279,
+              "trung_binh": -17.916859656489606,
+              "do_lech_chuan": 26.10708572162033
+            }
+          },
+          "G6 chi co ngắn": {
+            "<0,05": {
+              "so_cap": 3,
+              "mae": 28.408094647474574
+            },
+            "0,05–0,10": {
+              "so_cap": 350,
+              "mae": 54.221842100765436
+            },
+            "0,10–0,20": {
+              "so_cap": 1619,
+              "mae": 25.34736272077172
+            },
+            "≥0,20": {
+              "so_cap": 1151,
+              "mae": 11.038804306349142
+            }
+          }
+        },
+        "jumpingjack": {
+          "so_khung": 241,
+          "mae_goc_hinh_hoc_mean": 7.405239868718257,
+          "mae_goc_hinh_hoc_per_angle": {
+            "l_knee": 4.960138559280966,
+            "r_knee": 4.427593374327702,
+            "l_hip": 4.477340821006999,
+            "r_hip": 4.748325598932435,
+            "l_elbow": 12.121838350099617,
+            "r_elbow": 12.69950539380498,
+            "l_shoulder": 8.303209185698838,
+            "r_shoulder": 7.503967666594524
+          },
+          "pck_lr_bat_bien": 0.9996418338108882,
+          "pck_mean": 0.5333094555873925,
+          "mae_goc_hinh_hoc_nhom": {
+            "knee": 4.693865966804334,
+            "hip": 4.6128332099697165,
+            "elbow": 12.4106718719523,
+            "shoulder": 7.9035884261466816
+          },
+          "so_khung_mat_nguoi": 0,
+          "G1 hướng người": {
+            "[0,30)": {
+              "so_khung": 241,
+              "mae_goc_hinh_hoc_mean": 7.405239868718257,
+              "mae_goc_hinh_hoc_per_angle": {
+                "l_knee": 4.960138559280966,
+                "r_knee": 4.427593374327702,
+                "l_hip": 4.477340821006999,
+                "r_hip": 4.748325598932435,
+                "l_elbow": 12.121838350099617,
+                "r_elbow": 12.69950539380498,
+                "l_shoulder": 8.303209185698838,
+                "r_shoulder": 7.503967666594524
+              },
+              "pck_lr_bat_bien": 0.9996418338108882,
+              "pck_mean": 0.5333094555873925,
+              "mae_goc_hinh_hoc_nhom": {
+                "knee": 4.693865966804334,
+                "hip": 4.6128332099697165,
+                "elbow": 12.4106718719523,
+                "shoulder": 7.9035884261466816
+              },
+              "so_khung_mat_nguoi": 0
+            },
+            "[30,60)": {
+              "so_khung": 0,
+              "mae_goc_hinh_hoc_mean": null
+            },
+            "[60,90]": {
+              "so_khung": 0,
+              "mae_goc_hinh_hoc_mean": null
+            }
+          },
+          "lệch có hướng": {
+            "l_knee": {
+              "so_cap": 211,
+              "trung_binh": 1.7989397095440112,
+              "do_lech_chuan": 6.528212985969239
+            },
+            "r_knee": {
+              "so_cap": 211,
+              "trung_binh": 1.4813280809730769,
+              "do_lech_chuan": 6.148110135882827
+            },
+            "l_hip": {
+              "so_cap": 241,
+              "trung_binh": 0.8791040261677522,
+              "do_lech_chuan": 5.623924996097028
+            },
+            "r_hip": {
+              "so_cap": 241,
+              "trung_binh": -0.5559601111707541,
+              "do_lech_chuan": 5.97678464442138
+            },
+            "l_elbow": {
+              "so_cap": 224,
+              "trung_binh": -2.2787911618940173,
+              "do_lech_chuan": 17.78144464085118
+            },
+            "r_elbow": {
+              "so_cap": 223,
+              "trung_binh": -1.7153835543330767,
+              "do_lech_chuan": 17.60890638005633
+            },
+            "l_shoulder": {
+              "so_cap": 233,
+              "trung_binh": 0.38557947758601635,
+              "do_lech_chuan": 10.832795017237826
+            },
+            "r_shoulder": {
+              "so_cap": 233,
+              "trung_binh": 3.3377799029694177,
+              "do_lech_chuan": 9.285115039837976
+            }
+          },
+          "G6 chi co ngắn": {
+            "<0,05": {
+              "so_cap": 4,
+              "mae": 35.318452675736324
+            },
+            "0,05–0,10": {
+              "so_cap": 113,
+              "mae": 16.368628936277823
+            },
+            "0,10–0,20": {
+              "so_cap": 1245,
+              "mae": 7.527986151467003
+            },
+            "≥0,20": {
+              "so_cap": 455,
+              "mae": 4.552261771303851
+            }
+          }
+        }
+      },
+      "soft_0.5": {
+        "squat": {
+          "so_khung": 1415,
+          "mae_goc_hinh_hoc_mean": 13.361509737424681,
+          "mae_goc_hinh_hoc_per_angle": {
+            "l_knee": 13.28126559675539,
+            "r_knee": 11.326718365853333,
+            "l_hip": 10.813693727607966,
+            "r_hip": 11.078016765060184,
+            "l_elbow": 18.21257439327759,
+            "r_elbow": 12.399262028811393,
+            "l_shoulder": 14.42978228925661,
+            "r_shoulder": 15.350764732774987
+          },
+          "pck_lr_bat_bien": 0.9894791307347361,
+          "pck_mean": 0.5407036909279062,
+          "mae_goc_hinh_hoc_nhom": {
+            "knee": 12.30399198130436,
+            "hip": 10.945855246334075,
+            "elbow": 15.30591821104449,
+            "shoulder": 14.890273511015799
+          },
+          "so_khung_mat_nguoi": 0,
+          "G1 hướng người": {
+            "[0,30)": {
+              "so_khung": 1010,
+              "mae_goc_hinh_hoc_mean": 12.873808784763067,
+              "mae_goc_hinh_hoc_per_angle": {
+                "l_knee": 12.608472100566908,
+                "r_knee": 10.919004861623055,
+                "l_hip": 9.708538828847558,
+                "r_hip": 10.628229503234458,
+                "l_elbow": 17.40285127426007,
+                "r_elbow": 12.220488623683776,
+                "l_shoulder": 14.72910231936075,
+                "r_shoulder": 14.773782766527965
+              },
+              "pck_lr_bat_bien": 0.9964005235602095,
+              "pck_mean": 0.49476439790575916,
+              "mae_goc_hinh_hoc_nhom": {
+                "knee": 11.763738481094983,
+                "hip": 10.168384166041008,
+                "elbow": 14.811669948971922,
+                "shoulder": 14.751442542944357
+              },
+              "so_khung_mat_nguoi": 0
+            },
+            "[30,60)": {
+              "so_khung": 73,
+              "mae_goc_hinh_hoc_mean": 27.037544800544342,
+              "mae_goc_hinh_hoc_per_angle": {
+                "l_knee": 25.404927519153382,
+                "r_knee": 33.33764046475511,
+                "l_hip": 24.713141877402343,
+                "r_hip": 26.327946785056117,
+                "l_elbow": null,
+                "r_elbow": 33.62237174414878,
+                "l_shoulder": 10.943584291573101,
+                "r_shoulder": 34.91320092172156
+              },
+              "pck_lr_bat_bien": 0.9856459330143541,
+              "pck_mean": 0.9258373205741627,
+              "mae_goc_hinh_hoc_nhom": {
+                "knee": 29.371283991954247,
+                "hip": 25.52054433122923,
+                "elbow": 33.62237174414878,
+                "shoulder": 22.928392606647332
+              },
+              "so_khung_mat_nguoi": 0
+            },
+            "[60,90]": {
+              "so_khung": 0,
+              "mae_goc_hinh_hoc_mean": null
+            }
+          },
+          "lệch có hướng": {
+            "l_knee": {
+              "so_cap": 792,
+              "trung_binh": -5.441270669496325,
+              "do_lech_chuan": 17.549646586323874
+            },
+            "r_knee": {
+              "so_cap": 870,
+              "trung_binh": 4.544327094558617,
+              "do_lech_chuan": 15.98245523307149
+            },
+            "l_hip": {
+              "so_cap": 706,
+              "trung_binh": -2.969954878241967,
+              "do_lech_chuan": 14.486027022335959
+            },
+            "r_hip": {
+              "so_cap": 733,
+              "trung_binh": 3.2909734412485236,
+              "do_lech_chuan": 15.873027947969657
+            },
+            "l_elbow": {
+              "so_cap": 444,
+              "trung_binh": -16.5292051322511,
+              "do_lech_chuan": 18.821104540912124
+            },
+            "r_elbow": {
+              "so_cap": 555,
+              "trung_binh": -3.7510175569294004,
+              "do_lech_chuan": 14.290607877647483
+            },
+            "l_shoulder": {
+              "so_cap": 645,
+              "trung_binh": -5.1507165072353205,
+              "do_lech_chuan": 19.46902120455123
+            },
+            "r_shoulder": {
+              "so_cap": 733,
+              "trung_binh": -7.151562530789075,
+              "do_lech_chuan": 20.198751725885142
+            }
+          },
+          "G6 chi co ngắn": {
+            "<0,05": {
+              "so_cap": 2,
+              "mae": 3.498408414727148
+            },
+            "0,05–0,10": {
+              "so_cap": 528,
+              "mae": 24.274511524581058
+            },
+            "0,10–0,20": {
+              "so_cap": 2550,
+              "mae": 11.819803195828195
+            },
+            "≥0,20": {
+              "so_cap": 2398,
+              "mae": 11.96435276169016
+            }
+          }
+        },
+        "pushup": {
+          "so_khung": 752,
+          "mae_goc_hinh_hoc_mean": 24.396934315464854,
+          "mae_goc_hinh_hoc_per_angle": {
+            "l_knee": 24.516365531167306,
+            "r_knee": 32.02981490810226,
+            "l_hip": 22.81115119661025,
+            "r_hip": 32.01664853954101,
+            "l_elbow": 22.825656972405827,
+            "r_elbow": 23.484499788641426,
+            "l_shoulder": 13.230942143479467,
+            "r_shoulder": 24.26039544377127
+          },
+          "pck_lr_bat_bien": 0.9502487562189055,
+          "pck_mean": 0.6898839137645107,
+          "mae_goc_hinh_hoc_nhom": {
+            "knee": 28.27309021963478,
+            "hip": 27.41389986807563,
+            "elbow": 23.155078380523626,
+            "shoulder": 18.74566879362537
+          },
+          "so_khung_mat_nguoi": 0,
+          "G1 hướng người": {
+            "[0,30)": {
+              "so_khung": 99,
+              "mae_goc_hinh_hoc_mean": 59.550360551589236,
+              "mae_goc_hinh_hoc_per_angle": {
+                "l_knee": 105.81579209369843,
+                "r_knee": 102.10383462581771,
+                "l_hip": 100.35485217863628,
+                "r_hip": 92.54888573523637,
+                "l_elbow": 14.740972418005567,
+                "r_elbow": 26.246030975239325,
+                "l_shoulder": 11.89977645856651,
+                "r_shoulder": 22.692739927513667
+              },
+              "pck_lr_bat_bien": 0.8371647509578544,
+              "pck_mean": 0.2021072796934866,
+              "mae_goc_hinh_hoc_nhom": {
+                "knee": 103.95981335975807,
+                "hip": 96.45186895693632,
+                "elbow": 20.493501696622445,
+                "shoulder": 17.29625819304009
+              },
+              "so_khung_mat_nguoi": 0
+            },
+            "[30,60)": {
+              "so_khung": 12,
+              "mae_goc_hinh_hoc_mean": 37.7523388021192,
+              "mae_goc_hinh_hoc_per_angle": {
+                "l_knee": 0.898398064458803,
+                "r_knee": 122.10986604075784,
+                "l_hip": 8.11099378578563,
+                "r_hip": 99.22610295227464,
+                "l_elbow": 17.81105953613681,
+                "r_elbow": 12.19298544169674,
+                "l_shoulder": 7.546796049746776,
+                "r_shoulder": 34.1225085460963
+              },
+              "pck_lr_bat_bien": 0.7326732673267327,
+              "pck_mean": 0.48514851485148514,
+              "mae_goc_hinh_hoc_nhom": {
+                "knee": 61.50413205260832,
+                "hip": 53.668548369030134,
+                "elbow": 15.002022488916776,
+                "shoulder": 20.834652297921537
+              },
+              "so_khung_mat_nguoi": 0
+            },
+            "[60,90]": {
+              "so_khung": 515,
+              "mae_goc_hinh_hoc_mean": 17.457046268534167,
+              "mae_goc_hinh_hoc_per_angle": {
+                "l_knee": 10.842146865575305,
+                "r_knee": 10.006629091714657,
+                "l_hip": 10.831043284650631,
+                "r_hip": 13.046680918236103,
+                "l_elbow": 24.609353486793456,
+                "r_elbow": 31.559441045430262,
+                "l_shoulder": 13.735292046537515,
+                "r_shoulder": 25.025783409335414
+              },
+              "pck_lr_bat_bien": 0.9927208835341366,
+              "pck_mean": 0.9510542168674698,
+              "mae_goc_hinh_hoc_nhom": {
+                "knee": 10.424387978644981,
+                "hip": 11.938862101443366,
+                "elbow": 28.084397266111857,
+                "shoulder": 19.380537727936463
+              },
+              "so_khung_mat_nguoi": 0
+            }
+          },
+          "lệch có hướng": {
+            "l_knee": {
+              "so_cap": 416,
+              "trung_binh": -11.79619050758298,
+              "do_lech_chuan": 44.99125837034214
+            },
+            "r_knee": {
+              "so_cap": 256,
+              "trung_binh": -19.21312616349036,
+              "do_lech_chuan": 52.82654923883314
+            },
+            "l_hip": {
+              "so_cap": 447,
+              "trung_binh": -4.599512740786648,
+              "do_lech_chuan": 41.47168436945982
+            },
+            "r_hip": {
+              "so_cap": 256,
+              "trung_binh": -15.348126233282839,
+              "do_lech_chuan": 51.39085613833209
+            },
+            "l_elbow": {
+              "so_cap": 597,
+              "trung_binh": 0.34878067433710935,
+              "do_lech_chuan": 31.88300176257948
+            },
+            "r_elbow": {
+              "so_cap": 390,
+              "trung_binh": -12.822163546850346,
+              "do_lech_chuan": 34.878182412661424
+            },
+            "l_shoulder": {
+              "so_cap": 483,
+              "trung_binh": -8.683735003239338,
+              "do_lech_chuan": 16.107145983737652
+            },
+            "r_shoulder": {
+              "so_cap": 278,
+              "trung_binh": -19.367342382213533,
+              "do_lech_chuan": 28.018572834358707
+            }
+          },
+          "G6 chi co ngắn": {
+            "<0,05": {
+              "so_cap": 3,
+              "mae": 27.89767295820731
+            },
+            "0,05–0,10": {
+              "so_cap": 350,
+              "mae": 53.62523230888408
+            },
+            "0,10–0,20": {
+              "so_cap": 1619,
+              "mae": 24.862521453728
+            },
+            "≥0,20": {
+              "so_cap": 1151,
+              "mae": 11.822022455814777
+            }
+          }
+        },
+        "jumpingjack": {
+          "so_khung": 241,
+          "mae_goc_hinh_hoc_mean": 7.39418659963035,
+          "mae_goc_hinh_hoc_per_angle": {
+            "l_knee": 4.944180007437978,
+            "r_knee": 4.426483968733416,
+            "l_hip": 4.480165572031618,
+            "r_hip": 4.701278665312601,
+            "l_elbow": 12.048410236388444,
+            "r_elbow": 12.652102187874597,
+            "l_shoulder": 8.396557083907501,
+            "r_shoulder": 7.504315075356654
+          },
+          "pck_lr_bat_bien": 0.9996418338108882,
+          "pck_mean": 0.5340257879656161,
+          "mae_goc_hinh_hoc_nhom": {
+            "knee": 4.6853319880856965,
+            "hip": 4.59072211867211,
+            "elbow": 12.35025621213152,
+            "shoulder": 7.950436079632078
+          },
+          "so_khung_mat_nguoi": 0,
+          "G1 hướng người": {
+            "[0,30)": {
+              "so_khung": 241,
+              "mae_goc_hinh_hoc_mean": 7.39418659963035,
+              "mae_goc_hinh_hoc_per_angle": {
+                "l_knee": 4.944180007437978,
+                "r_knee": 4.426483968733416,
+                "l_hip": 4.480165572031618,
+                "r_hip": 4.701278665312601,
+                "l_elbow": 12.048410236388444,
+                "r_elbow": 12.652102187874597,
+                "l_shoulder": 8.396557083907501,
+                "r_shoulder": 7.504315075356654
+              },
+              "pck_lr_bat_bien": 0.9996418338108882,
+              "pck_mean": 0.5340257879656161,
+              "mae_goc_hinh_hoc_nhom": {
+                "knee": 4.6853319880856965,
+                "hip": 4.59072211867211,
+                "elbow": 12.35025621213152,
+                "shoulder": 7.950436079632078
+              },
+              "so_khung_mat_nguoi": 0
+            },
+            "[30,60)": {
+              "so_khung": 0,
+              "mae_goc_hinh_hoc_mean": null
+            },
+            "[60,90]": {
+              "so_khung": 0,
+              "mae_goc_hinh_hoc_mean": null
+            }
+          },
+          "lệch có hướng": {
+            "l_knee": {
+              "so_cap": 212,
+              "trung_binh": 1.763439686711723,
+              "do_lech_chuan": 6.531446488267048
+            },
+            "r_knee": {
+              "so_cap": 210,
+              "trung_binh": 1.4158908919474353,
+              "do_lech_chuan": 6.16280201846898
+            },
+            "l_hip": {
+              "so_cap": 241,
+              "trung_binh": 0.8851804471048181,
+              "do_lech_chuan": 5.611629084920027
+            },
+            "r_hip": {
+              "so_cap": 241,
+              "trung_binh": -0.4062459571943694,
+              "do_lech_chuan": 5.930160142600655
+            },
+            "l_elbow": {
+              "so_cap": 225,
+              "trung_binh": -2.1585445575555853,
+              "do_lech_chuan": 17.608861717195047
+            },
+            "r_elbow": {
+              "so_cap": 222,
+              "trung_binh": -1.5596355551070744,
+              "do_lech_chuan": 17.455170279485618
+            },
+            "l_shoulder": {
+              "so_cap": 234,
+              "trung_binh": 0.4009263101458133,
+              "do_lech_chuan": 10.94193994483839
+            },
+            "r_shoulder": {
+              "so_cap": 232,
+              "trung_binh": 3.275024728033144,
+              "do_lech_chuan": 9.326465261177226
+            }
+          },
+          "G6 chi co ngắn": {
+            "<0,05": {
+              "so_cap": 4,
+              "mae": 35.110406565224
+            },
+            "0,05–0,10": {
+              "so_cap": 113,
+              "mae": 16.525480724543783
+            },
+            "0,10–0,20": {
+              "so_cap": 1245,
+              "mae": 7.511641060281036
+            },
+            "≥0,20": {
+              "so_cap": 455,
+              "mae": 4.5188928176686805
+            }
+          }
+        }
+      },
+      "soft_1.0": {
+        "squat": {
+          "so_khung": 1415,
+          "mae_goc_hinh_hoc_mean": 13.51587082142236,
+          "mae_goc_hinh_hoc_per_angle": {
+            "l_knee": 13.325782772303516,
+            "r_knee": 11.572699161049144,
+            "l_hip": 11.256728593194616,
+            "r_hip": 11.313401934519641,
+            "l_elbow": 18.058451333711435,
+            "r_elbow": 12.322612626735216,
+            "l_shoulder": 14.983539468679023,
+            "r_shoulder": 15.293750681186307
+          },
+          "pck_lr_bat_bien": 0.9892204208347706,
+          "pck_mean": 0.5400137978613315,
+          "mae_goc_hinh_hoc_nhom": {
+            "knee": 12.44924096667633,
+            "hip": 11.285065263857128,
+            "elbow": 15.190531980223327,
+            "shoulder": 15.138645074932665
+          },
+          "so_khung_mat_nguoi": 0,
+          "G1 hướng người": {
+            "[0,30)": {
+              "so_khung": 1010,
+              "mae_goc_hinh_hoc_mean": 12.978773941115076,
+              "mae_goc_hinh_hoc_per_angle": {
+                "l_knee": 12.68712658602984,
+                "r_knee": 11.015449292834008,
+                "l_hip": 10.128915407163628,
+                "r_hip": 10.747827205873415,
+                "l_elbow": 17.242672736316415,
+                "r_elbow": 12.147362837463728,
+                "l_shoulder": 15.090035818957741,
+                "r_shoulder": 14.770801644281837
+              },
+              "pck_lr_bat_bien": 0.9960732984293194,
+              "pck_mean": 0.4942190226876091,
+              "mae_goc_hinh_hoc_nhom": {
+                "knee": 11.851287939431923,
+                "hip": 10.438371306518523,
+                "elbow": 14.695017786890071,
+                "shoulder": 14.930418731619788
+              },
+              "so_khung_mat_nguoi": 0
+            },
+            "[30,60)": {
+              "so_khung": 73,
+              "mae_goc_hinh_hoc_mean": 27.788177500797296,
+              "mae_goc_hinh_hoc_per_angle": {
+                "l_knee": 27.226499114119623,
+                "r_knee": 33.693153745987196,
+                "l_hip": 25.67504618715935,
+                "r_hip": 29.66887267331081,
+                "l_elbow": null,
+                "r_elbow": 32.265224133811934,
+                "l_shoulder": 13.722622681378978,
+                "r_shoulder": 32.265823969813205
+              },
+              "pck_lr_bat_bien": 0.9856459330143541,
+              "pck_mean": 0.9234449760765551,
+              "mae_goc_hinh_hoc_nhom": {
+                "knee": 30.45982643005341,
+                "hip": 27.671959430235077,
+                "elbow": 32.265224133811934,
+                "shoulder": 22.994223325596092
+              },
+              "so_khung_mat_nguoi": 0
+            },
+            "[60,90]": {
+              "so_khung": 0,
+              "mae_goc_hinh_hoc_mean": null
+            }
+          },
+          "lệch có hướng": {
+            "l_knee": {
+              "so_cap": 796,
+              "trung_binh": -5.478600908717574,
+              "do_lech_chuan": 17.709519436815874
+            },
+            "r_knee": {
+              "so_cap": 866,
+              "trung_binh": 4.501904950930315,
+              "do_lech_chuan": 16.07230787837417
+            },
+            "l_hip": {
+              "so_cap": 703,
+              "trung_binh": -2.64705813114677,
+              "do_lech_chuan": 15.368242888917253
+            },
+            "r_hip": {
+              "so_cap": 736,
+              "trung_binh": 3.189102375164657,
+              "do_lech_chuan": 17.00938199072789
+            },
+            "l_elbow": {
+              "so_cap": 444,
+              "trung_binh": -16.468441972647934,
+              "do_lech_chuan": 18.40481618201751
+            },
+            "r_elbow": {
+              "so_cap": 555,
+              "trung_binh": -3.4686938682539714,
+              "do_lech_chuan": 14.280375134871774
+            },
+            "l_shoulder": {
+              "so_cap": 642,
+              "trung_binh": -5.79191742104303,
+              "do_lech_chuan": 20.47830006356989
+            },
+            "r_shoulder": {
+              "so_cap": 736,
+              "trung_binh": -7.040439382823353,
+              "do_lech_chuan": 20.166577308029346
+            }
+          },
+          "G6 chi co ngắn": {
+            "<0,05": {
+              "so_cap": 2,
+              "mae": 3.592162275736211
+            },
+            "0,05–0,10": {
+              "so_cap": 528,
+              "mae": 24.168679412182048
+            },
+            "0,10–0,20": {
+              "so_cap": 2550,
+              "mae": 11.824572578654982
+            },
+            "≥0,20": {
+              "so_cap": 2398,
+              "mae": 12.377461507732113
+            }
+          }
+        },
+        "pushup": {
+          "so_khung": 752,
+          "mae_goc_hinh_hoc_mean": 24.121896601591466,
+          "mae_goc_hinh_hoc_per_angle": {
+            "l_knee": 22.298081503152222,
+            "r_knee": 29.955620827992004,
+            "l_hip": 20.210812195957523,
+            "r_hip": 28.9984893549164,
+            "l_elbow": 23.93040876808674,
+            "r_elbow": 25.069983596458833,
+            "l_shoulder": 14.774110310645478,
+            "r_shoulder": 27.737666255522548
+          },
+          "pck_lr_bat_bien": 0.9330016583747927,
+          "pck_mean": 0.681592039800995,
+          "mae_goc_hinh_hoc_nhom": {
+            "knee": 26.126851165572113,
+            "hip": 24.604650775436962,
+            "elbow": 24.500196182272788,
+            "shoulder": 21.255888283084012
+          },
+          "so_khung_mat_nguoi": 0,
+          "G1 hướng người": {
+            "[0,30)": {
+              "so_khung": 99,
+              "mae_goc_hinh_hoc_mean": 55.736550676543914,
+              "mae_goc_hinh_hoc_per_angle": {
+                "l_knee": 91.03265492212012,
+                "r_knee": 92.3624103960073,
+                "l_hip": 81.59564911014279,
+                "r_hip": 79.04930642541929,
+                "l_elbow": 24.03653067236156,
+                "r_elbow": 31.852906367286323,
+                "l_shoulder": 17.23090558616688,
+                "r_shoulder": 28.732041932847064
+              },
+              "pck_lr_bat_bien": 0.75,
+              "pck_mean": 0.15900383141762453,
+              "mae_goc_hinh_hoc_nhom": {
+                "knee": 91.69753265906371,
+                "hip": 80.32247776778104,
+                "elbow": 27.944718519823944,
+                "shoulder": 22.981473759506972
+              },
+              "so_khung_mat_nguoi": 0
+            },
+            "[30,60)": {
+              "so_khung": 12,
+              "mae_goc_hinh_hoc_mean": 37.44910552340878,
+              "mae_goc_hinh_hoc_per_angle": {
+                "l_knee": 1.8116960717775612,
+                "r_knee": 118.93070908202199,
+                "l_hip": 8.647899560496569,
+                "r_hip": 97.42565664044079,
+                "l_elbow": 14.993186905653843,
+                "r_elbow": 17.332131464529414,
+                "l_shoulder": 8.7203118736334,
+                "r_shoulder": 31.73125258871668
+              },
+              "pck_lr_bat_bien": 0.6534653465346535,
+              "pck_mean": 0.46534653465346537,
+              "mae_goc_hinh_hoc_nhom": {
+                "knee": 60.371202576899776,
+                "hip": 53.03677810046868,
+                "elbow": 16.162659185091627,
+                "shoulder": 20.22578223117504
+              },
+              "so_khung_mat_nguoi": 0
+            },
+            "[60,90]": {
+              "so_khung": 515,
+              "mae_goc_hinh_hoc_mean": 17.72592950504663,
+              "mae_goc_hinh_hoc_per_angle": {
+                "l_knee": 10.771148863526667,
+                "r_knee": 10.195917413894344,
+                "l_hip": 10.750831203710536,
+                "r_hip": 13.16613785225817,
+                "l_elbow": 24.582527559154315,
+                "r_elbow": 30.914767656804656,
+                "l_shoulder": 14.28302227863876,
+                "r_shoulder": 27.143083212385598
+              },
+              "pck_lr_bat_bien": 0.9944779116465864,
+              "pck_mean": 0.9523092369477911,
+              "mae_goc_hinh_hoc_nhom": {
+                "knee": 10.483533138710506,
+                "hip": 11.958484527984353,
+                "elbow": 27.748647607979485,
+                "shoulder": 20.71305274551218
+              },
+              "so_khung_mat_nguoi": 0
+            }
+          },
+          "lệch có hướng": {
+            "l_knee": {
+              "so_cap": 417,
+              "trung_binh": -9.907951218707117,
+              "do_lech_chuan": 40.944394655498016
+            },
+            "r_knee": {
+              "so_cap": 255,
+              "trung_binh": -16.6835570213085,
+              "do_lech_chuan": 46.62356487050903
+            },
+            "l_hip": {
+              "so_cap": 448,
+              "trung_binh": -2.1549706372743054,
+              "do_lech_chuan": 36.12919264469234
+            },
+            "r_hip": {
+              "so_cap": 255,
+              "trung_binh": -11.90160357802298,
+              "do_lech_chuan": 43.544732288915064
+            },
+            "l_elbow": {
+              "so_cap": 594,
+              "trung_binh": -0.9866396982437124,
+              "do_lech_chuan": 32.78282773875441
+            },
+            "r_elbow": {
+              "so_cap": 393,
+              "trung_binh": -13.208316964744837,
+              "do_lech_chuan": 35.84697467919981
+            },
+            "l_shoulder": {
+              "so_cap": 481,
+              "trung_binh": -10.498377866485189,
+              "do_lech_chuan": 18.00965720896172
+            },
+            "r_shoulder": {
+              "so_cap": 280,
+              "trung_binh": -23.3956728860338,
+              "do_lech_chuan": 31.638187812879668
+            }
+          },
+          "G6 chi co ngắn": {
+            "<0,05": {
+              "so_cap": 3,
+              "mae": 27.79773400493434
+            },
+            "0,05–0,10": {
+              "so_cap": 350,
+              "mae": 51.28839105144902
+            },
+            "0,10–0,20": {
+              "so_cap": 1619,
+              "mae": 24.032230267018807
+            },
+            "≥0,20": {
+              "so_cap": 1151,
+              "mae": 13.365413594733553
+            }
+          }
+        },
+        "jumpingjack": {
+          "so_khung": 241,
+          "mae_goc_hinh_hoc_mean": 7.420925462444661,
+          "mae_goc_hinh_hoc_per_angle": {
+            "l_knee": 4.833982567009339,
+            "r_knee": 4.507308515484581,
+            "l_hip": 4.480995712356044,
+            "r_hip": 4.602423252560708,
+            "l_elbow": 12.132124982520493,
+            "r_elbow": 12.613722616690275,
+            "l_shoulder": 8.489476896711059,
+            "r_shoulder": 7.707369156224792
+          },
+          "pck_lr_bat_bien": 0.9996418338108882,
+          "pck_mean": 0.5365329512893983,
+          "mae_goc_hinh_hoc_nhom": {
+            "knee": 4.6706455412469605,
+            "hip": 4.541709482458376,
+            "elbow": 12.372923799605385,
+            "shoulder": 8.098423026467925
+          },
+          "so_khung_mat_nguoi": 0,
+          "G1 hướng người": {
+            "[0,30)": {
+              "so_khung": 241,
+              "mae_goc_hinh_hoc_mean": 7.420925462444661,
+              "mae_goc_hinh_hoc_per_angle": {
+                "l_knee": 4.833982567009339,
+                "r_knee": 4.507308515484581,
+                "l_hip": 4.480995712356044,
+                "r_hip": 4.602423252560708,
+                "l_elbow": 12.132124982520493,
+                "r_elbow": 12.613722616690275,
+                "l_shoulder": 8.489476896711059,
+                "r_shoulder": 7.707369156224792
+              },
+              "pck_lr_bat_bien": 0.9996418338108882,
+              "pck_mean": 0.5365329512893983,
+              "mae_goc_hinh_hoc_nhom": {
+                "knee": 4.6706455412469605,
+                "hip": 4.541709482458376,
+                "elbow": 12.372923799605385,
+                "shoulder": 8.098423026467925
+              },
+              "so_khung_mat_nguoi": 0
+            },
+            "[30,60)": {
+              "so_khung": 0,
+              "mae_goc_hinh_hoc_mean": null
+            },
+            "[60,90]": {
+              "so_khung": 0,
+              "mae_goc_hinh_hoc_mean": null
+            }
+          },
+          "lệch có hướng": {
+            "l_knee": {
+              "so_cap": 211,
+              "trung_binh": 1.4530785676307663,
+              "do_lech_chuan": 6.416682962553802
+            },
+            "r_knee": {
+              "so_cap": 211,
+              "trung_binh": 1.3949360753772555,
+              "do_lech_chuan": 6.224738101051408
+            },
+            "l_hip": {
+              "so_cap": 241,
+              "trung_binh": 1.0403219031184532,
+              "do_lech_chuan": 5.608192188788359
+            },
+            "r_hip": {
+              "so_cap": 241,
+              "trung_binh": -0.1308112668874345,
+              "do_lech_chuan": 5.793509244556265
+            },
+            "l_elbow": {
+              "so_cap": 225,
+              "trung_binh": -1.8348523361912228,
+              "do_lech_chuan": 17.48823978551814
+            },
+            "r_elbow": {
+              "so_cap": 222,
+              "trung_binh": -1.3803358029817967,
+              "do_lech_chuan": 17.172991125377603
+            },
+            "l_shoulder": {
+              "so_cap": 234,
+              "trung_binh": 0.38096281256369285,
+              "do_lech_chuan": 11.112246928667858
+            },
+            "r_shoulder": {
+              "so_cap": 232,
+              "trung_binh": 3.2535890914986747,
+              "do_lech_chuan": 9.63279139471164
+            }
+          },
+          "G6 chi co ngắn": {
+            "<0,05": {
+              "so_cap": 4,
+              "mae": 34.43039463710875
+            },
+            "0,05–0,10": {
+              "so_cap": 113,
+              "mae": 16.700416938746656
+            },
+            "0,10–0,20": {
+              "so_cap": 1245,
+              "mae": 7.5600496900038126
+            },
+            "≥0,20": {
+              "so_cap": 455,
+              "mae": 4.456280466629654
+            }
+          }
+        }
+      }
+    }
+  },
+  "thoi_gian_chay_s": 242.63918173200005
+}

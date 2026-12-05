@@ -1,0 +1,50 @@
+{
+ "mo_ta": "Số rep mỗi clip UCF101: MediaPipe vs N1 + run2c, cùng count_reps/NGUONG. UCF101 không có nhãn số rep: đây là độ đồng thuận, không phải độ chính xác.",
+ "nguon": [
+  "kps_mediapipe",
+  "kps_fitcoach_n1"
+ ],
+ "nguong": {
+  "squat": [
+   155.0,
+   120.0
+  ],
+  "pushup": [
+   145.0,
+   110.0
+  ],
+  "jumpingjack": [
+   0.8,
+   1.6
+  ]
+ },
+ "theo_lop": {
+  "squat": {
+   "so_clip": 85,
+   "trung": 63,
+   "lech_le_1": 79,
+   "ca_hai_dem_duoc": 66,
+   "trung_khi_ca_hai_dem_duoc": 59,
+   "tong_rep_mediapipe": 179,
+   "tong_rep_n1": 173
+  },
+  "jumpingjack": {
+   "so_clip": 98,
+   "trung": 79,
+   "lech_le_1": 93,
+   "ca_hai_dem_duoc": 62,
+   "trung_khi_ca_hai_dem_duoc": 56,
+   "tong_rep_mediapipe": 170,
+   "tong_rep_n1": 177
+  },
+  "pushup": {
+   "so_clip": 70,
+   "trung": 38,
+   "lech_le_1": 59,
+   "ca_hai_dem_duoc": 33,
+   "trung_khi_ca_hai_dem_duoc": 22,
+   "tong_rep_mediapipe": 80,
+   "tong_rep_n1": 56
+  }
+ }
+}

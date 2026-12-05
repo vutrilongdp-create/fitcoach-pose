@@ -1,0 +1,228 @@
+# Sổ đăng ký bộ dữ liệu — task D01 (2026-11-18).
+# Mỗi mục = một bộ dữ liệu. Trường: ten, trang_chu, url_tai (null nếu cần đăng ký),
+# giay_phep, can_dang_ky, dung_luong_gb (null nếu không rõ), lop (map 4 lớp chính →
+# tên lớp gốc hoặc null), bien_the, nhan (class / keypoints2d / keypoints3d / reps / form),
+# so_clip (map lớp → số, null nếu không rõ), trang_thai_link (ok / chet / khong_ro),
+# ngay_kiem, trich_dan (DOI / arXiv / link bài báo), ghi_chu.
+# Quy tắc: con số không chắc → null + ghi chú; trang_thai_link đo bằng HEAD ngày ngay_kiem.
+
+penn_action:
+  trang_chu: http://dreamdragon.github.io/PennAction
+  url_tai: https://www.cis.upenn.edu/~kostas/Penn_Action.tar.gz
+  giay_phep: null  # trang không ghi license; chỉ cho liên hệ tác giả — dùng cho nghiên cứu
+  can_dang_ky: false
+  dung_luong_gb: 3.24  # Content-Length HEAD: 3235203923 byte = 3.24 GB thập phân (byte/1e9)
+  lop:
+    squat: squats
+    pushup: push_ups
+    plank: null
+    jumpingjack: jumping_jacks
+  bien_the: []
+  nhan: [class, keypoints2d]
+  so_clip: {squat: null, pushup: null, plank: null, jumpingjack: null}
+  trang_thai_link: ok  # HEAD 200 ngày 2026-11-18
+  ngay_kiem: "2026-11-18"
+  trich_dan: "Zhang, Zhu, Derpanis — From Actemes to Action (ICCV 2013); trang chính thức dreamdragon.github.io/PennAction"
+  ghi_chu: "2326 video, 15 lớp, 13 khớp 2D + visibility, nhãn train/test, annotation .mat (trang chính thức)."
+
+ucf101:
+  trang_chu: https://www.crcv.ucf.edu/research/data-sets/ucf101
+  url_tai: https://www.crcv.ucf.edu/datasets/human-actions/ucf101/UCF101.rar
+  giay_phep: null  # trang không nêu license; yêu cầu email báo kết quả về CRCV
+  can_dang_ky: false
+  dung_luong_gb: 6.93  # Content-Length HEAD: 6932971618 byte = 6.93 GB thập phân (byte/1e9)
+  lop:
+    squat: BodyWeightSquats
+    pushup: PushUps
+    plank: null
+    jumpingjack: JumpingJack
+    lunge: Lunges  # thêm 2026-11-29: lunge thay plank (84 clip mp4 lấy từ tập con repo cũ)
+  bien_the: []
+  nhan: [class]
+  so_clip: {squat: null, pushup: null, plank: null, jumpingjack: null, lunge: null}
+  trang_thai_link: ok  # HEAD 200 ngày 2026-11-18
+  ngay_kiem: "2026-11-18"
+  trich_dan: "Soomro, Zamir, Shah — CRCV-TR-12-01 (2012); trang chính thức crcv.ucf.edu"
+  ghi_chu: "13320 video, 101 lớp, 25 group mỗi lớp (trang chính thức crcv.ucf.edu). Tập con đã có ở repo cũ ../Xu_li_anh/UCF101_Starter_Downloader/datasets: 3 lớp đề tài BodyWeightSquats/PushUps/JumpingJack = 85/70/98 clip ≈ 24.6 MB; toàn bộ 6 lớp tải sẵn = 527 video ≈ 102.6 MB (đếm bằng lệnh trong reports/tasks/D01.md mục 3, ngày 2026-11-18)."
+
+repcount:
+  trang_chu: https://github.com/SvipRepetitionCounting/TransRAC
+  url_tai: null  # tải qua thỏa thuận dữ liệu (link OneDrive/Drive trong README repo)
+  giay_phep: null  # không ghi rõ; cần thỏa thuận với tác giả
+  can_dang_ky: true
+  dung_luong_gb: null
+  lop:
+    squat: squat
+    pushup: push_up
+    plank: null
+    jumpingjack: jump_jack
+  bien_the: []
+  nhan: [class, reps]
+  so_clip: {squat: null, pushup: null, plank: null, jumpingjack: null}
+  trang_thai_link: khong_ro  # link tải ẩn sau form/thỏa thuận, chưa xác minh được
+  ngay_kiem: "2026-11-18"
+  trich_dan: "Hu et al. — TransRAC, CVPR 2022; arXiv:2204.01018"
+  ghi_chu: "RepCount ≈1451 video, ~20000 mốc rep (README repo); LLSP gộp trong RepCount; tên lớp gốc cần xác minh lại khi có dữ liệu."
+
+countix:
+  trang_chu: https://github.com/google-research/google-research/tree/master/repnet
+  url_tai: null  # annotation phát hành qua repo repnet (Google Drive), video gốc là YouTube
+  giay_phep: null  # annotation không ghi rõ license; video YouTube chịu điều khoản YouTube
+  can_dang_ky: false
+  dung_luong_gb: null
+  lop:
+    squat: null  # Countix class-agnostic; thành phần lớp cần tra bảng 87 lớp khi có dữ liệu
+    pushup: null
+    plank: null
+    jumpingjack: null
+  bien_the: []
+  nhan: [reps]
+  so_clip: {squat: null, pushup: null, plank: null, jumpingjack: null}
+  trang_thai_link: khong_ro  # trang repo sống, link Drive annotation chưa kiểm được
+  ngay_kiem: "2026-11-18"
+  trich_dan: "Dwibedi et al. — Counting Out Time, CVPR 2020; arXiv:2006.15418"
+  ghi_chu: "Nhiều video YouTube đã chết; dùng phụ (đếm rep)."
+
+coco2017_keypoints:
+  trang_chu: https://cocodataset.org
+  url_tai: http://images.cocodataset.org/annotations/annotations_trainval2017.zip
+  giay_phep: "CC BY 4.0 (annotations); ảnh theo điều khoản Flickr"  # trang cocodataset.org mục Terms
+  can_dang_ky: false
+  dung_luong_gb: 0.25  # Content-Length HEAD: 252907541 byte = 0.25 GB thập phân (chỉ file annotations)
+  lop: {squat: null, pushup: null, plank: null, jumpingjack: null}
+  bien_the: []
+  nhan: [keypoints2d]
+  so_clip: {squat: null, pushup: null, plank: null, jumpingjack: null}
+  trang_thai_link: ok  # HEAD 200 ngày 2026-11-18
+  ngay_kiem: "2026-11-18"
+  trich_dan: "Lin et al. — Microsoft COCO, ECCV 2014; arXiv:1405.0312"
+  ghi_chu: "Ảnh COCO riêng tải thêm nếu cần (lớn hơn nhiều); chỉ dùng annotations person keypoints để train pose."
+
+fit3d:
+  trang_chu: https://fit3d.imar.ro
+  url_tai: null  # tải sau khi đăng ký (link Download /download trên trang chủ)
+  giay_phep: null  # trang có mục License (/legal) nhưng nội dung không mở được công khai
+  can_dang_ky: true
+  dung_luong_gb: null
+  lop: {squat: null, pushup: null, plank: null, jumpingjack: null}  # >37 bài tập; tên lớp gốc cần đăng ký mới thấy
+  bien_the: []
+  nhan: [keypoints3d]
+  so_clip: {squat: null, pushup: null, plank: null, jumpingjack: null}
+  trang_thai_link: ok  # GET 200 ngày 2026-11-18 (script urllib)
+  ngay_kiem: "2026-11-18"
+  trich_dan: "Fieraru et al. — AIFit: Automatic 3D Human-Interpretable Feedback Models for Fitness Training, CVPR 2021 (openaccess.thecvf.com)"
+  ghi_chu: "611 multi-view sequences, 2,964,236 3D skeletons (GHUM & SMPL-X), over 37 repeated exercises (trang chính thức fit3d.imar.ro, ngày 2026-11-18); số subject trang chủ không ghi."
+
+fitness_aqa:
+  trang_chu: https://github.com/ParitoshParmar/Fitness-AQA
+  url_tai: null  # yêu cầu truy cập qua Google Form forms.gle/PbPTX1eVxGpa3QG88
+  giay_phep: "phi thương mại (fitness_aqa_dataset_license.pdf trong repo)"
+  can_dang_ky: true
+  dung_luong_gb: null
+  lop:
+    squat: BackSquat
+    pushup: null
+    plank: null
+    jumpingjack: null
+  bien_the: []
+  nhan: [class, form]
+  so_clip: {squat: null, pushup: null, plank: null, jumpingjack: null}
+  trang_thai_link: ok  # trang GitHub + Zenodo 200 ngày 2026-11-18; tải thật phụ thuộc duyệt form
+  ngay_kiem: "2026-11-18"
+  trich_dan: "Parmar, Gharat, Rhodin — ECCV 2022; arXiv:2202.14019; Zenodo record 7310289"
+  ghi_chu: "3 bài tập (BackSquat, OverheadPress, BarbellRow) + nhãn lỗi form; số clip không ghi trên README."
+
+kaggle_workout_fitness_video:
+  trang_chu: https://www.kaggle.com/datasets/hasyimabdillah/workoutfitness-video
+  url_tai: null  # tải cần kaggle.json của người dùng
+  giay_phep: null  # trang Kaggle không ghi rõ license
+  can_dang_ky: true
+  dung_luong_gb: null
+  lop:
+    squat: squat
+    pushup: push-up
+    plank: plank
+    jumpingjack: null
+  bien_the: []
+  nhan: [class]
+  so_clip: {squat: null, pushup: null, plank: null, jumpingjack: null}
+  trang_thai_link: ok  # GET 200 ngày 2026-11-18 (HEAD bị Kaggle trả 404 — kiểm bằng GET)
+  ngay_kiem: "2026-11-18"
+  trich_dan: "trang Kaggle hasyimabdillah/workoutfitness-video"
+  ghi_chu: "22 lớp gồm plank/push-up/squat (danh sách lớp theo các paper dùng dataset: arXiv 2411.11548,DebuggerCafe — chưa xác minh trực tiếp trên Kaggle); số video mỗi lớp chưa xác minh (null). Nguồn plank chính khi người dùng đặt kaggle.json."
+
+sana_pose_landmarks:
+  trang_chu: https://zenodo.org/records/18903597
+  url_tai: https://zenodo.org/records/18903598/files/sana-exercise-dataset-v1.0.zip?download=1
+  giay_phep: "CC BY 4.0"
+  can_dang_ky: false
+  dung_luong_gb: 0.03  # Content-Length HEAD: 29232738 byte
+  lop:
+    squat: squat
+    pushup: pushup
+    plank: plank
+    jumpingjack: null
+  bien_the: []
+  nhan: [class]
+  so_clip: {squat: null, pushup: null, plank: null, jumpingjack: null}
+  trang_thai_link: ok  # HEAD 200 ngày 2026-11-18
+  ngay_kiem: "2026-11-18"
+  trich_dan: "Cridlig — Sana Exercise Pose Landmark Dataset; DOI 10.5281/zenodo.18903598"
+  ghi_chu: "330 CSV, 117658 dòng, 16 lớp gồm plank/pushup/squat/situp; chuỗi góc khớp MediaPipe BlazePose (14 góc + 14 visibility) 10 FPS — không có video; nguồn plank công khai #1."
+
+qualcomm_fitcoach_qevd:
+  trang_chu: https://huggingface.co/datasets/Voxel51/qualcomm-exercise-video-dataset-benchmark
+  url_tai: https://huggingface.co/datasets/Voxel51/qualcomm-exercise-video-dataset-benchmark
+  giay_phep: "Qualcomm Data Research License"
+  can_dang_ky: false
+  dung_luong_gb: 0.72  # dataset card ghi 724 MB (chưa kiểm bằng tải)
+  lop:
+    squat: squats
+    pushup: pushups
+    plank: planks
+    jumpingjack: jumping jacks
+  bien_the: ["plank taps", "plank moving", "jump squats", "walking lunges"]
+  nhan: [class, reps, form]
+  so_clip: {squat: null, pushup: null, plank: null, jumpingjack: null}
+  trang_thai_link: ok  # trang dataset 200 ngày 2026-11-18
+  ngay_kiem: "2026-11-18"
+  trich_dan: "'Live Fitness Coaching as a Testbed for Situated Interaction', NeurIPS 2024 (D&B Track)"
+  ghi_chu: "74 buổi tập (~2.5–3 phút), plank 3 biến thể; annotation temporal gồm sửa form + đếm rep; nguồn plank công khai #2."
+
+mendeley_seven_exercises:
+  trang_chu: https://data.mendeley.com/datasets/kgbb3yn47p
+  url_tai: null  # tải file qua trang Mendeley (chưa chốt link file cụ thể)
+  giay_phep: "CC BY 4.0"
+  can_dang_ky: false
+  dung_luong_gb: null
+  lop:
+    squat: "Bodyweight squat"
+    pushup: "Standard push-up"
+    plank: null
+    jumpingjack: null
+  bien_the: []
+  nhan: [class, form]
+  so_clip: {squat: null, pushup: null, plank: null, jumpingjack: null}
+  trang_thai_link: ok  # trang 200 ngày 2026-11-18
+  ngay_kiem: "2026-11-18"
+  trich_dan: "DOI 10.17632/kgbb3yn47p.3"
+  ghi_chu: "7 bài tập, 26 subject, nhãn good/bad form; KHÔNG có plank; hữu ích cho pushup/squat + form."
+
+mm_fit:
+  trang_chu: https://mmfit.github.io
+  url_tai: https://zenodo.org/records/7672767
+  giay_phep: null  # trang project không ghi license
+  can_dang_ky: false
+  dung_luong_gb: null
+  lop:
+    squat: Squats
+    pushup: Push-ups
+    plank: null
+    jumpingjack: Jumping jacks
+  bien_the: []
+  nhan: [class, reps, keypoints2d, keypoints3d]
+  so_clip: {squat: null, pushup: null, plank: null, jumpingjack: null}
+  trang_thai_link: ok  # Zenodo record 200 ngày 2026-11-18
+  ngay_kiem: "2026-11-18"
+  trich_dan: "Strömbäck, Huang, Radu — MM-Fit, ACM IMWUT 4(4), 2020"
+  ghi_chu: "20 buổi tập, 800+ phút, 10 bài tập (KHÔNG có plank), 5 cảm biến + RGB/depth, kèm pose 2D/3D."

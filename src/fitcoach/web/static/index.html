@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FitCoach v2 — Huấn luyện thể dục AI</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <header class="thanh-tren">
+    <div class="thuong-hieu">
+      <span class="cham-trang-thai" id="chamTrangThai" aria-hidden="true"></span>
+      <h1>FitCoach v2</h1>
+      <span class="nhan-trang-thai" id="nhanTrangThai">Chưa bắt đầu</span>
+    </div>
+
+    <div class="dieu-khien">
+      <div class="nhom-nguon" role="group" aria-label="Chọn nguồn đầu vào">
+        <button type="button" class="nut-nguon dang-chon" id="chonVideoBtn" data-nguon="video">Video</button>
+        <button type="button" class="nut-nguon" id="chonWebcamBtn" data-nguon="webcam">Webcam</button>
+        <button type="button" class="nut-nguon" id="chonDienThoaiBtn" data-nguon="url">Điện thoại</button>
+      </div>
+
+      <div class="o-chon-nguon" id="vungChonVideo">
+        <select id="danhSachVideo" aria-label="Chọn file video"></select>
+        <button type="button" class="nut-phu nut-nho" id="btnTaiLaiVideo" title="Tải lại danh sách video">↻</button>
+      </div>
+
+      <div class="o-chon-nguon an" id="vungChonWebcam">
+        <label for="chiSoWebcam">Camera:</label>
+        <input type="number" id="chiSoWebcam" min="0" max="16" step="1" value="0">
+      </div>
+
+      <div class="o-chon-nguon an" id="vungChonDienThoai">
+        <input type="url" id="urlDienThoai" placeholder="192.168.1.5:8080/video"
+               aria-label="URL luồng camera điện thoại (app IP Webcam)"
+               title="Cài app IP Webcam trên điện thoại, cùng Wi-Fi, bấm Start server rồi nhập địa chỉ + /video">
+        <button type="button" class="nut-phu nut-nho" id="btnKiemTraNguon">Kiểm tra</button>
+      </div>
+
+      <div class="nhom-lenh">
+        <button type="button" class="nut-chinh" id="btnBatDau">▶ Bắt đầu</button>
+        <button type="button" class="nut-dung" id="btnDung" disabled>⏹ Dừng</button>
+        <button type="button" class="nut-phu" id="btnDatLai">↺ Đặt lại</button>
+        <button type="button" class="nut-phu an" id="btnMoTongKet">📋 Tổng kết</button>
+      </div>
+
+      <label class="bat-giong" title="Đọc số rep và nhận xét bằng giọng nói tiếng Việt">
+        <input type="checkbox" id="batGiongNoi">
+        <span>🔊 Giọng nói</span>
+      </label>
+    </div>
+  </header>
+
+  <div class="thong-bao-loi an" id="hopLoi" role="alert">
+    <span id="noiDungLoi"></span>
+    <button type="button" class="nut-dong-loi" id="btnAnLoi" aria-label="Đóng thông báo lỗi">✕</button>
+  </div>
+
+  <main class="khung-chinh">
+    <section class="cot-video">
+      <div class="san-khau-video">
+        <img id="luongVideo" src="/luong.mjpg" alt="Luồng video FitCoach">
+        <ul class="canh-bao-camera an" id="canhBaoCamera" aria-live="polite"></ul>
+        <div class="goi-y-chuyen an" id="goiYChuyen" role="status">
+          <span id="chuGoiYChuyen"></span>
+          <button type="button" class="nut-chinh nut-nho" id="btnChuyenBai">Chuyển</button>
+          <button type="button" class="nut-phu nut-nho" id="btnBoQuaGoiY">Bỏ qua</button>
+        </div>
+        <div class="ban-thong-bao-rep an" id="thongBaoRep"></div>
+      </div>
+
+      <footer class="thanh-thong-so" id="thanhThongSo">
+        <span>FPS xử lý: <strong id="giaTriFps">–</strong></span>
+        <span class="phan-cach">·</span>
+        <span id="chiTietMs">Tầng 1+2: – ms · Tầng 3: – ms · Đếm: – ms</span>
+        <span class="phan-cach">·</span>
+        <span title="Ước lượng từ tỉ lệ bề ngang vai / chiều dài thân trên ảnh">Góc nhìn: <strong id="gocNhin">–</strong></span>
+      </footer>
+    </section>
+
+    <aside class="cot-the">
+      <!-- Thẻ BÀI TẬP -->
+      <section class="the">
+        <div class="tieu-de-the">BÀI TẬP</div>
+        <div class="ten-bai-hien-tai" id="tenBaiTap">Đang nhận dạng…</div>
+        <div class="trang-thai-nguoi" id="trangThaiNguoi">Chờ khung hình</div>
+        <div class="nhom-khoa-bai" id="nhomKhoaBai" role="group" aria-label="Chọn cách nhận bài">
+          <button type="button" class="nut-khoa dang-chon" data-bai="">Tự động</button>
+          <button type="button" class="nut-khoa" data-bai="squat">Squat</button>
+          <button type="button" class="nut-khoa" data-bai="pushup">Chống đẩy</button>
+          <button type="button" class="nut-khoa" data-bai="lunge">Lunge</button>
+          <button type="button" class="nut-khoa" data-bai="jumpingjack">Bật nhảy</button>
+        </div>
+        <div class="mo-hinh-doan an" id="moHinhDoan"></div>
+        <div class="ds-xac-suat" id="dsXacSuat"></div>
+      </section>
+
+      <!-- Thẻ REP -->
+      <section class="the">
+        <div class="tieu-de-the">REP</div>
+        <div class="so-rep-lon" id="soRepChinh">–</div>
+        <div class="chu-thich-rep" id="chuThichRep">Chưa có rep nào</div>
+        <div class="luoi-rep-phu" id="luoiRepPhu"></div>
+      </section>
+
+      <!-- Thẻ FORM -->
+      <section class="the">
+        <div class="tieu-de-the">FORM</div>
+        <div class="hang-form">
+          <div class="diem-form chua-cham" id="diemForm">–</div>
+          <div class="thong-tin-form">
+            <div class="nguon-diem-form" id="nguonDiemForm">Chưa có rep nào</div>
+            <ul class="ds-nhan-xet" id="nhanXetForm"></ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- Dòng thời gian rep -->
+      <section class="the">
+        <div class="tieu-de-the">DÒNG THỜI GIAN REP</div>
+        <div class="dong-thoi-gian" id="dongThoiGian">
+          <span class="chu-mo">Chưa có rep nào trong phiên.</span>
+        </div>
+        <div class="chi-tiet-cham an" id="chiTietCham"></div>
+      </section>
+    </aside>
+  </main>
+
+  <!-- Hộp tổng kết phiên -->
+  <div class="nen-hop-thoai an" id="hopTongKet" role="dialog" aria-modal="true" aria-labelledby="tieuDeTongKet">
+    <div class="hop-thoai">
+      <div class="dau-hop-thoai">
+        <h2 id="tieuDeTongKet">Tổng kết phiên tập</h2>
+        <button type="button" class="nut-phu nut-nho" id="btnDongTongKetX" aria-label="Đóng">✕</button>
+      </div>
+      <div class="chi-so-tong-quan" id="chiSoTongQuan"></div>
+      <div class="khung-bang">
+        <table class="bang-tong-ket" id="bangTongKet"></table>
+      </div>
+      <div class="vung-loi-hay-gap an" id="vungLoiHayGap">
+        <h3>Lỗi hay gặp</h3>
+        <div id="dsLoiHayGap"></div>
+      </div>
+      <div class="chan-hop-thoai">
+        <span class="duong-luu-phien" id="duongLuuPhien"></span>
+        <button type="button" class="nut-chinh" id="btnDongTongKet">Đóng</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="/static/app.js" defer></script>
+</body>
+</html>

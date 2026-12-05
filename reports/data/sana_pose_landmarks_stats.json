@@ -1,0 +1,31 @@
+{
+  "nguon": "sana_pose_landmarks",
+  "ngay_chay": "2026-11-19 01:02:03",
+  "so_clip": 50,
+  "theo_lop": {
+    "plank": 5,
+    "pushup": 14,
+    "squat": 31
+  },
+  "theo_lop_variant": {
+    "plank": 5,
+    "pushup/regular_pushup": 8,
+    "pushup/wide_pushup": 6,
+    "squat/air_squat": 18,
+    "squat/barbell_squat": 9,
+    "squat/goblet_squat": 4
+  },
+  "tong_khung": 18139,
+  "fps": [
+    10.0
+  ],
+  "width_height": [
+    [
+      0,
+      0
+    ]
+  ],
+  "dung_luong_raw_byte": 63487861,
+  "file_manifest": "E:\\fitcoach_data\\manifests\\sana_pose_landmarks.csv",
+  "ghi_chu": "sinh boi scripts/data/fetch_plank.py; thong ke tu manifest DOC LAI"
+}

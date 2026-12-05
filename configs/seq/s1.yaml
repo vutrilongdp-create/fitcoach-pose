@@ -1,0 +1,32 @@
+# S1 — so sánh model nhận dạng trên UCF101, keypoint MediaPipe (task A04).
+# Kết quả: reports/results/S1_ucf101_mediapipe.{json,md}; 3 lớp (squat/pushup/jumpingjack).
+# manifest TƯƠNG ĐỐI với FITCOACH_DATA (cùng gốc với cache — checker lần 2: không hard-code ổ đĩa)
+manifest: manifests/ucf101.csv
+cache_out_name: kps_mediapipe
+
+# đặc trưng + cửa sổ (đề xuất 03 §2: win 2 s, hop 0,5 s; kind coords+angles)
+# UCF101 có 2 fps gốc (25.0 và 29.97) → resample mọi clip về 25 fps trước khi cắt cửa sổ
+kind: coords+angles
+win_s: 2.0
+hop_s: 0.5
+fps_muc_tieu: 25.0
+
+# chia tập: group 5 fold × seed {0,1,2}; val theo group trong fold train (dừng sớm)
+n_splits: 5
+seeds: [0, 1, 2]
+val_frac: 0.2
+
+# model: 4 mốc đơn giản + 5 model DL (đề xuất 03 §3)
+models: [majority, centroid, knn, rf, gru, lstm, tcn, transformer, stgcn]
+
+# train DL: Adam, early stopping theo macro-F1 val; 8 epoch chưa đủ học (DL kẹt mức
+# ngẫu nhiên — đo lần 1) → 25 epoch/patience 3, vẫn trong ngân sách CPU ≤ 45 phút
+epochs: 25
+batch: 128
+lr: 0.001
+patience: 3
+
+so_luong_cpu: 4
+
+out_json: reports/results/S1_ucf101_mediapipe.json
+out_md: reports/results/S1_ucf101_mediapipe.md

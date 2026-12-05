@@ -1,0 +1,42 @@
+{
+  "so_clip": 218,
+  "so_buoi": 74,
+  "so_nguoi": 8,
+  "so_clip_theo_nguoi": {
+    "qevd_nguoi:A": 41,
+    "qevd_nguoi:B": 20,
+    "qevd_nguoi:C": 22,
+    "qevd_nguoi:D": 15,
+    "qevd_nguoi:E": 16,
+    "qevd_nguoi:F": 13,
+    "qevd_nguoi:G": 14,
+    "qevd_nguoi:VP": 77
+  },
+  "theo_lop": {
+    "jumpingjack": {
+      "so_clip": 33,
+      "tong_giay": 706.0
+    },
+    "khong_tap": {
+      "so_clip": 147,
+      "tong_giay": 1224.7
+    },
+    "lunge": {
+      "so_clip": 6,
+      "tong_giay": 108.9
+    },
+    "pushup": {
+      "so_clip": 21,
+      "tong_giay": 446.8
+    },
+    "squat": {
+      "so_clip": 11,
+      "tong_giay": 236.1
+    }
+  },
+  "theo_variant_khong_tap": {
+    "nghi_dau": 74,
+    "nghi_cuoi": 73
+  },
+  "so_clip_xoay_90": 141
+}

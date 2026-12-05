@@ -1,0 +1,14 @@
+cache = kps_fitcoach_n1
+NGUONG = {'squat': (155.0, 120.0), 'pushup': (145.0, 110.0), 'lunge': (155.0, 125.0), 'jumpingjack': (0.8, 1.6)}
+[squat] p5 từng clip: trung vị 75.11 (p10 19.88, p90 113.57) | p95: trung vị 175.71 (p10 169.37, p90 178.15) | n=85
+[squat] 85 clip | 0 rep: 13 | trung vị 2 | p10–p90 0–5 | max 7 | rep/giây trung vị 0.40
+[squat] lý do 0 rep: {'có chạm nghỉ / có chạm làm': 9, 'KHÔNG chạm nghỉ / có chạm làm': 1, 'có chạm nghỉ / KHÔNG chạm làm': 3}
+[pushup] p5 từng clip: trung vị 67.88 (p10 45.01, p90 100.71) | p95: trung vị 156.70 (p10 113.12, p90 171.90) | n=66
+[pushup] 70 clip | 0 rep: 34 | trung vị 1 | p10–p90 0–2 | max 4 | rep/giây trung vị 0.17
+[pushup] lý do 0 rep: {'có chạm nghỉ / KHÔNG chạm làm': 1, 'KHÔNG chạm nghỉ / có chạm làm': 13, 'có chạm nghỉ / có chạm làm': 17, 'tín hiệu gần như toàn NaN': 3}
+[lunge] p5 từng clip: trung vị 115.57 (p10 75.16, p90 159.70) | p95: trung vị 177.33 (p10 172.69, p90 178.73) | n=84
+[lunge] 84 clip | 0 rep: 40 | trung vị 1 | p10–p90 0–3 | max 5 | rep/giây trung vị 0.09
+[lunge] lý do 0 rep: {'có chạm nghỉ / có chạm làm': 19, 'có chạm nghỉ / KHÔNG chạm làm': 21}
+[jumpingjack] p5 từng clip: trung vị 0.51 (p10 0.34, p90 0.68) | p95: trung vị 2.27 (p10 1.05, p90 2.82) | n=98
+[jumpingjack] 98 clip | 0 rep: 26 | trung vị 2 | p10–p90 0–3 | max 3 | rep/giây trung vị 0.91
+[jumpingjack] lý do 0 rep: {'có chạm nghỉ / có chạm làm': 13, 'có chạm nghỉ / KHÔNG chạm làm': 13}

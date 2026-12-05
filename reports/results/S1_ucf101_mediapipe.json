@@ -1,0 +1,447 @@
+{
+  "thi_nghiem": "S1",
+  "config": {
+    "manifest": "manifests/ucf101.csv",
+    "cache_out_name": "kps_mediapipe",
+    "kind": "coords+angles",
+    "win_s": 2.0,
+    "hop_s": 0.5,
+    "fps_muc_tieu": 25.0,
+    "n_splits": 5,
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "val_frac": 0.2,
+    "models": [
+      "majority",
+      "centroid",
+      "knn",
+      "rf",
+      "gru",
+      "lstm",
+      "tcn",
+      "transformer",
+      "stgcn"
+    ],
+    "epochs": 25,
+    "batch": 128,
+    "lr": 0.001,
+    "patience": 3,
+    "so_luong_cpu": 4,
+    "out_json": "E:\\Đại học\\kì 1 năm 5\\FitCoach_v2_worktrees\\lane3\\reports\\results\\S1_ucf101_mediapipe.json",
+    "out_md": "E:\\Đại học\\kì 1 năm 5\\FitCoach_v2_worktrees\\lane3\\reports\\results\\S1_ucf101_mediapipe.md"
+  },
+  "so_luong_cpu": 4,
+  "deterministic": true,
+  "so_clip_manifest": 253,
+  "so_clip_du_dieu_kien": 242,
+  "so_clip_bo_qua": 11,
+  "so_nan_thay_the": 76821,
+  "so_window": 1006,
+  "W": 50,
+  "F": 43,
+  "cac_lop": [
+    "jumpingjack",
+    "pushup",
+    "squat"
+  ],
+  "so_seed": 3,
+  "n_splits": 5,
+  "ket_qua": {
+    "majority": {
+      "n_chay": 15,
+      "accuracy": {
+        "n": 15,
+        "mean": 0.342696,
+        "std": 0.019077,
+        "ci95": 0.010565
+      },
+      "f1_macro": {
+        "n": 15,
+        "mean": 0.170058,
+        "std": 0.007143,
+        "ci95": 0.003956
+      },
+      "recall_theo_lop_mean": {
+        "jumpingjack": 0.0,
+        "pushup": 0.0,
+        "squat": 1.0
+      },
+      "ma_tran_nham_lan_tong": [
+        [
+          0,
+          0,
+          276
+        ],
+        [
+          0,
+          0,
+          201
+        ],
+        [
+          0,
+          0,
+          249
+        ]
+      ],
+      "thoi_gian_giay": 1.003
+    },
+    "centroid": {
+      "n_chay": 15,
+      "accuracy": {
+        "n": 15,
+        "mean": 0.825945,
+        "std": 0.110458,
+        "ci95": 0.06117
+      },
+      "f1_macro": {
+        "n": 15,
+        "mean": 0.827613,
+        "std": 0.108689,
+        "ci95": 0.06019
+      },
+      "recall_theo_lop_mean": {
+        "jumpingjack": 0.819853,
+        "pushup": 0.876474,
+        "squat": 0.783986
+      },
+      "ma_tran_nham_lan_tong": [
+        [
+          225,
+          0,
+          51
+        ],
+        [
+          2,
+          177,
+          22
+        ],
+        [
+          50,
+          0,
+          199
+        ]
+      ],
+      "thoi_gian_giay": 0.832
+    },
+    "knn": {
+      "n_chay": 15,
+      "accuracy": {
+        "n": 15,
+        "mean": 0.978689,
+        "std": 0.031095,
+        "ci95": 0.01722
+      },
+      "f1_macro": {
+        "n": 15,
+        "mean": 0.978861,
+        "std": 0.03034,
+        "ci95": 0.016802
+      },
+      "recall_theo_lop_mean": {
+        "jumpingjack": 1.0,
+        "pushup": 0.983761,
+        "squat": 0.948036
+      },
+      "ma_tran_nham_lan_tong": [
+        [
+          276,
+          0,
+          0
+        ],
+        [
+          0,
+          198,
+          3
+        ],
+        [
+          12,
+          0,
+          237
+        ]
+      ],
+      "thoi_gian_giay": 1.504
+    },
+    "rf": {
+      "n_chay": 15,
+      "accuracy": {
+        "n": 15,
+        "mean": 0.983508,
+        "std": 0.019267,
+        "ci95": 0.01067
+      },
+      "f1_macro": {
+        "n": 15,
+        "mean": 0.982862,
+        "std": 0.020561,
+        "ci95": 0.011386
+      },
+      "recall_theo_lop_mean": {
+        "jumpingjack": 0.986243,
+        "pushup": 0.967521,
+        "squat": 0.991389
+      },
+      "ma_tran_nham_lan_tong": [
+        [
+          272,
+          0,
+          4
+        ],
+        [
+          1,
+          195,
+          5
+        ],
+        [
+          2,
+          0,
+          247
+        ]
+      ],
+      "thoi_gian_giay": 7.739
+    },
+    "gru": {
+      "n_chay": 15,
+      "accuracy": {
+        "n": 15,
+        "mean": 0.547516,
+        "std": 0.151374,
+        "ci95": 0.083828
+      },
+      "f1_macro": {
+        "n": 15,
+        "mean": 0.497236,
+        "std": 0.182097,
+        "ci95": 0.100842
+      },
+      "recall_theo_lop_mean": {
+        "jumpingjack": 0.129051,
+        "pushup": 0.596422,
+        "squat": 0.975948
+      },
+      "ma_tran_nham_lan_tong": [
+        [
+          33,
+          0,
+          243
+        ],
+        [
+          33,
+          117,
+          51
+        ],
+        [
+          5,
+          1,
+          243
+        ]
+      ],
+      "thoi_gian_giay": 36.926,
+      "epochs": {
+        "min": 4,
+        "mean": 8.2,
+        "max": 20
+      },
+      "buoc": {
+        "min": 24,
+        "mean": 45.4,
+        "max": 120
+      }
+    },
+    "lstm": {
+      "n_chay": 15,
+      "accuracy": {
+        "n": 15,
+        "mean": 0.674769,
+        "std": 0.196687,
+        "ci95": 0.108922
+      },
+      "f1_macro": {
+        "n": 15,
+        "mean": 0.640339,
+        "std": 0.234499,
+        "ci95": 0.129861
+      },
+      "recall_theo_lop_mean": {
+        "jumpingjack": 0.374709,
+        "pushup": 0.769402,
+        "squat": 0.927416
+      },
+      "ma_tran_nham_lan_tong": [
+        [
+          104,
+          0,
+          172
+        ],
+        [
+          1,
+          154,
+          46
+        ],
+        [
+          18,
+          0,
+          231
+        ]
+      ],
+      "thoi_gian_giay": 17.55,
+      "epochs": {
+        "min": 4,
+        "mean": 8.333,
+        "max": 19
+      },
+      "buoc": {
+        "min": 20,
+        "mean": 47.733,
+        "max": 114
+      }
+    },
+    "tcn": {
+      "n_chay": 15,
+      "accuracy": {
+        "n": 15,
+        "mean": 0.900072,
+        "std": 0.074411,
+        "ci95": 0.041208
+      },
+      "f1_macro": {
+        "n": 15,
+        "mean": 0.906196,
+        "std": 0.069298,
+        "ci95": 0.038376
+      },
+      "recall_theo_lop_mean": {
+        "jumpingjack": 0.843136,
+        "pushup": 0.983761,
+        "squat": 0.89371
+      },
+      "ma_tran_nham_lan_tong": [
+        [
+          231,
+          0,
+          45
+        ],
+        [
+          0,
+          198,
+          3
+        ],
+        [
+          27,
+          0,
+          222
+        ]
+      ],
+      "thoi_gian_giay": 18.614,
+      "epochs": {
+        "min": 6,
+        "mean": 8.867,
+        "max": 13
+      },
+      "buoc": {
+        "min": 35,
+        "mean": 49.4,
+        "max": 72
+      }
+    },
+    "transformer": {
+      "n_chay": 15,
+      "accuracy": {
+        "n": 15,
+        "mean": 0.884173,
+        "std": 0.082324,
+        "ci95": 0.04559
+      },
+      "f1_macro": {
+        "n": 15,
+        "mean": 0.891822,
+        "std": 0.074925,
+        "ci95": 0.041492
+      },
+      "recall_theo_lop_mean": {
+        "jumpingjack": 0.79315,
+        "pushup": 0.994444,
+        "squat": 0.896902
+      },
+      "ma_tran_nham_lan_tong": [
+        [
+          218,
+          0,
+          58
+        ],
+        [
+          0,
+          200,
+          1
+        ],
+        [
+          25,
+          0,
+          224
+        ]
+      ],
+      "thoi_gian_giay": 182.666,
+      "epochs": {
+        "min": 7,
+        "mean": 10.067,
+        "max": 16
+      },
+      "buoc": {
+        "min": 40,
+        "mean": 56.667,
+        "max": 96
+      }
+    },
+    "stgcn": {
+      "n_chay": 15,
+      "accuracy": {
+        "n": 15,
+        "mean": 0.758858,
+        "std": 0.215957,
+        "ci95": 0.119593
+      },
+      "f1_macro": {
+        "n": 15,
+        "mean": 0.730233,
+        "std": 0.272491,
+        "ci95": 0.1509
+      },
+      "recall_theo_lop_mean": {
+        "jumpingjack": 0.656904,
+        "pushup": 0.760348,
+        "squat": 0.86192
+      },
+      "ma_tran_nham_lan_tong": [
+        [
+          186,
+          0,
+          90
+        ],
+        [
+          10,
+          151,
+          40
+        ],
+        [
+          34,
+          0,
+          215
+        ]
+      ],
+      "thoi_gian_giay": 9198.206,
+      "epochs": {
+        "min": 4,
+        "mean": 8.867,
+        "max": 16
+      },
+      "buoc": {
+        "min": 20,
+        "mean": 50.2,
+        "max": 96
+      }
+    }
+  },
+  "thoi_gian_tong_giay": 9470.5
+}

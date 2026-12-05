@@ -1,0 +1,38 @@
+# S1f — y hệt s1c_ucf101_mediapipe.yaml (đủ 9 model, 3 seed) nhưng dùng manifest CÓ LUNGE (2026-11-29: lunge thay plank
+# làm bài thứ 4): UCF101 4 lớp (squat/pushup/jumpingjack/lunge), tầng 3 thêm lớp khong_tap → 5 lớp.
+# S1c (A06b) — y hệt s1b_ucf101_mediapipe.yaml, CHỈ đổi cách chia fold sang `xao_theo_bac`:
+# seed thật sự đổi chỗ người QEVD (sklearn: 1 cách xếp / 20 seed — KINH_NGHIEM mục F).
+# S1b — UCF101 3 lớp, keypoint MediaPipe, cùng tập clip với bản N1 (A06).
+ten: S1f_ucf101_mediapipe
+manifests: [manifests/ucf101.csv]
+cache_out_name: kps_mediapipe
+cache_doi_chung: kps_fitcoach_n1
+
+# đặc trưng + cửa sổ (như A04): win 2 s, hop 0,5 s, resample 25 fps; coords+angles
+kind: coords+angles
+win_s: 2.0
+hop_s: 0.5
+fps_muc_tieu: 25.0
+
+# chia tập: group 5 fold × seed {0,1,2}; val theo group trong fold train
+n_splits: 5
+chia_fold: xao_theo_bac
+seeds: [0, 1, 2]
+val_frac: 0.2
+
+models: [majority, centroid, knn, rf, gru, lstm, tcn, transformer, stgcn]
+
+# train DL theo NGÂN SÁCH BƯỚC (A06 mục 2) — cùng số optimizer.step() cho mọi model DL;
+# leader chỉnh ngân sách sau khi xem profiling (reports/results/S1b_profile.md)
+ngan_sach_buoc: 1500
+danh_gia_moi: 50
+dung_som_sau_lan_danh_gia: 0
+buoc_toi_thieu: 0
+batch: 128
+lr: 0.001
+trong_so_lop: can_bang
+thiet_bi: auto
+so_luong_cpu: 4
+
+out_json: reports/results/S1f_ucf101_mediapipe.json
+out_md: reports/results/S1f_ucf101_mediapipe.md

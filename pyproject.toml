@@ -1,0 +1,16 @@
+[project]
+name = "fitcoach"
+version = "0.1.0"
+description = "AI Fitness Coach v2 — model pose tự xây + nhận dạng 4 bài tập (Squat, Push-up, Plank, Jumping Jack)"
+requires-python = ">=3.12"
+
+[tool.pytest.ini_options]
+# Mỗi worktree dùng src/ của chính nó — KHÔNG pip install -e (sẽ trỏ nhầm về repo chính).
+pythonpath = ["src"]
+testpaths = ["tests"]
+addopts = "-q"
+markers = [
+    "slow: test chạy lâu (> 30 giây), bỏ qua bằng -m 'not slow'",
+    "data: test cần dữ liệu thật trong FITCOACH_DATA",
+    "gpu: test cần CUDA",
+]

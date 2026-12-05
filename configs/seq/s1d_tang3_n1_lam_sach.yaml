@@ -1,0 +1,44 @@
+# S1d (A06c) — y hệt s1c_tang3_n1_lam_sach.yaml, CHỈ chạy model nhanh (majority, centroid, kNN, RF) với 10 seed
+# để ước lượng dao động do cách chia tốt hơn (S1c: 3 seed chỉ cho 2 cách xếp người QEVD).
+# RF giữ random_state=0 cố định → khác nhau giữa seed chỉ do cách chia.
+# S1c (A06b) — y hệt s1b_tang3_n1_lam_sach.yaml, CHỈ đổi cách chia fold sang `xao_theo_bac`:
+# seed thật sự đổi chỗ người QEVD (sklearn: 1 cách xếp / 20 seed — KINH_NGHIEM mục F).
+# S1b — như s1b_tang3_n1 nhưng BỎ cửa sổ "đứng yên" của đoạn tập QEVD khỏi train/val
+# (nhiễu nhãn, A06 mục 1b). Test giữ nhãn gốc.
+ten: S1d_tang3_n1_lam_sach
+# 2026-11-29: ghim manifest BẢN 3 LỚP (trước khi thêm lunge) để chạy lại ra đúng số đã báo cáo; thí nghiệm có lunge: s1e_*/s1f_*.
+manifests: [manifests/ucf101_3lop_truoc_lunge.csv, manifests/qevd_tang3_truoc_lunge.csv]
+cache_out_name: kps_fitcoach_n1
+ty_le_nguoi_toi_thieu: 0.5
+bo_cua_so_dung_yen:
+  nguong: 0.02
+  nguon: [qualcomm_fitcoach_qevd]
+
+# đặc trưng + cửa sổ (như A04): win 2 s, hop 0,5 s, resample 25 fps; coords+angles
+kind: coords+angles
+win_s: 2.0
+hop_s: 0.5
+fps_muc_tieu: 25.0
+
+# chia tập: group 5 fold × seed {0,1,2}; val theo group trong fold train
+n_splits: 5
+chia_fold: xao_theo_bac
+seeds: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+val_frac: 0.2
+
+models: [majority, centroid, knn, rf]
+
+# train DL theo NGÂN SÁCH BƯỚC (A06 mục 2) — cùng số optimizer.step() cho mọi model DL;
+# leader chỉnh ngân sách sau khi xem profiling (reports/results/S1b_profile.md)
+ngan_sach_buoc: 1500
+danh_gia_moi: 50
+dung_som_sau_lan_danh_gia: 0
+buoc_toi_thieu: 0
+batch: 128
+lr: 0.001
+trong_so_lop: can_bang
+thiet_bi: auto
+so_luong_cpu: 4
+
+out_json: reports/results/S1d_tang3_n1_lam_sach.json
+out_md: reports/results/S1d_tang3_n1_lam_sach.md

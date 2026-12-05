@@ -1,0 +1,69 @@
+{
+  "phieu": "APP1_T03",
+  "ngay": "2026-11-30",
+  "lenh": "python -X utf8 scripts/app/do_nguong_form.py --split test",
+  "git_commit": "c812541d1a9d80839f272f783c679edf7bcdee7e",
+  "python": "3.12.14",
+  "manifest": "E:\\fitcoach_data\\manifests\\ucf101.csv",
+  "cache": "kps_fitcoach_n1",
+  "chia": {
+    "test": "g01-g07",
+    "train_da_do_nguong": "g08-g25"
+  },
+  "ghi_chu": "UCF101 không có nhãn form → đây chỉ là KIỂM TRA HỢP LÝ (phân bố điểm phải nằm trong khoảng hợp, đa số rep được chấm), không phải độ chính xác.",
+  "thoi_gian_chay_giay": 0.826,
+  "theo_bai": {
+    "squat": {
+      "tong_rep": 49,
+      "so_clip_co_rep": 23,
+      "so_rep_cham_duoc": 49,
+      "so_rep_none": 0,
+      "ty_le_none": 0.0,
+      "trung_vi_diem": 100.0,
+      "p10_diem": 89.6,
+      "p90_diem": 100.0,
+      "ty_le_diem_tren_80": 0.9592,
+      "diem_min": 74,
+      "diem_max": 100
+    },
+    "pushup": {
+      "tong_rep": 23,
+      "so_clip_co_rep": 19,
+      "so_rep_cham_duoc": 23,
+      "so_rep_none": 0,
+      "ty_le_none": 0.0,
+      "trung_vi_diem": 97.0,
+      "p10_diem": 68.6,
+      "p90_diem": 100.0,
+      "ty_le_diem_tren_80": 0.7826,
+      "diem_min": 60,
+      "diem_max": 100
+    },
+    "lunge": {
+      "tong_rep": 32,
+      "so_clip_co_rep": 18,
+      "so_rep_cham_duoc": 32,
+      "so_rep_none": 0,
+      "ty_le_none": 0.0,
+      "trung_vi_diem": 100.0,
+      "p10_diem": 97.0,
+      "p90_diem": 100.0,
+      "ty_le_diem_tren_80": 0.9688,
+      "diem_min": 71,
+      "diem_max": 100
+    },
+    "jumpingjack": {
+      "tong_rep": 65,
+      "so_clip_co_rep": 27,
+      "so_rep_cham_duoc": 65,
+      "so_rep_none": 0,
+      "ty_le_none": 0.0,
+      "trung_vi_diem": 100.0,
+      "p10_diem": 69.8,
+      "p90_diem": 100.0,
+      "ty_le_diem_tren_80": 0.7692,
+      "diem_min": 55,
+      "diem_max": 100
+    }
+  }
+}

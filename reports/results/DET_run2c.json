@@ -1,0 +1,39 @@
+{
+  "ap50": 0.33701151069222485,
+  "recall_largest": 0.5595952023988006,
+  "n_images": 5000,
+  "fps_cpu": 58.30374792874031,
+  "fps_gpu": 114.28724425058182,
+  "n_parameters": 1070725,
+  "cfg": {
+    "backbone": "mobilenet_v3_small",
+    "pretrained": true,
+    "input_size": 256,
+    "stride": 16,
+    "neck": "v2"
+  },
+  "train_cfg": {
+    "seed": 42,
+    "epochs": 30,
+    "batch": 64,
+    "lr": 0.001,
+    "workers": 8,
+    "cpu_threads": 2,
+    "device": "cuda",
+    "amp": true,
+    "n_train": 127117,
+    "n_val": 5000,
+    "p_xoay": 0.25,
+    "neck": "v2",
+    "extra_lap": 2,
+    "extra_root": "/kaggle/input/datasets/shylilytheduck/pen-det",
+    "n_extra": 4415
+  },
+  "seed": 42,
+  "cpu_threads": 2,
+  "metric_device": "cuda",
+  "warmup": 10,
+  "score_threshold_app": 0.3,
+  "score_threshold_ap": 0.05,
+  "top_k": 10
+}

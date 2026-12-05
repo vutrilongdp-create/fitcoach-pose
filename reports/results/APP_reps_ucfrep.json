@@ -1,0 +1,586 @@
+{
+ "mo_ta": "Độ chính xác đếm rep trên nhãn UCFRep (squat, jumpingjack): đếm bằng reps.count_from_keypoints (đúng như app: fill_gaps + NGUONG) trên cache kps_fitcoach_n1 (N1) và kps_mediapipe (MP), so với nhãn UCFRep của repo cũ.",
+ "lenh_tao": "OPENBLAS_NUM_THREADS=1 .venv/Scripts/python.exe -X utf8 scripts/seq/do_reps_ucfrep.py",
+ "tao_luc": "2026-11-30T07:27:44",
+ "git_commit": "df185ad",
+ "duong_nhan": "E:\\Đại học\\kì 1 năm 5\\Xu_li_anh\\data\\repcount\\ucf526_annotations\\annotations",
+ "moi_truong": {
+  "openblas_num_threads": "1",
+  "khong_torch": true
+ },
+ "nguong": {
+  "squat": [
+   155.0,
+   120.0
+  ],
+  "pushup": [
+   145.0,
+   110.0
+  ],
+  "lunge": [
+   155.0,
+   125.0
+  ],
+  "jumpingjack": [
+   0.8,
+   1.6
+  ]
+ },
+ "quy_uoc_train_test": "từ tên clip: g01–g07 → test, g08–g25 → train (quy ước phiếu APP2_T04, không phải official split UCF101 — chỉ để nhìn lệch ngưỡng)",
+ "nghia_day_khung": {
+  "ket_luan": "dãy khung trong file nhãn là MỐC TỪNG REP → số rep thật = số phần tử của dãy",
+  "bang_chung": "trường số rep (trường thứ 4 của struct label) trong .mat train/val đúng bằng số phần tử dãy cho 45/45 clip có .mat; ví dụ v_BodyWeightSquats_g01_c01: 5 ↔ 19 83 144 208 267; v_JumpingJack_g01_c01: 3 ↔ 1 33 64"
+ },
+ "tong_theo_lop_va_nguon": {
+  "squat": {
+   "kps_fitcoach_n1": {
+    "all": {
+     "so_clip": 20,
+     "mae": 1.15,
+     "obo": 0.75,
+     "dung_tuyet_doi": 0.2,
+     "sai_co_dau": -1.05
+    },
+    "train": {
+     "so_clip": 13,
+     "mae": 0.9230769230769231,
+     "obo": 0.8461538461538461,
+     "dung_tuyet_doi": 0.3076923076923077,
+     "sai_co_dau": -0.7692307692307693
+    },
+    "test": {
+     "so_clip": 7,
+     "mae": 1.5714285714285714,
+     "obo": 0.5714285714285714,
+     "dung_tuyet_doi": 0.0,
+     "sai_co_dau": -1.5714285714285714
+    }
+   },
+   "kps_mediapipe": {
+    "all": {
+     "so_clip": 20,
+     "mae": 1.2,
+     "obo": 0.75,
+     "dung_tuyet_doi": 0.15,
+     "sai_co_dau": -1.1
+    },
+    "train": {
+     "so_clip": 13,
+     "mae": 1.0769230769230769,
+     "obo": 0.7692307692307693,
+     "dung_tuyet_doi": 0.23076923076923078,
+     "sai_co_dau": -0.9230769230769231
+    },
+    "test": {
+     "so_clip": 7,
+     "mae": 1.4285714285714286,
+     "obo": 0.7142857142857143,
+     "dung_tuyet_doi": 0.0,
+     "sai_co_dau": -1.4285714285714286
+    }
+   }
+  },
+  "jumpingjack": {
+   "kps_fitcoach_n1": {
+    "all": {
+     "so_clip": 20,
+     "mae": 1.8,
+     "obo": 0.55,
+     "dung_tuyet_doi": 0.1,
+     "sai_co_dau": -1.8
+    },
+    "train": {
+     "so_clip": 13,
+     "mae": 1.7692307692307692,
+     "obo": 0.5384615384615384,
+     "dung_tuyet_doi": 0.07692307692307693,
+     "sai_co_dau": -1.7692307692307692
+    },
+    "test": {
+     "so_clip": 7,
+     "mae": 1.8571428571428572,
+     "obo": 0.5714285714285714,
+     "dung_tuyet_doi": 0.14285714285714285,
+     "sai_co_dau": -1.8571428571428572
+    }
+   },
+   "kps_mediapipe": {
+    "all": {
+     "so_clip": 20,
+     "mae": 1.8,
+     "obo": 0.6,
+     "dung_tuyet_doi": 0.1,
+     "sai_co_dau": -1.8
+    },
+    "train": {
+     "so_clip": 13,
+     "mae": 1.7692307692307692,
+     "obo": 0.6153846153846154,
+     "dung_tuyet_doi": 0.07692307692307693,
+     "sai_co_dau": -1.7692307692307692
+    },
+    "test": {
+     "so_clip": 7,
+     "mae": 1.8571428571428572,
+     "obo": 0.5714285714285714,
+     "dung_tuyet_doi": 0.14285714285714285,
+     "sai_co_dau": -1.8571428571428572
+    }
+   }
+  }
+ },
+ "tung_clip": [
+  {
+   "lop": "squat",
+   "clip": "v_BodyWeightSquats_g01_c01",
+   "nhom": "test",
+   "rep_that": 5,
+   "rep_n1": 4,
+   "lech_n1": -1,
+   "rep_mp": 4,
+   "lech_mp": -1
+  },
+  {
+   "lop": "squat",
+   "clip": "v_BodyWeightSquats_g02_c03",
+   "nhom": "test",
+   "rep_that": 3,
+   "rep_n1": 2,
+   "lech_n1": -1,
+   "rep_mp": 2,
+   "lech_mp": -1
+  },
+  {
+   "lop": "squat",
+   "clip": "v_BodyWeightSquats_g03_c01",
+   "nhom": "test",
+   "rep_that": 3,
+   "rep_n1": 1,
+   "lech_n1": -2,
+   "rep_mp": 0,
+   "lech_mp": -3
+  },
+  {
+   "lop": "squat",
+   "clip": "v_BodyWeightSquats_g04_c01",
+   "nhom": "test",
+   "rep_that": 3,
+   "rep_n1": 0,
+   "lech_n1": -3,
+   "rep_mp": 1,
+   "lech_mp": -2
+  },
+  {
+   "lop": "squat",
+   "clip": "v_BodyWeightSquats_g05_c02",
+   "nhom": "test",
+   "rep_that": 4,
+   "rep_n1": 2,
+   "lech_n1": -2,
+   "rep_mp": 3,
+   "lech_mp": -1
+  },
+  {
+   "lop": "squat",
+   "clip": "v_BodyWeightSquats_g06_c03",
+   "nhom": "test",
+   "rep_that": 4,
+   "rep_n1": 3,
+   "lech_n1": -1,
+   "rep_mp": 3,
+   "lech_mp": -1
+  },
+  {
+   "lop": "squat",
+   "clip": "v_BodyWeightSquats_g07_c02",
+   "nhom": "test",
+   "rep_that": 3,
+   "rep_n1": 2,
+   "lech_n1": -1,
+   "rep_mp": 2,
+   "lech_mp": -1
+  },
+  {
+   "lop": "squat",
+   "clip": "v_BodyWeightSquats_g08_c04",
+   "nhom": "train",
+   "rep_that": 3,
+   "rep_n1": 2,
+   "lech_n1": -1,
+   "rep_mp": 1,
+   "lech_mp": -2
+  },
+  {
+   "lop": "squat",
+   "clip": "v_BodyWeightSquats_g09_c01",
+   "nhom": "train",
+   "rep_that": 5,
+   "rep_n1": 5,
+   "lech_n1": 0,
+   "rep_mp": 5,
+   "lech_mp": 0
+  },
+  {
+   "lop": "squat",
+   "clip": "v_BodyWeightSquats_g10_c01",
+   "nhom": "train",
+   "rep_that": 4,
+   "rep_n1": 5,
+   "lech_n1": 1,
+   "rep_mp": 5,
+   "lech_mp": 1
+  },
+  {
+   "lop": "squat",
+   "clip": "v_BodyWeightSquats_g11_c01",
+   "nhom": "train",
+   "rep_that": 1,
+   "rep_n1": 1,
+   "lech_n1": 0,
+   "rep_mp": 1,
+   "lech_mp": 0
+  },
+  {
+   "lop": "squat",
+   "clip": "v_BodyWeightSquats_g12_c01",
+   "nhom": "train",
+   "rep_that": 4,
+   "rep_n1": 3,
+   "lech_n1": -1,
+   "rep_mp": 3,
+   "lech_mp": -1
+  },
+  {
+   "lop": "squat",
+   "clip": "v_BodyWeightSquats_g13_c01",
+   "nhom": "train",
+   "rep_that": 3,
+   "rep_n1": 1,
+   "lech_n1": -2,
+   "rep_mp": 1,
+   "lech_mp": -2
+  },
+  {
+   "lop": "squat",
+   "clip": "v_BodyWeightSquats_g14_c02",
+   "nhom": "train",
+   "rep_that": 3,
+   "rep_n1": 0,
+   "lech_n1": -3,
+   "rep_mp": 2,
+   "lech_mp": -1
+  },
+  {
+   "lop": "squat",
+   "clip": "v_BodyWeightSquats_g16_c01",
+   "nhom": "train",
+   "rep_that": 1,
+   "rep_n1": 0,
+   "lech_n1": -1,
+   "rep_mp": 0,
+   "lech_mp": -1
+  },
+  {
+   "lop": "squat",
+   "clip": "v_BodyWeightSquats_g19_c01",
+   "nhom": "train",
+   "rep_that": 4,
+   "rep_n1": 3,
+   "lech_n1": -1,
+   "rep_mp": 3,
+   "lech_mp": -1
+  },
+  {
+   "lop": "squat",
+   "clip": "v_BodyWeightSquats_g22_c03",
+   "nhom": "train",
+   "rep_that": 3,
+   "rep_n1": 2,
+   "lech_n1": -1,
+   "rep_mp": 0,
+   "lech_mp": -3
+  },
+  {
+   "lop": "squat",
+   "clip": "v_BodyWeightSquats_g23_c01",
+   "nhom": "train",
+   "rep_that": 1,
+   "rep_n1": 1,
+   "lech_n1": 0,
+   "rep_mp": 0,
+   "lech_mp": -1
+  },
+  {
+   "lop": "squat",
+   "clip": "v_BodyWeightSquats_g24_c01",
+   "nhom": "train",
+   "rep_that": 6,
+   "rep_n1": 5,
+   "lech_n1": -1,
+   "rep_mp": 5,
+   "lech_mp": -1
+  },
+  {
+   "lop": "squat",
+   "clip": "v_BodyWeightSquats_g25_c01",
+   "nhom": "train",
+   "rep_that": 1,
+   "rep_n1": 1,
+   "lech_n1": 0,
+   "rep_mp": 1,
+   "lech_mp": 0
+  },
+  {
+   "lop": "jumpingjack",
+   "clip": "v_JumpingJack_g01_c01",
+   "nhom": "test",
+   "rep_that": 3,
+   "rep_n1": 3,
+   "lech_n1": 0,
+   "rep_mp": 3,
+   "lech_mp": 0
+  },
+  {
+   "lop": "jumpingjack",
+   "clip": "v_JumpingJack_g02_c03",
+   "nhom": "test",
+   "rep_that": 3,
+   "rep_n1": 2,
+   "lech_n1": -1,
+   "rep_mp": 2,
+   "lech_mp": -1
+  },
+  {
+   "lop": "jumpingjack",
+   "clip": "v_JumpingJack_g03_c02",
+   "nhom": "test",
+   "rep_that": 3,
+   "rep_n1": 0,
+   "lech_n1": -3,
+   "rep_mp": 0,
+   "lech_mp": -3
+  },
+  {
+   "lop": "jumpingjack",
+   "clip": "v_JumpingJack_g04_c04",
+   "nhom": "test",
+   "rep_that": 4,
+   "rep_n1": 3,
+   "lech_n1": -1,
+   "rep_mp": 3,
+   "lech_mp": -1
+  },
+  {
+   "lop": "jumpingjack",
+   "clip": "v_JumpingJack_g05_c03",
+   "nhom": "test",
+   "rep_that": 3,
+   "rep_n1": 0,
+   "lech_n1": -3,
+   "rep_mp": 0,
+   "lech_mp": -3
+  },
+  {
+   "lop": "jumpingjack",
+   "clip": "v_JumpingJack_g06_c03",
+   "nhom": "test",
+   "rep_that": 4,
+   "rep_n1": 0,
+   "lech_n1": -4,
+   "rep_mp": 0,
+   "lech_mp": -4
+  },
+  {
+   "lop": "jumpingjack",
+   "clip": "v_JumpingJack_g07_c01",
+   "nhom": "test",
+   "rep_that": 4,
+   "rep_n1": 3,
+   "lech_n1": -1,
+   "rep_mp": 3,
+   "lech_mp": -1
+  },
+  {
+   "lop": "jumpingjack",
+   "clip": "v_JumpingJack_g08_c02",
+   "nhom": "train",
+   "rep_that": 1,
+   "rep_n1": 0,
+   "lech_n1": -1,
+   "rep_mp": 0,
+   "lech_mp": -1
+  },
+  {
+   "lop": "jumpingjack",
+   "clip": "v_JumpingJack_g09_c01",
+   "nhom": "train",
+   "rep_that": 3,
+   "rep_n1": 3,
+   "lech_n1": 0,
+   "rep_mp": 3,
+   "lech_mp": 0
+  },
+  {
+   "lop": "jumpingjack",
+   "clip": "v_JumpingJack_g10_c01",
+   "nhom": "train",
+   "rep_that": 4,
+   "rep_n1": 0,
+   "lech_n1": -4,
+   "rep_mp": 0,
+   "lech_mp": -4
+  },
+  {
+   "lop": "jumpingjack",
+   "clip": "v_JumpingJack_g11_c03",
+   "nhom": "train",
+   "rep_that": 4,
+   "rep_n1": 2,
+   "lech_n1": -2,
+   "rep_mp": 0,
+   "lech_mp": -4
+  },
+  {
+   "lop": "jumpingjack",
+   "clip": "v_JumpingJack_g12_c02",
+   "nhom": "train",
+   "rep_that": 4,
+   "rep_n1": 3,
+   "lech_n1": -1,
+   "rep_mp": 3,
+   "lech_mp": -1
+  },
+  {
+   "lop": "jumpingjack",
+   "clip": "v_JumpingJack_g13_c02",
+   "nhom": "train",
+   "rep_that": 4,
+   "rep_n1": 1,
+   "lech_n1": -3,
+   "rep_mp": 1,
+   "lech_mp": -3
+  },
+  {
+   "lop": "jumpingjack",
+   "clip": "v_JumpingJack_g14_c01",
+   "nhom": "train",
+   "rep_that": 4,
+   "rep_n1": 3,
+   "lech_n1": -1,
+   "rep_mp": 3,
+   "lech_mp": -1
+  },
+  {
+   "lop": "jumpingjack",
+   "clip": "v_JumpingJack_g17_c03",
+   "nhom": "train",
+   "rep_that": 4,
+   "rep_n1": 3,
+   "lech_n1": -1,
+   "rep_mp": 3,
+   "lech_mp": -1
+  },
+  {
+   "lop": "jumpingjack",
+   "clip": "v_JumpingJack_g19_c03",
+   "nhom": "train",
+   "rep_that": 4,
+   "rep_n1": 2,
+   "lech_n1": -2,
+   "rep_mp": 3,
+   "lech_mp": -1
+  },
+  {
+   "lop": "jumpingjack",
+   "clip": "v_JumpingJack_g22_c01",
+   "nhom": "train",
+   "rep_that": 4,
+   "rep_n1": 3,
+   "lech_n1": -1,
+   "rep_mp": 3,
+   "lech_mp": -1
+  },
+  {
+   "lop": "jumpingjack",
+   "clip": "v_JumpingJack_g23_c03",
+   "nhom": "train",
+   "rep_that": 4,
+   "rep_n1": 0,
+   "lech_n1": -4,
+   "rep_mp": 1,
+   "lech_mp": -3
+  },
+  {
+   "lop": "jumpingjack",
+   "clip": "v_JumpingJack_g24_c03",
+   "nhom": "train",
+   "rep_that": 4,
+   "rep_n1": 2,
+   "lech_n1": -2,
+   "rep_mp": 2,
+   "lech_mp": -2
+  },
+  {
+   "lop": "jumpingjack",
+   "clip": "v_JumpingJack_g25_c02",
+   "nhom": "train",
+   "rep_that": 4,
+   "rep_n1": 3,
+   "lech_n1": -1,
+   "rep_mp": 3,
+   "lech_mp": -1
+  }
+ ],
+ "thieu_cache": [
+  {
+   "lop": "squat",
+   "clip": "v_BodyWeightSquats_g15_c02",
+   "ly_do": "không có trong manifest ucf101.csv"
+  },
+  {
+   "lop": "squat",
+   "clip": "v_BodyWeightSquats_g17_c01",
+   "ly_do": "không có trong manifest ucf101.csv"
+  },
+  {
+   "lop": "squat",
+   "clip": "v_BodyWeightSquats_g18_c01",
+   "ly_do": "không có trong manifest ucf101.csv"
+  },
+  {
+   "lop": "squat",
+   "clip": "v_BodyWeightSquats_g20_c01",
+   "ly_do": "không có trong manifest ucf101.csv"
+  },
+  {
+   "lop": "squat",
+   "clip": "v_BodyWeightSquats_g21_c04",
+   "ly_do": "không có trong manifest ucf101.csv"
+  },
+  {
+   "lop": "jumpingjack",
+   "clip": "v_JumpingJack_g15_c01",
+   "ly_do": "không có trong manifest ucf101.csv"
+  },
+  {
+   "lop": "jumpingjack",
+   "clip": "v_JumpingJack_g16_c01",
+   "ly_do": "không có trong manifest ucf101.csv"
+  },
+  {
+   "lop": "jumpingjack",
+   "clip": "v_JumpingJack_g18_c04",
+   "ly_do": "không có trong manifest ucf101.csv"
+  },
+  {
+   "lop": "jumpingjack",
+   "clip": "v_JumpingJack_g20_c03",
+   "ly_do": "không có trong manifest ucf101.csv"
+  },
+  {
+   "lop": "jumpingjack",
+   "clip": "v_JumpingJack_g21_c04",
+   "ly_do": "không có trong manifest ucf101.csv"
+  }
+ ]
+}
