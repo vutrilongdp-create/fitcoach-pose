@@ -1,79 +1,81 @@
 # FitCoach Pose
 
-Mô hình ước lượng tư thế người gọn nhẹ, ứng dụng nhận dạng và đếm số lần tập thể dục từ video
-(squat, push-up, lunge, jumping jack). Đồ án môn Xử lý ảnh.
+A lightweight human pose estimation model, applied to recognizing exercises and counting repetitions
+from video (squat, push-up, lunge, jumping jack). Course project for Image Processing.
 
-![Sơ đồ bốn tầng](assets/so_do_truc_quan.png)
+![Four-stage pipeline (labels in Vietnamese)](assets/so_do_truc_quan.png)
 
-| Tầng | Việc làm | Mô hình |
+| Stage | Task | Model |
 |---|---|---|
-| 1 | Phát hiện người | CenterNet tự huấn luyện, mạng nền MobileNetV3-Small, ảnh 256×256, khoảng 1,07 triệu tham số |
-| 2 | Ước lượng 17 khớp | MobileNetV3-Large + đầu SimCC, ảnh cắt 256×192 |
-| 3 | Nhận dạng bài tập | Rừng ngẫu nhiên 100 cây, cửa sổ 2 s, 5 lớp (4 bài + không tập) |
-| 4 | Đếm lần lặp | Máy trạng thái theo góc khớp (gối, khuỷu) hoặc độ mở hai chân |
+| 1 | Person detection | Self-trained CenterNet, MobileNetV3-Small backbone, 256×256 input, ~1.07M parameters |
+| 2 | 17-keypoint estimation | MobileNetV3-Large + SimCC head, 256×192 crop |
+| 3 | Exercise recognition | Random forest (100 trees), 2 s windows, 5 classes (4 exercises + idle) |
+| 4 | Rep counting | Angle state machine (knee, elbow) or leg-spread ratio |
 
-Tầng 1 và tầng 2 do nhóm tự huấn luyện. MediaPipe chỉ dùng làm mốc so sánh.
+Stages 1 and 2 are trained from ImageNet-initialized backbones by us. MediaPipe is used only as a baseline for comparison.
 
-## Dữ liệu
+## Data
 
-Dữ liệu và checkpoint không nằm trong repo. Đặt chúng trong thư mục `FITCOACH_DATA` (mặc định `E:/fitcoach_data`).
+Datasets and checkpoints are not stored in this repo. Put them in the folder pointed to by `FITCOACH_DATA` (default `E:/fitcoach_data`).
 
-| Bộ dữ liệu | Dùng cho |
+| Dataset | Used for |
 |---|---|
-| COCO 2017 (person, keypoints) | Huấn luyện tầng 1 và tầng 2 |
-| Penn Action (squat, push-up, jumping jack) | Trộn vào huấn luyện; tập test dùng để đánh giá tầng 1–2 |
-| UCF101, QEVD | Huấn luyện và đánh giá tầng 3 |
-| UCFRep | Đánh giá đếm lần lặp |
-| Video tự quay | Thêm lớp lunge; kiểm tra toàn hệ thống |
+| COCO 2017 (person, keypoints) | Training stages 1 and 2 |
+| Penn Action (squat, push-up, jumping jack) | Mixed into training; its test split evaluates stages 1–2 |
+| UCF101, QEVD | Training and evaluating stage 3 |
+| UCFRep | Evaluating rep counting |
+| Self-recorded videos | Lunge class; end-to-end checks |
 
-- Thống kê từng bộ dữ liệu: [`reports/data/`](reports/data).
-- Script tải và chia dữ liệu: [`scripts/data/`](scripts/data).
-- Dữ liệu được chia theo người (group k-fold), để cùng một người không có mặt ở cả tập huấn luyện lẫn tập kiểm tra.
+- Per-dataset statistics: [`reports/data/`](reports/data).
+- Download and split scripts: [`scripts/data/`](scripts/data).
+- Splits are made by subject (group k-fold), so the same person never appears in both training and test sets.
 
 ## Code
 
 ```
 src/fitcoach/
-  pose/    tầng 1–2: detector CenterNet, mạng SimCC, bám người (One Euro), huấn luyện
-  seq/     tầng 3–4: đặc trưng cửa sổ, các mô hình chuỗi, đếm lần lặp
-  app/     lõi ứng dụng: ghép 4 tầng, chấm form
-  web/     ứng dụng web (FastAPI, luồng MJPEG, đọc nhắc bằng giọng tiếng Việt)
-  data/    đọc manifest, chia tập theo người
-scripts/   huấn luyện, đánh giá, chạy ứng dụng
-configs/   cấu hình thí nghiệm
-notebooks/ huấn luyện trên Kaggle (detector, tinh chỉnh pose, so sánh mô hình chuỗi)
-tests/     kiểm thử (pytest)
+  pose/    stages 1–2: CenterNet detector, SimCC network, person tracking (One Euro filter), training
+  seq/     stages 3–4: window features, sequence models, rep counting
+  app/     application core: chains the 4 stages, form scoring
+  web/     web app (FastAPI, MJPEG stream, Vietnamese voice cues)
+  data/    manifests, subject-wise splitting
+scripts/   training, evaluation, running the app
+configs/   experiment configs
+notebooks/ Kaggle training (detector, pose fine-tuning, sequence model comparison)
+tests/     unit tests (pytest)
 ```
 
-## Kết quả
+Identifiers and comments in the code are in Vietnamese.
 
-Số liệu gốc nằm trong [`reports/results/`](reports/results).
+## Results
 
-| Tầng | Chỉ số | Kết quả | File nguồn |
+Raw numbers are in [`reports/results/`](reports/results).
+
+| Stage | Metric | Result | Source file |
 |---|---|---|---|
-| 1 | COCO val AP50 (5.000 ảnh) | 0,337 | `DET_run2c.json` |
-| 1 | Penn Action test, khung chọn đúng người: tổng / push-up | 81,9% / 77,8% | `DET_run2c_penn.json` |
-| 1 | Tốc độ trên CPU, 2 luồng | 58 khung/s | `DET_run2c.json` |
-| 2 | Sai số góc khớp trên Penn Action, hộp từ detector (squat / push-up / jumping jack) | 11,98° / 15,75° / 9,49° | `N1_app_penn_detector.json` |
-| 2 | Cùng phép đo với MediaPipe Pose | 18,01° / 13,06° / 7,81° | `E0_mediapipe_penn_mae_day_du.json` |
-| 3 | F1 macro 5 lớp, kiểm tra chéo theo nhóm, mức clip / mức cửa sổ | 0,843 / 0,798 | báo cáo đồ án (file gốc chưa đưa vào repo); số clip và cửa sổ: `APP_rf_tang3_v1.json` |
-| 4 | UCFRep, sai số số lần (MAE): squat / jumping jack | 1,15 / 1,80 lần | `APP_reps_ucfrep.json` |
-| Toàn hệ thống | Tốc độ trên GPU GTX 1650: lõi, tắt hiển thị / ứng dụng web | 25,3 / 17,5 khung/s | đo khi chạy ứng dụng (báo cáo đồ án) |
+| 1 | COCO val AP50 (5,000 images) | 0.337 | `DET_run2c.json` |
+| 1 | Penn Action test, frames with the correct person found: overall / push-up | 81.9% / 77.8% | `DET_run2c_penn.json` |
+| 1 | CPU speed, 2 threads | 58 fps | `DET_run2c.json` |
+| 2 | Joint-angle error on Penn Action, boxes from our detector (squat / push-up / jumping jack) | 11.98° / 15.75° / 9.49° | `N1_app_penn_detector.json` |
+| 2 | Same measurement with MediaPipe Pose | 18.01° / 13.06° / 7.81° | `E0_mediapipe_penn_mae_day_du.json` |
+| 3 | Macro F1, 5 classes, group cross-validation, clip level / window level | 0.843 / 0.798 | project report (raw file not in repo); clip and window counts: `APP_rf_tang3_v1.json` |
+| 4 | UCFRep, count error (MAE): squat / jumping jack | 1.15 / 1.80 reps | `APP_reps_ucfrep.json` |
+| Full system | Speed on a GTX 1650 GPU: core without display / web app | 25.3 / 17.5 fps | measured while running the app (project report) |
 
-Trộn thêm Penn Action vào huấn luyện tầng 2 giảm mạnh sai số góc. Ở push-up với hộp nhãn, sai số giảm từ 32,8° (bản chỉ học COCO, `E1_h2_local_penn_gt.json`) xuống 12,9° (`N1_app_penn_gt.json`).
+Adding Penn Action to stage-2 training cut the angle error sharply. For push-ups with ground-truth boxes, the error dropped from 32.8° (COCO-only model, `E1_h2_local_penn_gt.json`) to 12.9° (`N1_app_penn_gt.json`).
 
-## Chạy
+## Running
 
-Cần Python 3.12 và các thư viện torch, torchvision, opencv-python, numpy, scipy, scikit-learn, pandas, pyyaml, pycocotools, matplotlib, fastapi, uvicorn. `mediapipe` chỉ cần khi chạy mốc so sánh.
+Requires Python 3.12 with torch, torchvision, opencv-python, numpy, scipy, scikit-learn, pandas, pyyaml, pycocotools, matplotlib, fastapi and uvicorn. `mediapipe` is only needed for the baseline.
 
 ```powershell
 python -m venv .venv
-.\.venv\Scripts\python.exe -X utf8 -m pytest            # kiểm thử, không cần dữ liệu thật
-.\.venv\Scripts\python.exe -X utf8 scripts/app/chay_web.py   # mở http://127.0.0.1:8000
+.\.venv\Scripts\python.exe -X utf8 -m pytest                 # tests, no real data needed
+.\.venv\Scripts\python.exe -X utf8 scripts/app/chay_web.py   # open http://127.0.0.1:8000
 ```
 
-Ứng dụng web cần 3 checkpoint trong `FITCOACH_DATA`:
+The web app needs 3 checkpoints inside `FITCOACH_DATA`:
 
 - `models/detector/run2c/best.pth`
 - `models/pose/p13/N1_b4000_p0_s0/last.pth`
-- `models/app/rf_tang3_v1.joblib` (tạo bằng `scripts/app/train_bo_nhan_dang.py`)
+- `models/app/rf_tang3_v1.joblib` (built by `scripts/app/train_bo_nhan_dang.py`)
